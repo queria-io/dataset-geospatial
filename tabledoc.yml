@@ -10,12 +10,15 @@ description: |-
 
   chizu スキーマには、法務省の登記所備付地図データを収録しています。全国の筆（土地の 1 区画）ごとに地番・座標系・精度区分を持ち、公共座標の図面の筆は形と代表点の緯度経度を持ちます。
 
+  vegetation スキーマには、環境省 生物多様性センターの「現存植生図2024」（1/25,000 植生図）を収録しています。全国の植物群落のポリゴンごとに、凡例（群集・群落の名前）、植生区分、植生自然度、作成年度と形を持ちます。
+
   links スキーマの事業者は新しく付けた ID で表され、多くの数値は 10 段階のランク（「9.0以上～12.0未満」など）や都道府県・市区町村の単位に秘匿化されています。対象の地域や期間はファイルごとに違い、全国の一部を抜き出したサンプルもあります。各テーブルの説明を確認してから使ってください。
 
   出典：
   - links: Project LINKS（国土交通省）（https://www.mlit.go.jp/links/）のオープンデータ（G空間情報センター https://www.geospatial.jp/ckan/organization/sosei-joho）を加工して作成
   - people_flow: 「全国の人流オープンデータ」（国土交通省）（https://www.geospatial.jp/ckan/dataset/mlit-1km-fromto）を加工して作成
   - chizu: 「登記所備付地図データ」（法務省）を加工して作成。市区町村ごとのデータ名と URL は chizu.source_file にあります
+  - vegetation: 「現存植生図2024」（環境省 生物多様性センター）（https://www.geospatial.jp/ckan/dataset/biodic_veg2024）を加工して作成
 image: cover.png
 topics:
   - G空間情報センター
@@ -58,6 +61,13 @@ topics:
   - 不動産登記
   - 法務省
   - 法務局
+  - 植生図
+  - 現存植生図
+  - 植生自然度
+  - 植物群落
+  - 自然環境保全基礎調査
+  - 生物多様性センター
+  - 環境省
 language: ja
 # テーブルごとのライセンスはテーブルの tabledoc.yml に書く（people_flow と chizu は別の利用規約）
 licenses:
@@ -86,6 +96,9 @@ sources:
   - id: minji05_00494
     title: 法務省 地図データのＧ空間情報センターを介した一般公開について
     url: https://www.moj.go.jp/MINJI/minji05_00494.html
+  - id: biodic_veg2024
+    title: 現存植生図2024（G空間情報センター）
+    url: https://www.geospatial.jp/ckan/dataset/biodic_veg2024
 
 contributors:
   - id: links
@@ -100,6 +113,10 @@ contributors:
     title: 法務省
     url: https://www.moj.go.jp/
     roles: [rightsHolder]
+  - id: biodic
+    title: 環境省 自然環境局 生物多様性センター
+    url: https://www.biodic.go.jp/
+    roles: [rightsHolder]
 
 spatial_coverage: [JP]
 update_frequency: irregular
@@ -110,5 +127,7 @@ schemas:
     title: 全国の人流オープンデータ
   - name: chizu
     title: 登記所備付地図
+  - name: vegetation
+    title: 現存植生図2024
 
-synonyms: [人流データ, 滞在人口, 人出, 混雑, 来訪者, 流入人口, 公図, 登記所備付地図]
+synonyms: [人流データ, 滞在人口, 人出, 混雑, 来訪者, 流入人口, 公図, 登記所備付地図, 植生図, 植生自然度]
