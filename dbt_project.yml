@@ -48,3 +48,13 @@ models:
       # 設定はスキーマに付く (dbt は __dbt_tmp に書いてから改名するので、テーブルに付けても効かない)
       # PR のビルド確認（ci/profiles.yml、target ci）は DuckLake でないので付けない
       +pre-hook: "{{ \"CALL geospatial.set_option('parquet_row_group_size', 16384, schema => 'chizu')\" if target.name != 'ci' else '' }}"
+    vegetation:
+      # ポリゴンは全国で数百万行あるので、raw と stg はテーブルにせず mart の中で展開する
+      raw:
+        +materialized: ephemeral
+      stg:
+        +materialized: ephemeral
+      # 地図の範囲で引くので、行グループを 2,048 行にする。1 行が平均 0.6KB（zstd）なので 1 つ 1.2MB 前後。
+      # 設定はスキーマに付く (dbt は __dbt_tmp に書いてから改名するので、テーブルに付けても効かない)
+      # PR のビルド確認（ci/profiles.yml、target ci）は DuckLake でないので付けない
+      +pre-hook: "{{ \"CALL geospatial.set_option('parquet_row_group_size', 2048, schema => 'vegetation')\" if target.name != 'ci' else '' }}"

@@ -9,6 +9,7 @@
 | [Project LINKS](https://www.mlit.go.jp/links/)（国土交通省 総合政策局 情報政策課）がG空間情報センターの[組織 sosei-joho](https://www.geospatial.jp/ckan/organization/sosei-joho)で公開しているオープンデータ（2024・2025 年度） | `links` |
 | [全国の人流オープンデータ（1kmメッシュ、市区町村単位発地別）](https://www.geospatial.jp/ckan/dataset/mlit-1km-fromto)（国土交通省） | `people_flow` |
 | 登記所備付地図データ（法務省、[法務省の案内](https://www.moj.go.jp/MINJI/minji05_00494.html)） | `chizu` |
+| [現存植生図2024](https://www.geospatial.jp/ckan/dataset/biodic_veg2024)（環境省 生物多様性センター） | `vegetation` |
 
 利用条件はスキーマごとに違います。
 
@@ -27,6 +28,11 @@
 
 - 登記所備付地図データ利用規約にしたがって、使うときは出典（「登記所備付地図データ○○市」（法務省）とデータセットのページ URL）と、加工したものであることを明記してください。市区町村ごとの名前と URL は `chizu.source_file` にあります
 - 他の情報と照合して特定の個人を識別する使い方は、規約で禁止されています
+
+### vegetation
+
+- [公共データ利用規約（第1.0版）（PDL1.0）](https://www.digital.go.jp/resources/open_data/public_data_license_v1.0)に従います。CC BY 4.0 と互換で、商用利用もできます。あわせて[生物多様性センターウェブサイト利用規約](https://www.biodic.go.jp/copyright/terms_of_service.html)も確認してください
+- 使うときは「「現存植生図2024」（環境省 生物多様性センター）（https://www.geospatial.jp/ckan/dataset/biodic_veg2024）を加工して作成」のように、出典と加工したことを書いてください
 
 ### links の加工の内容
 
@@ -202,3 +208,34 @@ GROUP BY crs;
 地図 XML は [mojxml](https://github.com/MIERUNE/mojxml-py) で読み、公共座標を経緯度（JGD2011）に変換します。筆界未定地のもとの筆（筆界未定構成筆）は mojxml が読まないため、lxml で読み直してリストで持ちます。
 
 各データセットには前年と当年の zip があり、新しい年のものだけを取得します。全国で zip が約 100GB あるため、取得した直後に Parquet にして zip は削除します。Parquet が既にある zip は取得し直しません。都道府県を絞るときは環境変数 `CHIZU_PREFECTURES`（都道府県コードのカンマ区切り）を使います。
+
+## テーブル（vegetation スキーマ）
+
+| テーブル | 内容 |
+| --- | --- |
+| `vegetation.polygon` | 1 行が 1 ポリゴン。凡例（群集・群落の名前）と凡例コード、植生区分、植生自然度、作成年度、形と代表点 |
+| `vegetation.source_file` | 取り込んだ GeoPackage。取得した URL と日時、sha256、G空間情報センターでの名前と更新日時 |
+
+使い方:
+
+範囲の中のポリゴンを植生自然度ごとに数える:
+
+```sql
+SELECT naturalness, naturalness_class, count(*) AS polygons
+FROM geospatial.vegetation.polygon
+WHERE lng BETWEEN 131.55 AND 131.65 AND lat BETWEEN 33.2 AND 33.3
+GROUP BY ALL
+ORDER BY naturalness;
+```
+
+### 植生図の注意
+
+- 2000〜2023 年度に地域ごとに順に調査して作成した植生図を、全国でつなげたものです。作成年度（`survey_year`）は地域ごとに違い、古い地域では今の土地利用と違うことがあります
+- 植生自然度（`naturalness`）は植生への人の影響の度合いを 1（市街地等）〜10（自然草原）で表します。自然裸地は 98、開放水域は 99 です
+- 凡例コード（`legend_code`）は大区分・中区分・細区分の各 2 桁をつなげた 6 桁です。凡例の一覧と色分けは[環境ジオポータル](https://geoportal.env.go.jp/)の「現存植生図2024凡例一覧表」にあります
+
+### 変換方法
+
+G空間情報センターの地域ブロックごとの GeoPackage（全国で 12 ファイル、約 8.8GB）を取得し、属性を英語の列名にして型を付けています。値と形は変更していません。代表点は `ST_PointOnSurface` で取った点で、行は代表点のヒルベルト曲線の順に並べています。
+
+GeoPackage は取得した直後に Parquet にして削除します。G空間情報センターの配布物の更新日時が前回と同じものは取得し直しません。ファイルを絞るときは環境変数 `VEGETATION_FILES`（ファイル名のカンマ区切り）を使います。
