@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 内航海運業の事業概況報告（2024年度公開）
-description: |-
-  内航海運業の概況報告として、船舶の用途や船質、進水年、総トン数・載貨重量トン、長さ、馬力等の船舶スペックや航路の起終点、資本金や営業収益等に関する情報を有するデータ(2,274レコード)
+title:
+  ja: 内航海運業の事業概況報告（2024年度公開）
+  en: Business overview reports of domestic shipping operators (published in fiscal 2024)
+description:
+  ja: |-
+    内航海運業の概況報告として、船舶の用途や船質、進水年、総トン数・載貨重量トン、長さ、馬力等の船舶スペックや航路の起終点、資本金や営業収益等に関する情報を有するデータ(2,274レコード)
 
-  元の資料: 内航海運業法登録申請書添付書類(5号様式)(使用船舶の明細)、内航海運業法登録申請書添付書類(6号様式)(内航貨物定期航路事業の明細)、内航海運業法事業概況(1号様式)(申請者の事業概要)、内航海運業事業概況報告書(2号様式)(内航海運業損益明細表)、内航海運業事業概況報告書(3号様式)(固定資産明細表)
+    元の資料: 内航海運業法登録申請書添付書類(5号様式)(使用船舶の明細)、内航海運業法登録申請書添付書類(6号様式)(内航貨物定期航路事業の明細)、内航海運業法事業概況(1号様式)(申請者の事業概要)、内航海運業事業概況報告書(2号様式)(内航海運業損益明細表)、内航海運業事業概況報告書(3号様式)(固定資産明細表)
 
-  G空間情報センターのデータセット links-naikoukaiungyou-2024 の 01_naikoukaiungyou_jigyougaikyouhoukoku.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links-naikoukaiungyou-2024 の 01_naikoukaiungyou_jigyougaikyouhoukoku.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    Business overview reports of domestic shipping operators: vessel specifications such as purpose, hull material, launch year, gross tonnage, deadweight tonnage, length, and horsepower; origin and destination of routes; and capital and operating revenue. 2,274 records.
+
+    Source documents: Attachments to domestic shipping business registration applications (Form 5: details of vessels in use; Form 6: details of scheduled domestic cargo route services), business overview (Form 1: applicant's business summary), and business overview reports of domestic shipping operators (Form 2: income statement; Form 3: fixed assets schedule)
+
+    This table is the file 01_naikoukaiungyou_jigyougaikyouhoukoku.csv of the G-space Information Center dataset links-naikoukaiungyou-2024, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources:
   - id: links-naikoukaiungyou-2024
     url: https://www.geospatial.jp/ckan/dataset/links-naikoukaiungyou-2024
@@ -254,4 +263,4 @@ columns:
     entity: prefecture
   - name: source_sha256
     title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_file の sha256 に当たります
+    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります

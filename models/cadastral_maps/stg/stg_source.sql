@@ -3,7 +3,7 @@
 select
     file,
     city_code,
-    {{ local_government_code('city_code') }} as lg_code,
+    {{ local_government_code('city_code') }} as local_government_code,
     registry_code,
     year,
     title,

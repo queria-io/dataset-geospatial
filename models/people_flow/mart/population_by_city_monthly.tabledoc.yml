@@ -1,10 +1,18 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 市区町村単位発地別の滞在人口（月別）
-description: |-
-  市区町村ごとの滞在人口を、滞在者の居住地で 4 つに分けたものです。1 行が 1 市区町村・1 か月・平休日・時間帯・居住地区分の 1 組で、2019 年 1 月〜2021 年 12 月を収録しています。
+title:
+  ja: 市区町村単位発地別の滞在人口（月別）
+  en: Monthly stay population by municipality and residence category
+description:
+  ja: |-
+    市区町村ごとの滞在人口を、滞在者の居住地で 4 つに分けたものです。1 行が 1 市区町村・1 か月・平休日・時間帯・居住地区分の 1 組で、2019 年 1 月〜2021 年 12 月を収録しています。
 
-  - 居住地区分は、同一市区町村・同一都道府県（ほかの市区町村）・同一地方（ほかの都道府県）・他の地方の 4 つです
-  - 滞在人口は、その月の 1 日あたりの平均です。10 人未満の組は行がありません
+    - 居住地区分は、同一市区町村・同一都道府県（ほかの市区町村）・同一地方（ほかの都道府県）・他の地方の 4 つです
+    - 滞在人口は、その月の 1 日あたりの平均です。10 人未満の組は行がありません
+  en: |-
+    The stay population of each municipality, divided into four categories by the visitors' place of residence. Each row is one combination of municipality, month, weekday or holiday, time of day, and residence category, covering January 2019 to December 2021.
+
+    - The four residence categories are the same municipality, the same prefecture (another municipality), the same region (another prefecture), and another region
+    - The stay population is the average per day in the month. Combinations with fewer than 10 people have no row
 primary_key: [city_code, date, day_type, time_of_day, origin]
 sources: [mlit-1km-fromto]
 licenses:
@@ -23,7 +31,7 @@ columns:
     title: 滞在先の市区町村コード（5 桁）
     description: 政令指定都市は区。2019 年の那珂川市は旧那珂川町の 40305
     entity: city
-  - name: lg_code
+  - name: local_government_code
     title: 滞在先の全国地方公共団体コード
     description: city_code に検査数字を付けた 6 桁
     entity: city
@@ -51,6 +59,6 @@ columns:
     description: 人。1 か月の 1 日あたりの平均。10 以上
   - name: source_sha256
     title: 元のファイル
-    description: 行を読んだ配布物の zip の sha256。people_flow.source_file の sha256 を指す
+    description: 行を読んだ配布物の zip の sha256。people_flow.source_files の sha256 を指す
 metrics:
   - {name: population, agg: sum, expr: population}

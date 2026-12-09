@@ -1,9 +1,16 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 小型無人機等飛行禁止法のレッドゾーン
-description: |-
-  各種空域情報のうちレッドゾーンの情報を有するジオメトリデータ(主要8空港:8レコード)
+title:
+  ja: 小型無人機等飛行禁止法のレッドゾーン
+  en: Red zones of the Act on Prohibition of Flight of Small Unmanned Aircraft
+description:
+  ja: |-
+    各種空域情報のうちレッドゾーンの情報を有するジオメトリデータ(主要8空港:8レコード)
 
-  G空間情報センターのデータセット links-mujinkoukuukihikoukeikaku-2024 の 05_kakusyukuuikijyouhou_redzone.geojson を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links-mujinkoukuukihikoukeikaku-2024 の 05_kakusyukuuikijyouhou_redzone.geojson を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    Geometry data of the red zones, among the various airspace data. 8 records for the 8 major airports.
+
+    This table is the file 05_kakusyukuuikijyouhou_redzone.geojson of the G-space Information Center dataset links-mujinkoukuukihikoukeikaku-2024, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources: [links-mujinkoukuukihikoukeikaku-2024]
 columns:
   - name: name
@@ -12,4 +19,4 @@ columns:
   - name: geometry
   - name: source_sha256
     title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_file の sha256 に当たります
+    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります

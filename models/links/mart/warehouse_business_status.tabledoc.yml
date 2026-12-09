@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 倉庫事業経営状況報告書
-description: |-
-  倉庫経営状況として、倉庫保有棟数、貸借対照表(資産・負債、投資、自己株式等)、損益計算書(倉庫業収入・費用、倉庫業損益等)等に関する情報を有するデータ(2,095レコード)
+title:
+  ja: 倉庫事業経営状況報告書
+  en: Warehouse business management status reports
+description:
+  ja: |-
+    倉庫経営状況として、倉庫保有棟数、貸借対照表(資産・負債、投資、自己株式等)、損益計算書(倉庫業収入・費用、倉庫業損益等)等に関する情報を有するデータ(2,095レコード)
 
-  元の資料: 倉庫事業経営状況報告書
+    元の資料: 倉庫事業経営状況報告書
 
-  G空間情報センターのデータセット links-soukogyou-2025 の 02_soukojigyou_keieijyoukyouhoukoku.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links-soukogyou-2025 の 02_soukojigyou_keieijyoukyouhoukoku.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    Warehouse management status: number of warehouse buildings held, balance sheet (assets and liabilities, investments, treasury stock, etc.), and income statement (warehouse business revenue and expenses, warehouse business profit and loss, etc.). 2,095 records.
+
+    Source documents: Warehouse business management status report
+
+    This table is the file 02_soukojigyou_keieijyoukyouhoukoku.csv of the G-space Information Center dataset links-soukogyou-2025, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources:
   - id: links-soukogyou-2025
     url: https://www.geospatial.jp/ckan/dataset/links-soukogyou-2025
@@ -659,4 +668,4 @@ columns:
     description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
   - name: source_sha256
     title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_file の sha256 に当たります
+    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります

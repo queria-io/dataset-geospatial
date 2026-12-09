@@ -6,6 +6,6 @@ with polygon as (
     join {{ ref('stg_vegetation_source_file') }} f on f.file = p.source_gpkg
 )
 
-select * exclude (point, source_sha256), st_x(point) as lng, st_y(point) as lat, source_sha256
+select * exclude (point, source_sha256), st_x(point) as longitude, st_y(point) as latitude, source_sha256
 from polygon
-order by st_hilbert(lng, lat, {'min_x': 122.0, 'min_y': 20.0, 'max_x': 154.5, 'max_y': 46.0}::box_2d)
+order by st_hilbert(longitude, latitude, {'min_x': 122.0, 'min_y': 20.0, 'max_x': 154.5, 'max_y': 46.0}::box_2d)

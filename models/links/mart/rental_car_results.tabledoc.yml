@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 貸渡実績報告書（レンタカー）
-description: |-
-  本データは、全国の事務所を対象に、2023・2024年度における乗用車、マイクロバス、トラック、特殊用途車、二輪車別の車種別車両数、延貸渡回数、延貸渡日車数、延走行キロ、延貸渡料金に関する情報をデータ化したものです。(8,305レコード)
+title:
+  ja: 貸渡実績報告書（レンタカー）
+  en: Rental results reports (rental cars)
+description:
+  ja: |-
+    本データは、全国の事務所を対象に、2023・2024年度における乗用車、マイクロバス、トラック、特殊用途車、二輪車別の車種別車両数、延貸渡回数、延貸渡日車数、延走行キロ、延貸渡料金に関する情報をデータ化したものです。(8,305レコード)
 
-  元の資料: 貸渡実績報告書(様式1)、国土数値情報 行政ポリゴン
+    元の資料: 貸渡実績報告書(様式1)、国土数値情報 行政ポリゴン
 
-  G空間情報センターのデータセット links-rentacars-2025 の 01_yousiki1_kashiwatashijissekihoukokusho.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links-rentacars-2025 の 01_yousiki1_kashiwatashijissekihoukokusho.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    For offices nationwide, in fiscal 2023 and 2024, the number of vehicles by type (passenger cars, microbuses, trucks, special-purpose vehicles, motorcycles), total number of rentals, total vehicle-days rented, total distance traveled, and total rental fees. 8,305 records.
+
+    Source documents: Rental results report (Form 1) and Administrative Area Polygons of the National Land Numerical Information
+
+    This table is the file 01_yousiki1_kashiwatashijissekihoukokusho.csv of the G-space Information Center dataset links-rentacars-2025, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources: [links-rentacars-2025]
 columns:
   - name: director_of_transport_branch
@@ -193,11 +202,11 @@ columns:
   - name: number_of_rental_vehicles_total
     title: 貸渡車両数_計
     description: '単位: 両'
-  - name: prefecture_name
+  - name: prefecture
     title: 都道府県名
   - name: sub_prefectural_name
     title: 支庁・振興局名
-  - name: county_or_designated_city_name
+  - name: county_or_designated_city_and_county
     title: 郡・政令都市名
   - name: city_ward_town_name
     title: 市区町村名
@@ -205,11 +214,11 @@ columns:
     title: 行政区域コード
   - name: prefecture_code
     title: 都道府県コード
-    description: prefecture_name の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+    description: prefecture の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
     entity: prefecture
   - name: geometry
     title: 地点
     description: 緯度・経度の列から作った点。日本の範囲（北緯 20〜46 度・東経 122〜154 度）から外れる値は NULL
   - name: source_sha256
     title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_file の sha256 に当たります
+    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります

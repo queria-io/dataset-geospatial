@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 鉄道統計年報 貸借対照表
-description: |-
-  貸借対照表は、流動資産、固定資産、繰延資産、資産合計、流動負債、固定負債、引当金、負債合計、資本金、法定余剰金、利益余剰金、資本合計に関する情報を有するデータです。(2,308レコード)
+title:
+  ja: 鉄道統計年報 貸借対照表
+  en: "Annual Railway Statistics: balance sheet"
+description:
+  ja: |-
+    貸借対照表は、流動資産、固定資産、繰延資産、資産合計、流動負債、固定負債、引当金、負債合計、資本金、法定余剰金、利益余剰金、資本合計に関する情報を有するデータです。(2,308レコード)
 
-  元の資料: 鉄道統計年報
+    元の資料: 鉄道統計年報
 
-  G空間情報センターのデータセット links-tetsudoujigyou-2025 の 06_tetsudou_taisyakutaisyouhyou.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links-tetsudoujigyou-2025 の 06_tetsudou_taisyakutaisyouhyou.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    Balance sheet data: current assets, fixed assets, deferred assets, total assets, current liabilities, fixed liabilities, provisions, total liabilities, capital stock, legal surplus, retained earnings, and total equity. 2,308 records.
+
+    Source documents: Annual Railway Statistics
+
+    This table is the file 06_tetsudou_taisyakutaisyouhyou.csv of the G-space Information Center dataset links-tetsudoujigyou-2025, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources:
   - id: links-tetsudoujigyou-2025
     url: https://www.geospatial.jp/ckan/dataset/links-tetsudoujigyou-2025
@@ -244,4 +253,4 @@ columns:
     description: '単位: 千円'
   - name: source_sha256
     title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_file の sha256 に当たります
+    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります

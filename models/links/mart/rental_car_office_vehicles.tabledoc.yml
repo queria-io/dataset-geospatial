@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 事務所別車種別配置車両数一覧（レンタカー）
-description: |-
-  本データは、全国の事務所を対象に、2024年度における乗用車、マイクロバス、トラック、特殊用途車、二輪車別の保有車両数、事業所数に関する情報をデータ化したものです。(14,934レコード)
+title:
+  ja: 事務所別車種別配置車両数一覧（レンタカー）
+  en: Number of vehicles by type deployed at each office (rental cars)
+description:
+  ja: |-
+    本データは、全国の事務所を対象に、2024年度における乗用車、マイクロバス、トラック、特殊用途車、二輪車別の保有車両数、事業所数に関する情報をデータ化したものです。(14,934レコード)
 
-  元の資料: 事務所別車種別配置車両数一覧(様式2)
+    元の資料: 事務所別車種別配置車両数一覧(様式2)
 
-  G空間情報センターのデータセット links-rentacars-2025 の 02_yousiki2_haisyasyaryousuu.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links-rentacars-2025 の 02_yousiki2_haisyasyaryousuu.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    For offices nationwide, the number of vehicles held in fiscal 2024 by type (passenger cars, microbuses, trucks, special-purpose vehicles, motorcycles) and the number of offices. 14,934 records.
+
+    Source documents: List of the number of vehicles by type deployed at each office (Form 2)
+
+    This table is the file 02_yousiki2_haisyasyaryousuu.csv of the G-space Information Center dataset links-rentacars-2025, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources:
   - id: links-rentacars-2025
     url: https://www.geospatial.jp/ckan/dataset/links-rentacars-2025
@@ -62,4 +71,4 @@ columns:
     entity: prefecture
   - name: source_sha256
     title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_file の sha256 に当たります
+    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります

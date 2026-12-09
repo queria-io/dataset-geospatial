@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 内航船舶輸送統計調査（積地・揚地の港の組）
-description: |-
-  内航船舶の輸送実態として、積地・揚地別の総トン数・載貨重量トン数、平均積載率・貨物の重量・輸送距離等に関する情報を有するデータ(47,510レコード) ※元データ(内航船舶輸送統計調査データ)には、元々「積地・揚地の港名(B,D列)」は付与されている一方で、「積地・揚地の都道府県名(C,E列)」は付与されていない。同一名の港湾が複数都道府県に存在する場合(例:鹿島港は茨城県と佐賀県に存在)には、正解データである正しい都道府県を判定することは難しいため、積地・揚地の都道府県名(C,E列)のセルをブランク(空欄)としている。 ※元データに積地・揚地の都道府県名(C,E列)は付与されていないため、国土数値情報の港湾データ(※1)をもとに、港湾名をキーとして都道府県名を付与。なお、元データの積地・揚地の港名(B,D列)のうち国土数値情報の港湾データに存在しないものはブランクとしている。 ※1:https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-C02-v3_2.html
+title:
+  ja: 内航船舶輸送統計調査（積地・揚地の港の組）
+  en: Domestic Vessel Transport Statistics Survey (pairs of loading and unloading ports)
+description:
+  ja: |-
+    内航船舶の輸送実態として、積地・揚地別の総トン数・載貨重量トン数、平均積載率・貨物の重量・輸送距離等に関する情報を有するデータ(47,510レコード) ※元データ(内航船舶輸送統計調査データ)には、元々「積地・揚地の港名(B,D列)」は付与されている一方で、「積地・揚地の都道府県名(C,E列)」は付与されていない。同一名の港湾が複数都道府県に存在する場合(例:鹿島港は茨城県と佐賀県に存在)には、正解データである正しい都道府県を判定することは難しいため、積地・揚地の都道府県名(C,E列)のセルをブランク(空欄)としている。 ※元データに積地・揚地の都道府県名(C,E列)は付与されていないため、国土数値情報の港湾データ(※1)をもとに、港湾名をキーとして都道府県名を付与。なお、元データの積地・揚地の港名(B,D列)のうち国土数値情報の港湾データに存在しないものはブランクとしている。 ※1:https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-C02-v3_2.html
 
-  元の資料: 内航船舶輸送統計調査
+    元の資料: 内航船舶輸送統計調査
 
-  G空間情報センターのデータセット links-modalshift-2024 の 01_naikousenpakuyusoutoukeichousa.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links-modalshift-2024 の 01_naikousenpakuyusoutoukeichousa.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    Domestic vessel transport by loading and unloading port: gross tonnage and deadweight tonnage, average load factor, cargo weight, and transport distance. 47,510 records. The original data (Domestic Vessel Transport Statistics Survey) has the loading and unloading port names (columns B and D) but not the prefecture names (columns C and E). The prefecture names were added using the port names as keys, based on the Port data of the National Land Numerical Information (https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-C02-v3_2.html). The prefecture is left blank when ports with the same name exist in several prefectures (for example, Kashima Port exists in Ibaraki and Saga) because the correct prefecture cannot be determined, and a port name is left blank when it does not exist in the Port data.
+
+    Source documents: Domestic Vessel Transport Statistics Survey
+
+    This table is the file 01_naikousenpakuyusoutoukeichousa.csv of the G-space Information Center dataset links-modalshift-2024, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources:
   - id: links-modalshift-2024
     url: https://www.geospatial.jp/ckan/dataset/links-modalshift-2024
@@ -15,11 +24,11 @@ columns:
     description: '単位: 年'
   - name: loading_port_name
     title: 積地_港名
-  - name: loading_port_prefecture_name
+  - name: loading_port_prefecture
     title: 積地_都道府県名
   - name: unloading_port_name
     title: 揚地_港名
-  - name: unloading_port_prefecture_name
+  - name: unloading_port_prefecture
     title: 揚地_都道府県名
   - name: sample_size
     title: サンプル数
@@ -134,12 +143,12 @@ columns:
     description: '単位: 度'
   - name: loading_prefecture_code
     title: 都道府県コード
-    description: loading_port_prefecture_name の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+    description: loading_port_prefecture の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
     entity: prefecture
   - name: unloading_prefecture_code
     title: 都道府県コード
-    description: unloading_port_prefecture_name の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+    description: unloading_port_prefecture の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
     entity: prefecture
   - name: source_sha256
     title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_file の sha256 に当たります
+    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります

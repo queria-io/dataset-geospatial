@@ -13,8 +13,8 @@ select
     m.prefecture_code,
     m.prefecture,
     m.city_code,
-    m.lg_code,
-    m.city_name,
+    m.local_government_code,
+    m.city_and_county,
     m.address,
     r.region_code,
     r.region

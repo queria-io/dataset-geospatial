@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 宿泊旅行統計調査（都道府県別の延べ宿泊者数）
-description: |-
-  宿泊旅行統計調査データをもとに、都道府県単位で従業者規模別・滞在目的別(観光目的50%未満/以上による区分)の延べ宿泊者数を国内外旅行者の区分で、2021~2024年の時系列に集計を行いデータ化したものです(188レコード)。
+title:
+  ja: 宿泊旅行統計調査（都道府県別の延べ宿泊者数）
+  en: Overnight Travel Statistics Survey (total overnight guests by prefecture)
+description:
+  ja: |-
+    宿泊旅行統計調査データをもとに、都道府県単位で従業者規模別・滞在目的別(観光目的50%未満/以上による区分)の延べ宿泊者数を国内外旅行者の区分で、2021~2024年の時系列に集計を行いデータ化したものです(188レコード)。
 
-  元の資料: 宿泊旅行統計調査
+    元の資料: 宿泊旅行統計調査
 
-  G空間情報センターのデータセット links_kankoutoukei_2025 の 01_syukuhakuryokoutoukeityousa.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links_kankoutoukei_2025 の 01_syukuhakuryokoutoukeityousa.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    Total overnight guests from the Overnight Travel Statistics Survey, aggregated by prefecture, by size of establishment by number of employees and by purpose of stay (under or over 50% sightseeing), for domestic and foreign travelers, as a time series for 2021 to 2024. 188 records.
+
+    Source documents: Overnight Travel Statistics Survey
+
+    This table is the file 01_syukuhakuryokoutoukeityousa.csv of the G-space Information Center dataset links_kankoutoukei_2025, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources:
   - id: links_kankoutoukei_2025
     url: https://www.geospatial.jp/ckan/dataset/links_kankoutoukei_2025
@@ -108,4 +117,4 @@ columns:
     description: '単位: 人'
   - name: source_sha256
     title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_file の sha256 に当たります
+    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
