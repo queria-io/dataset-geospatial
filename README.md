@@ -105,12 +105,12 @@ LIMIT 20;
 
 使い方:
 
-駅の周りの休日の昼の人出を、2019〜2021 年の 4 月で比べる（駅は国土数値情報の `nlftp.railway.station`）:
+駅の周りの休日の昼の人出を、2019〜2021 年の 4 月で比べる（駅は国土数値情報の `nlftp.railway.stations`）:
 
 ```sql
 WITH station_mesh AS (
     SELECT DISTINCT s.station_name, m.mesh_code
-    FROM nlftp.railway.station AS s
+    FROM nlftp.railway.stations AS s
     JOIN geospatial.people_flow.meshes_1km AS m ON ST_Contains(m.geometry, s.geometry)
     WHERE s.station_name IN ('新宿', '渋谷') AND m.prefecture_code = '13'
 )
@@ -125,13 +125,13 @@ ORDER BY station_name, date;
 
 駅の代表点は路線ごとにあるので、1 つの駅が複数のメッシュにかかることがあります。
 
-平日の昼の滞在人口を、国勢調査の夜間人口（`e_stat.census.population_mesh_1km`）と比べる:
+平日の昼の滞在人口を、国勢調査の夜間人口（`e_stat.census.population_by_mesh_1km`）と比べる:
 
 ```sql
 SELECT p.mesh_code, p.population AS weekday_daytime, c.value AS census_population,
        round(p.population / c.value, 1) AS ratio
 FROM geospatial.people_flow.population_by_mesh_1km_monthly AS p
-JOIN e_stat.census.population_mesh_1km AS c ON c.mesh_code = p.mesh_code AND c.cat01 = '0010'
+JOIN e_stat.census.population_by_mesh_1km AS c ON c.mesh_code = p.mesh_code AND c.item_code = '0010'
 WHERE p.date = '2019-10-01' AND p.day_type = '平日' AND p.time_of_day = '昼'
   AND p.prefecture_code = '13' AND c.value >= 100
 ORDER BY ratio DESC;
