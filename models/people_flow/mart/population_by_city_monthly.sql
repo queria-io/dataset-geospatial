@@ -3,7 +3,7 @@
 select
     p.prefecture_code,
     p.city_code,
-    p.lg_code,
+    p.local_government_code,
     p.date,
     p.year,
     p.month,

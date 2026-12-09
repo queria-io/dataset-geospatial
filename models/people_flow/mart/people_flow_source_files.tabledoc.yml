@@ -3,12 +3,12 @@ title: 元のファイル
 description: |-
   全国の人流オープンデータの配布物のうち、取り込んだ zip の一覧です。1 行が 1 つの zip で、取得した URL・掲載ページ・取得日時と、zip の sha256 を持ちます。
 
-  - people_flow.mesh_population と people_flow.city_population_by_origin の source_sha256 がこのテーブルの sha256 を指します
-  - zip 本体は保存していません。url から取得できます
+  - people_flow.population_by_mesh_1km_monthly と people_flow.population_by_city_monthly の source_sha256 がこのテーブルの sha256 を指します
+  - zip 本体は保存していません。source_url から取得できます
 primary_key: [file]
 sources: [mlit-1km-fromto]
 columns:
-  - name: url
+  - name: source_url
     title: zip の URL
   - name: page_url
     title: 掲載ページの URL

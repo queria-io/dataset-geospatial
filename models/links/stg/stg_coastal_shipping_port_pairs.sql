@@ -3,9 +3,9 @@
 select
     "YEAR" as year,
     "LOADING PORT_NAME" as loading_port_name,
-    "LOADING PORT_PREFECTURE NAME" as loading_port_prefecture_name,
+    "LOADING PORT_PREFECTURE NAME" as loading_port_prefecture,
     "UNLOADING PORT_NAME" as unloading_port_name,
-    "UNLOADING PORT_PREFECTURE NAME" as unloading_port_prefecture_name,
+    "UNLOADING PORT_PREFECTURE NAME" as unloading_port_prefecture,
     "SAMPLE SIZE" as sample_size,
     "AVERAGE_GROSS TONNAGE" as average_gross_tonnage,
     "AVERAGE_DEAD WEIGHT TONNAGE" as average_dead_weight_tonnage,

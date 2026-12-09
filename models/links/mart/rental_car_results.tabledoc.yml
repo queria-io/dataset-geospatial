@@ -193,11 +193,11 @@ columns:
   - name: number_of_rental_vehicles_total
     title: 貸渡車両数_計
     description: '単位: 両'
-  - name: prefecture_name
+  - name: prefecture
     title: 都道府県名
   - name: sub_prefectural_name
     title: 支庁・振興局名
-  - name: county_or_designated_city_name
+  - name: county_or_designated_city_and_county
     title: 郡・政令都市名
   - name: city_ward_town_name
     title: 市区町村名
@@ -205,11 +205,11 @@ columns:
     title: 行政区域コード
   - name: prefecture_code
     title: 都道府県コード
-    description: prefecture_name の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+    description: prefecture の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
     entity: prefecture
   - name: geometry
     title: 地点
     description: 緯度・経度の列から作った点。日本の範囲（北緯 20〜46 度・東経 122〜154 度）から外れる値は NULL
   - name: source_sha256
     title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_file の sha256 に当たります
+    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります

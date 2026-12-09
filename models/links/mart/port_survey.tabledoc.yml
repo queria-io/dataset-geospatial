@@ -17,7 +17,7 @@ columns:
   - name: year
     title: 調査年(西暦)
     description: '単位: 年。秘匿化: 原票をもとに集計化'
-  - name: prefecture_name
+  - name: prefecture
     title: 都道府県名
     description: '秘匿化: 原票をもとに集計化'
   - name: number_of_berths
@@ -255,12 +255,12 @@ columns:
   - name: import_portion_empty_countainer
     title: 移入_空コンテナ又は空シャーシの割合(%)
     description: '単位: %。秘匿化: 原票をもとに集計化'
-  - name: lon
-  - name: lat
+  - name: longitude
+  - name: latitude
   - name: prefecture_code
     title: 都道府県コード
-    description: prefecture_name の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+    description: prefecture の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
     entity: prefecture
   - name: source_sha256
     title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_file の sha256 に当たります
+    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります

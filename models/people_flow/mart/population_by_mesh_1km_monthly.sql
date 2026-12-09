@@ -10,9 +10,9 @@ select
     p.population,
     p.prefecture_code,
     p.city_code,
-    p.lg_code,
-    p.lng,
-    p.lat,
+    p.local_government_code,
+    p.longitude,
+    p.latitude,
     f.sha256 as source_sha256
 from {{ ref('stg_mesh_population') }} p
 join {{ ref('stg_people_flow_source_file') }} f on f.file = p.source_zip

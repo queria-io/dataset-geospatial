@@ -3,14 +3,14 @@ title: 元のファイル
 description: |-
   現存植生図2024 の配布物のうち、取り込んだ GeoPackage の一覧です。1 行が 1 ファイル（地域ブロック、または地域ブロックの前半・後半）で、取得した URL・掲載ページ・取得日時と、ファイルの sha256 を持ちます。
 
-  - vegetation.polygon の source_sha256 がこのテーブルの sha256 を指します
-  - GeoPackage 本体は保存していません。url から取得できます
+  - vegetation.polygons の source_sha256 がこのテーブルの sha256 を指します
+  - GeoPackage 本体は保存していません。source_url から取得できます
 primary_key: [file]
 sources: [biodic_veg2024]
 licenses:
   - JP-PDL-1.0
 columns:
-  - name: url
+  - name: source_url
     title: GeoPackage の URL
   - name: page_url
     title: 掲載ページの URL

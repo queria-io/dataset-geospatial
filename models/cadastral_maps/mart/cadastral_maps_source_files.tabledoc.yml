@@ -4,13 +4,13 @@ description: |-
   取り込んだ登記所備付地図データの一覧です。1 行が G空間情報センターの 1 データセット（市区町村の 1 登記所）の zip で、取得した URL・取得日時と、zip の sha256 を持ちます。
 
   - 使うときの出典には title と page_url を書いてください
-  - chizu.parcel の source_sha256 がこのテーブルの sha256 を指します
-  - zip 本体は保存していません。url から取得できます
+  - cadastral_maps.parcels の source_sha256 がこのテーブルの sha256 を指します
+  - zip 本体は保存していません。source_url から取得できます
 primary_key: [file]
 licenses:
   - JP-MOJ-CHIZU
 columns:
-  - name: url
+  - name: source_url
     title: zip の URL
   - name: page_url
     title: ページ URL
@@ -36,7 +36,7 @@ columns:
   - name: city_code
     title: 市区町村コード（5 桁）
     entity: city
-  - name: lg_code
+  - name: local_government_code
     title: 全国地方公共団体コード
     entity: city
   - name: registry_code

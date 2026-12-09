@@ -2,9 +2,9 @@
 
 select
     "都道府県コード_発地" as prefecture_code_origin,
-    "都道府県名_発地" as prefecture_name_origin,
+    "都道府県名_発地" as origin_prefecture,
     "都道府県コード_着地" as prefecture_code_destination,
-    "都道府県名_着地" as prefecture_name_destination,
+    "都道府県名_着地" as destination_prefecture,
     "調査年" as survey_year,
     "サンプル数" as sample_size,
     "平均_最大積載量" as average_maximum_load_capacity_kg,

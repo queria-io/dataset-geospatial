@@ -15,11 +15,11 @@ columns:
     description: '単位: 年'
   - name: loading_port_name
     title: 積地_港名
-  - name: loading_port_prefecture_name
+  - name: loading_port_prefecture
     title: 積地_都道府県名
   - name: unloading_port_name
     title: 揚地_港名
-  - name: unloading_port_prefecture_name
+  - name: unloading_port_prefecture
     title: 揚地_都道府県名
   - name: sample_size
     title: サンプル数
@@ -134,12 +134,12 @@ columns:
     description: '単位: 度'
   - name: loading_prefecture_code
     title: 都道府県コード
-    description: loading_port_prefecture_name の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+    description: loading_port_prefecture の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
     entity: prefecture
   - name: unloading_prefecture_code
     title: 都道府県コード
-    description: unloading_port_prefecture_name の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+    description: unloading_port_prefecture の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
     entity: prefecture
   - name: source_sha256
     title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_file の sha256 に当たります
+    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります

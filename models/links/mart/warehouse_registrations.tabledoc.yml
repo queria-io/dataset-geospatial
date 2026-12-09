@@ -187,37 +187,37 @@ columns:
     dimension: categorical
   - name: business_location_administrative_area_code
     title: 事業者所在地_行政区域コード
-  - name: business_location_prefecture_name
+  - name: business_location_prefecture
     title: 事業者所在地_都道府県名
   - name: business_location_subprefecture_name
     title: 事業者所在地_支庁・振興局名
-  - name: business_location_county_or_designated_city_name
+  - name: business_location_county_or_designated_city_and_county
     title: 事業者所在地_郡・政令都市名
-  - name: business_location_municipality_name
+  - name: business_location_city_and_county
     title: 事業者所在地_市区町村名
   - name: office_location_administrative_area_code
     title: 営業所所在地_行政区域コード
-  - name: office_location_prefecture_name
+  - name: office_location_prefecture
     title: 営業所所在地_都道府県名
   - name: office_location_subprefecture_name
     title: 営業所所在地_支庁・振興局名
-  - name: office_location_county_or_designated_city_name
+  - name: office_location_county_or_designated_city_and_county
     title: 営業所所在地_郡・政令都市名
-  - name: office_location_municipality_name
+  - name: office_location_city_and_county
     title: 営業所所在地_市区町村名
   - name: warehouse_location_administrative_area_code
     title: 倉庫所在地_行政区域コード
-  - name: warehouse_location_prefecture_name
+  - name: warehouse_location_prefecture
     title: 倉庫所在地_都道府県名
   - name: warehouse_location_subprefecture_name
     title: 倉庫所在地_支庁・振興局名
-  - name: warehouse_location_county_or_designated_city_name
+  - name: warehouse_location_county_or_designated_city_and_county
     title: 倉庫所在地_郡・政令都市名
-  - name: warehouse_location_municipality_name
+  - name: warehouse_location_city_and_county
     title: 倉庫所在地_市区町村名
   - name: geometry
     title: 地点
     description: 緯度・経度の列から作った点。日本の範囲（北緯 20〜46 度・東経 122〜154 度）から外れる値は NULL
   - name: source_sha256
     title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_file の sha256 に当たります
+    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります

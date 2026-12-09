@@ -26,11 +26,11 @@ columns:
     title: 市区町村コード（5 桁）
     description: 政令指定都市は区
     entity: city
-  - name: lg_code
+  - name: local_government_code
     title: 全国地方公共団体コード
     description: city_code に検査数字を付けた 6 桁
     entity: city
-  - name: city_name
+  - name: city_and_county
     title: 市区町村名
     description: 郡名つき（筑紫郡那珂川町）
   - name: address

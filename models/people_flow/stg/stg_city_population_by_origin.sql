@@ -3,7 +3,7 @@
 select
     prefcode as prefecture_code,
     citycode as city_code,
-    {{ local_government_code('citycode') }} as lg_code,
+    {{ local_government_code('citycode') }} as local_government_code,
     make_date(cast(year as integer), cast(month as integer), 1) as date,
     cast(year as integer) as year,
     cast(month as integer) as month,

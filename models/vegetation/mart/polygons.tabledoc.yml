@@ -6,7 +6,7 @@ description: |-
   - 2000〜2023 年度に地域ごとに順に調査して作成した植生図を、全国でつなげたものです。地域ごとに作成年度（survey_year）が違います
   - 凡例は植物社会学的な群落分類による群集・群落の名前で、全国で 876 あります。凡例コード（legend_code）は大区分・中区分・細区分の各 2 桁をつなげた 6 桁です
   - 植生自然度（naturalness）は植生への人の影響の度合いを 1（市街地等）〜10（自然草原）で表します。自然裸地は 98、開放水域は 99 です
-  - 代表点の緯度経度（lng・lat）で並べてあるので、範囲で絞り込むと速く読めます
+  - 代表点の緯度経度（longitude・latitude）で並べてあるので、範囲で絞り込むと速く読めます
 primary_key: [fid]
 sources: [biodic_veg2024]
 licenses:
@@ -56,12 +56,12 @@ columns:
   - name: geometry
     title: ジオメトリ
     description: ポリゴンの形（経緯度 JGD2011）
-  - name: lng
+  - name: longitude
     title: 経度
     description: 代表点（ポリゴンの内側に取った点）
-  - name: lat
+  - name: latitude
     title: 緯度
     description: 代表点（ポリゴンの内側に取った点）
   - name: source_sha256
     title: 元のファイル
-    description: ポリゴンが載っていた GeoPackage の sha256。vegetation.source_file の sha256 を指す
+    description: ポリゴンが載っていた GeoPackage の sha256。vegetation.source_files の sha256 を指す

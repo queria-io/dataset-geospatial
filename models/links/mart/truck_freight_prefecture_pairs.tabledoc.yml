@@ -10,11 +10,11 @@ sources: [links-modalshift-2024]
 columns:
   - name: prefecture_code_origin
     title: 都道府県コード_発地
-  - name: prefecture_name_origin
+  - name: origin_prefecture
     title: 都道府県名_発地
   - name: prefecture_code_destination
     title: 都道府県コード_着地
-  - name: prefecture_name_destination
+  - name: destination_prefecture
     title: 都道府県名_着地
   - name: survey_year
     title: 調査年
@@ -69,12 +69,12 @@ columns:
     description: '単位: 度'
   - name: origin_prefecture_code
     title: 都道府県コード
-    description: prefecture_name_origin の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+    description: origin_prefecture の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
     entity: prefecture
   - name: destination_prefecture_code
     title: 都道府県コード
-    description: prefecture_name_destination の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+    description: destination_prefecture の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
     entity: prefecture
   - name: source_sha256
     title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_file の sha256 に当たります
+    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
