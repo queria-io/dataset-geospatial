@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 一般旅客自動車運送事業の事業概況報告（乗合・貸切・乗用）
-description: |-
-  財務に関する事業概況報告書は、報告事業種別(路線バス、貸切バス、タクシー)、経営形態、資本金、発行済株式数、事業の名称、従業員数、営業収入、営業収益、営業費用、営業損益、営業外収益、営業外損益、特別損益、法人税、投資その他の資産等に関する情報を、ランク化及び偏差値により秘匿化したデータ化です。(1,036レコード)
+title:
+  ja: 一般旅客自動車運送事業の事業概況報告（乗合・貸切・乗用）
+  en: Business overview reports of passenger motor vehicle transport businesses (route buses, chartered buses, taxis)
+description:
+  ja: |-
+    財務に関する事業概況報告書は、報告事業種別(路線バス、貸切バス、タクシー)、経営形態、資本金、発行済株式数、事業の名称、従業員数、営業収入、営業収益、営業費用、営業損益、営業外収益、営業外損益、特別損益、法人税、投資その他の資産等に関する情報を、ランク化及び偏差値により秘匿化したデータです。(1,036レコード)
 
-  元の資料: 一般旅客自動車運送事業 事業概況報告書(乗合・貸切・乗用)
+    元の資料: 一般旅客自動車運送事業 事業概況報告書(乗合・貸切・乗用)
 
-  G空間情報センターのデータセット links-ippanryokyaku-2025 の 04_ippanryokyakujidousya_jigyougaikyou.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links-ippanryokyaku-2025 の 04_ippanryokyakujidousya_jigyougaikyou.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    Financial business overview reports: reported business type (route bus, chartered bus, taxi), form of management, capital, number of issued shares, business name, number of employees, operating revenue, operating income, operating expenses, operating profit and loss, non-operating income, non-operating profit and loss, extraordinary profit and loss, corporate tax, and investments and other assets. Values are anonymized by converting them to ranks and deviation values. 1,036 records.
+
+    Source documents: Business overview report of the general passenger motor vehicle transport business (route, chartered, and passenger)
+
+    This table is the file 04_ippanryokyakujidousya_jigyougaikyou.csv of the G-space Information Center dataset links-ippanryokyaku-2025, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources: [links-ippanryokyaku-2025]
 columns:
   - name: year

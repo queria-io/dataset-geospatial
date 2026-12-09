@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 自家用有償旅客運送者登録簿
-description: |-
-  道路運送法に基づき、自家用車を使って有償で旅客を運送するサービスを行う事業者が、運輸局に登録した内容を記録したもので、登録年月日、運送の種別、路線又は運送の区域、運送する旅客の範囲、自動車の数等に関する情報をテータ化したものです。(35レコード)
+title:
+  ja: 自家用有償旅客運送者登録簿
+  en: Register of private passenger transport for compensation operators
+description:
+  ja: |-
+    道路運送法に基づき、自家用車を使って有償で旅客を運送するサービスを行う事業者が、運輸局に登録した内容を記録したもので、登録年月日、運送の種別、路線又は運送の区域、運送する旅客の範囲、自動車の数等に関する情報をデータ化したものです。(35レコード)
 
-  元の資料: 自家用有償旅客運送者登録簿
+    元の資料: 自家用有償旅客運送者登録簿
 
-  G空間情報センターのデータセット links-rideshare-2025 の 02_jikayouyuushouryokyakuunsou_tourokubo.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links-rideshare-2025 の 02_jikayouyuushouryokyakuunsou_tourokubo.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    The contents registered with the District Transport Bureau by operators who provide paid passenger transport using private cars under the Road Transport Act: registration date, type of transport, route or transport area, range of passengers transported, and number of vehicles. 35 records.
+
+    Source documents: Register of private passenger transport for compensation operators
+
+    This table is the file 02_jikayouyuushouryokyakuunsou_tourokubo.csv of the G-space Information Center dataset links-rideshare-2025, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources:
   - id: links-rideshare-2025
     url: https://www.geospatial.jp/ckan/dataset/links-rideshare-2025

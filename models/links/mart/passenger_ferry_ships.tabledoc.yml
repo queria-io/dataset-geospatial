@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 一般旅客定期航路事業許可申請書（船舶）
-description: |-
-  船舶の種類、総トン数、用途、定員、全長、幅、最高速力、運動性能、操船上の特殊設備、進水年(20年括)等の船舶スペックや航路の起終点(地方単位で秘匿化)、事故履歴の有無に関する許可申請情報を有するデータ
+title:
+  ja: 一般旅客定期航路事業許可申請書（船舶）
+  en: Permit applications for regular passenger ferry services (vessels)
+description:
+  ja: |-
+    船舶の種類、総トン数、用途、定員、全長、幅、最高速力、運動性能、操船上の特殊設備、進水年(20年括)等の船舶スペックや航路の起終点(地方単位で秘匿化)、事故履歴の有無に関する許可申請情報を有するデータ
 
-  元の資料: 一般旅客定期航路事業許可申請書
+    元の資料: 一般旅客定期航路事業許可申請書
 
-  G空間情報センターのデータセット links-ippanryokyakuteikikourojigyou-2024 の 01_ippanryokyakuteikikourojigyoukyokashinseisyo.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links-ippanryokyakuteikikourojigyou-2024 の 01_ippanryokyakuteikikourojigyoukyokashinseisyo.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    Permit application information for regular passenger ferry services: vessel specifications such as vessel type, gross tonnage, purpose, capacity, length, width, maximum speed, maneuverability, special navigation equipment, and launch year (in 20-year groups); origin and destination of routes (anonymized to the regional level); and whether there is an accident history.
+
+    Source documents: Permit application for a regular passenger ferry service
+
+    This table is the file 01_ippanryokyakuteikikourojigyoukyokashinseisyo.csv of the G-space Information Center dataset links-ippanryokyakuteikikourojigyou-2024, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources: [links-ippanryokyakuteikikourojigyou-2024]
 columns:
   - name: name_id

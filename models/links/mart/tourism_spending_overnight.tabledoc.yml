@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 旅行・観光消費動向調査（宿泊旅行）
-description: |-
-  旅行・観光消費動向調査データをもとに、都道府県単位での国内宿泊旅行の費目別旅行消費額および旅行消費単価(団体・パックツアー料金、宿泊費、飲食費、交通費、娯楽サービス費、買い物代、その他)および宿泊数を、2021~2024年の時系列に集計を行いデータ化したものです(188レコード)。
+title:
+  ja: 旅行・観光消費動向調査（宿泊旅行）
+  en: Travel and Tourism Consumption Trend Survey (overnight trips)
+description:
+  ja: |-
+    旅行・観光消費動向調査データをもとに、都道府県単位での国内宿泊旅行の費目別旅行消費額および旅行消費単価(団体・パックツアー料金、宿泊費、飲食費、交通費、娯楽サービス費、買い物代、その他)および宿泊数を、2021~2024年の時系列に集計を行いデータ化したものです(188レコード)。
 
-  元の資料: 旅行・観光消費動向調査
+    元の資料: 旅行・観光消費動向調査
 
-  G空間情報センターのデータセット links_kankoutoukei_2025 の 02_ryokoukankousyouhidoukou_syukuhaku.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links_kankoutoukei_2025 の 02_ryokoukankousyouhidoukou_syukuhaku.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    Travel spending and spending per trip on domestic overnight trips by prefecture and by expense item (group and package tour fees, accommodation, food and drink, transportation, entertainment services, shopping, other), and the number of nights, from the Travel and Tourism Consumption Trend Survey, as a time series for 2021 to 2024. 188 records.
+
+    Source documents: Travel and Tourism Consumption Trend Survey
+
+    This table is the file 02_ryokoukankousyouhidoukou_syukuhaku.csv of the G-space Information Center dataset links_kankoutoukei_2025, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources: [links_kankoutoukei_2025]
 columns:
   - name: year

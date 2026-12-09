@@ -1,10 +1,18 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 1km メッシュ
-description: |-
-  滞在人口の集計に使う 1km メッシュ（3 次メッシュ）の形と、属する都道府県・市区町村です。1 行が 1 メッシュです。
+title:
+  ja: 1km メッシュ
+  en: 1 km meshes
+description:
+  ja: |-
+    滞在人口の集計に使う 1km メッシュ（3 次メッシュ）の形と、メッシュが属する都道府県・市区町村です。1 行が 1 メッシュです。
 
-  - 形と中心はメッシュコードから計算しています
-  - 属する市区町村は 2020 年版の 1km メッシュ属性によります
+    - 形と中心は、メッシュコードから計算しています
+    - 属する市区町村は、2020 年版の 1km メッシュ属性によります
+  en: |-
+    The shapes of the 1 km meshes (third-order meshes) used to aggregate the stay population, and the prefecture and municipality each mesh belongs to. Each row is one mesh.
+
+    - The shape and center are calculated from the mesh code
+    - The municipality is taken from the 2020 edition of the 1 km mesh attributes
 primary_key: [mesh_code]
 sources: [mlit-1km-fromto]
 licenses:

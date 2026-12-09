@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 一般貸切旅客自動車運送事業輸送実績報告（貸切バス）
-description: |-
-  貸切バスの輸送実績は、事業用自動車数、従業員数、運転者数、走行キロ、実車キロ、輸送人員、旅行業者扱い、営業収入、交通事故件数、死者数、負傷者数、1人平均乗車キロ、輸送人キロ、平均乗車密度等の実績に関する情報を、ランク化(閾値設定)により秘匿化したデータです。(6,055レコード)
+title:
+  ja: 一般貸切旅客自動車運送事業輸送実績報告（貸切バス）
+  en: Transport results of chartered buses (general chartered passenger motor vehicle transport business)
+description:
+  ja: |-
+    貸切バスの輸送実績は、事業用自動車数、従業員数、運転者数、走行キロ、実車キロ、輸送人員、旅行業者扱い、営業収入、交通事故件数、死者数、負傷者数、1人平均乗車キロ、輸送人キロ、平均乗車密度等の実績に関する情報を、ランク化(閾値設定)により秘匿化したデータです。(6,055レコード)
 
-  元の資料: 一般貸切旅客自動車運送事業輸送実績報告書
+    元の資料: 一般貸切旅客自動車運送事業輸送実績報告書
 
-  G空間情報センターのデータセット links-ippanryokyaku-2025 の 02_ippankashikiriryokyaku_yusoujisseki.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links-ippanryokyaku-2025 の 02_ippankashikiriryokyaku_yusoujisseki.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    Transport results of chartered bus operators: number of business vehicles, employees, drivers, distance traveled, loaded distance, passengers carried, travel agency handled, operating revenue, traffic accidents, deaths and injuries, average distance per passenger, passenger-kilometers, and average load factor. Values are anonymized by converting them to ranks (with thresholds). 6,055 records.
+
+    Source documents: Annual transport results report of the general chartered passenger motor vehicle transport business
+
+    This table is the file 02_ippankashikiriryokyaku_yusoujisseki.csv of the G-space Information Center dataset links-ippanryokyaku-2025, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources:
   - id: links-ippanryokyaku-2025
     url: https://www.geospatial.jp/ckan/dataset/links-ippanryokyaku-2025

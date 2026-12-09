@@ -1,10 +1,18 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 市区町村単位発地別の滞在人口（月別）
-description: |-
-  市区町村ごとの滞在人口を、滞在者の居住地で 4 つに分けたものです。1 行が 1 市区町村・1 か月・平休日・時間帯・居住地区分の 1 組で、2019 年 1 月〜2021 年 12 月を収録しています。
+title:
+  ja: 市区町村単位発地別の滞在人口（月別）
+  en: Monthly stay population by municipality and residence category
+description:
+  ja: |-
+    市区町村ごとの滞在人口を、滞在者の居住地で 4 つに分けたものです。1 行が 1 市区町村・1 か月・平休日・時間帯・居住地区分の 1 組で、2019 年 1 月〜2021 年 12 月を収録しています。
 
-  - 居住地区分は、同一市区町村・同一都道府県（ほかの市区町村）・同一地方（ほかの都道府県）・他の地方の 4 つです
-  - 滞在人口は、その月の 1 日あたりの平均です。10 人未満の組は行がありません
+    - 居住地区分は、同一市区町村・同一都道府県（ほかの市区町村）・同一地方（ほかの都道府県）・他の地方の 4 つです
+    - 滞在人口は、その月の 1 日あたりの平均です。10 人未満の組は行がありません
+  en: |-
+    The stay population of each municipality, divided into four categories by the visitors' place of residence. Each row is one combination of municipality, month, weekday or holiday, time of day, and residence category, covering January 2019 to December 2021.
+
+    - The four residence categories are the same municipality, the same prefecture (another municipality), the same region (another prefecture), and another region
+    - The stay population is the average per day in the month. Combinations with fewer than 10 people have no row
 primary_key: [city_code, date, day_type, time_of_day, origin]
 sources: [mlit-1km-fromto]
 licenses:

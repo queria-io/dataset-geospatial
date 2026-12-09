@@ -1,9 +1,16 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 貨物自動車運送事業の事業実績報告書（奈良運輸支局管内、2023年度）
-description: |-
-  奈良運輸支局管内の事業者を対象とした、事業用車両数や運転者数、地方別の走行キロ・実車キロ/実運送・利用運送/営業収入等の事業実績に関する情報を有するデータ(223レコード)
+title:
+  ja: 貨物自動車運送事業の事業実績報告書（奈良運輸支局管内、2023年度）
+  en: Business results reports of freight motor vehicle transport businesses (Nara Transport Branch Office area, fiscal 2023)
+description:
+  ja: |-
+    奈良運輸支局管内の事業者を対象とした、事業用車両数や運転者数、地方別の走行キロ・実車キロ/実運送・利用運送/営業収入等の事業実績に関する情報を有するデータ(223レコード)
 
-  G空間情報センターのデータセット links-kamotsujidousyaunsojigyo-2025 の 01_jigyoujissekihoukokusyo_2025.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links-kamotsujidousyaunsojigyo-2025 の 01_jigyoujissekihoukokusyo_2025.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    Business results of operators under the Nara Transport Branch Office, such as the number of business vehicles and drivers, distance traveled and loaded distance by region, actual transport and arranged transport, and operating revenue. 223 records.
+
+    This table is the file 01_jigyoujissekihoukokusyo_2025.csv of the G-space Information Center dataset links-kamotsujidousyaunsojigyo-2025, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources:
   - id: links-kamotsujidousyaunsojigyo-2025
     url: https://www.geospatial.jp/ckan/dataset/links-kamotsujidousyaunsojigyo-2025

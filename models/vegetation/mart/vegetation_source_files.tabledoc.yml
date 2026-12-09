@@ -1,10 +1,18 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 元のファイル
-description: |-
-  現存植生図2024 の配布物のうち、取り込んだ GeoPackage の一覧です。1 行が 1 ファイル（地域ブロック、または地域ブロックの前半・後半）で、取得した URL・掲載ページ・取得日時と、ファイルの sha256 を持ちます。
+title:
+  ja: 元のファイル
+  en: Source files
+description:
+  ja: |-
+    現存植生図2024 の配布物のうち、取り込んだ GeoPackage の一覧です。1 行が 1 ファイル（地域ブロック、または地域ブロックの前半・後半）で、取得した URL・掲載ページ・取得日時と、ファイルの sha256 を持ちます。
 
-  - vegetation.polygons の source_sha256 がこのテーブルの sha256 を指します
-  - GeoPackage 本体は保存していません。source_url から取得できます
+    - vegetation.polygons の source_sha256 は、このテーブルの sha256 に当たります
+    - GeoPackage 本体は保存していません。source_url から取得できます
+  en: |-
+    A list of the GeoPackage files imported from the Current Vegetation Map 2024 distribution. Each row is one file (a regional block, or the first or second half of a regional block), with the URL it was retrieved from, the page that lists it, the retrieval time, and the SHA-256 of the file.
+
+    - source_sha256 in vegetation.polygons corresponds to sha256 in this table
+    - The GeoPackage files themselves are not stored. Download them from source_url
 primary_key: [file]
 sources: [biodic_veg2024]
 licenses:

@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 自家用有償旅客運送輸送実績報告書
-description: |-
-  本データは、東京運輸支局及び徳島運輸支局、長崎運輸支局の運送者(29件)を対象に、2020~2024年度における自家用有償旅客運送自動車数(寝台車、車いす車、兼用車、回転シート車、セダン等、バスの別)、走行キロ、輸送人員、運送収入、交通事故・重大事故件数、死者数、負傷者数に関する情報をデータ化したものです。(29レコード)
+title:
+  ja: 自家用有償旅客運送輸送実績報告書
+  en: Transport results reports of private passenger transport for compensation
+description:
+  ja: |-
+    本データは、東京運輸支局及び徳島運輸支局、長崎運輸支局の運送者(29件)を対象に、2020~2024年度における自家用有償旅客運送自動車数(寝台車、車いす車、兼用車、回転シート車、セダン等、バスの別)、走行キロ、輸送人員、運送収入、交通事故・重大事故件数、死者数、負傷者数に関する情報をデータ化したものです。(29レコード)
 
-  元の資料: 自家用有償旅客運送輸送実績報告書
+    元の資料: 自家用有償旅客運送輸送実績報告書
 
-  G空間情報センターのデータセット links-rideshare-2025 の 01_jikayouyuushouryokyakuunsou_yusoujissekihoukokusho.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links-rideshare-2025 の 01_jikayouyuushouryokyakuunsou_yusoujissekihoukokusho.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    For 29 operators under the Tokyo, Tokushima, and Nagasaki Transport Branch Offices, in fiscal 2020 to 2024: number of private passenger transport vehicles (by type: stretcher cars, wheelchair cars, dual-purpose cars, swivel-seat cars, sedans, buses), distance traveled, passengers carried, transport revenue, traffic accidents and serious accidents, deaths, and injuries. 29 records.
+
+    Source documents: Transport results report of private passenger transport for compensation
+
+    This table is the file 01_jikayouyuushouryokyakuunsou_yusoujissekihoukokusho.csv of the G-space Information Center dataset links-rideshare-2025, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources: [links-rideshare-2025]
 columns:
   - name: category

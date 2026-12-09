@@ -1,10 +1,18 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 元のファイル
-description: |-
-  全国の人流オープンデータの配布物のうち、取り込んだ zip の一覧です。1 行が 1 つの zip で、取得した URL・掲載ページ・取得日時と、zip の sha256 を持ちます。
+title:
+  ja: 元のファイル
+  en: Source files
+description:
+  ja: |-
+    全国の人流オープンデータの配布物のうち、取り込んだ zip の一覧です。1 行が 1 つの zip で、取得した URL・掲載ページ・取得日時と、zip の sha256 を持ちます。
 
-  - people_flow.population_by_mesh_1km_monthly と people_flow.population_by_city_monthly の source_sha256 がこのテーブルの sha256 を指します
-  - zip 本体は保存していません。source_url から取得できます
+    - people_flow.population_by_mesh_1km_monthly と people_flow.population_by_city_monthly の source_sha256 は、このテーブルの sha256 に当たります
+    - zip 本体は保存していません。source_url から取得できます
+  en: |-
+    A list of the zip files imported from the Nationwide People Flow Open Data distribution. Each row is one zip file, with the URL it was retrieved from, the page that lists it, the retrieval time, and the SHA-256 of the zip.
+
+    - source_sha256 in people_flow.population_by_mesh_1km_monthly and people_flow.population_by_city_monthly corresponds to sha256 in this table
+    - The zip files themselves are not stored. Download them from source_url
 primary_key: [file]
 sources: [mlit-1km-fromto]
 columns:

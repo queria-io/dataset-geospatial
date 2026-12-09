@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 1km メッシュ別の滞在人口（月別）
-description: |-
-  1km メッシュ（3 次メッシュ）ごとの滞在人口です。1 行が 1 メッシュ・1 か月・平休日・時間帯の 1 組で、2019 年 1 月〜2021 年 12 月を収録しています。
+title:
+  ja: 1km メッシュ別の滞在人口（月別）
+  en: Monthly stay population by 1 km mesh
+description:
+  ja: |-
+    1km メッシュ（3 次メッシュ）ごとの滞在人口です。1 行が 1 メッシュ・1 か月・平休日・時間帯の 1 組で、2019 年 1 月〜2021 年 12 月を収録しています。
 
-  - 滞在人口は、その月の 1 日あたりの平均です。月をまたいで合計しません
-  - 10 人未満のメッシュは行がありません
-  - 全日・終日の行は内訳の合計ではありません。平日と休日、昼と深夜を足さずに、全日・終日の行を使います
+    - 滞在人口は、その月の 1 日あたりの平均です。月をまたいで合計しないでください
+    - 10 人未満のメッシュは行がありません
+    - 全日・終日の行は、内訳の行の合計ではありません。平日と休日、昼と深夜の行を足さずに、全日・終日の行を使ってください
+  en: |-
+    The stay population of each 1 km mesh (third-order mesh). Each row is one combination of mesh, month, weekday or holiday, and time of day, covering January 2019 to December 2021.
+
+    - The stay population is the average per day in the month. Do not sum it across months
+    - Meshes with fewer than 10 people have no row
+    - The rows for all days and for all day are not the sum of the breakdown rows. Do not add up the weekday and holiday rows or the daytime and late-night rows; use the all-days and all-day rows
 primary_key: [mesh_code, date, day_type, time_of_day]
 sources: [mlit-1km-fromto]
 licenses:

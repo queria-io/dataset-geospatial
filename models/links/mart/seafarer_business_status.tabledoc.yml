@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 船員法第111条に基づく事業状況報告（関東運輸局管内）
-description: |-
-  事業者別総積載率・内航船員1人・1時間当たり輸送量・平均総トン数、船員ベース労働生産性等関連指標、雇用船員数及び所属船舶の状況、従業制限、運航形態、操業区域、年齢別船員数、海技免状又は小型船舶操縦免許証受有船員数の雇入届出に関するデータ(162レコード)
+title:
+  ja: 船員法第111条に基づく事業状況報告（関東運輸局管内）
+  en: Business status reports under Article 111 of the Seafarers' Act (Kanto District Transport Bureau area)
+description:
+  ja: |-
+    事業者別総積載率・内航船員1人・1時間当たり輸送量・平均総トン数、船員ベース労働生産性等関連指標、雇用船員数及び所属船舶の状況、従業制限、運航形態、操業区域、年齢別船員数、海技免状又は小型船舶操縦免許証受有船員数の雇入届出に関するデータ(162レコード)
 
-  元の資料: 船員法第111条に基づく事業状況に関する報告(事業状況報告19号様式)
+    元の資料: 船員法第111条に基づく事業状況に関する報告(事業状況報告19号様式)
 
-  G空間情報センターのデータセット links-naikoukaiungyou-2025 の 02_seninjoukyouhoukoku.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links-naikoukaiungyou-2025 の 02_seninjoukyouhoukoku.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    Data on the hiring notifications of seafarers: by operator, total load factor, domestic seafarer transport volume per person per hour, average gross tonnage, labor productivity indicators based on seafarers, number of employed seafarers and status of vessels they belong to, employment restrictions, operation type, operating area, number of seafarers by age, and number of seafarers holding a maritime license or small vessel operator license. 162 records.
+
+    Source documents: Report on business status under Article 111 of the Seafarers' Act (Business status report Form 19)
+
+    This table is the file 02_seninjoukyouhoukoku.csv of the G-space Information Center dataset links-naikoukaiungyou-2025, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources: [links-naikoukaiungyou-2025]
 columns:
   - name: submission_date

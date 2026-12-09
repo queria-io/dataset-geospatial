@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 鉄道統計年報 鉄軌道業営業損益
-description: |-
-  鉄軌道業営業損益は、鉄軌道業営業収益(旅客収入・貨物収入・鉄道路線収入等)、鉄軌道業営業費(線路・電路・車両保存費・運転費・保守管理費等)、鉄道業営業損益、減価償却実施率に関する情報を有するデータです。(2,536レコード)
+title:
+  ja: 鉄道統計年報 鉄軌道業営業損益
+  en: "Annual Railway Statistics: operating profit and loss of the railway and tramway business"
+description:
+  ja: |-
+    鉄軌道業営業損益は、鉄軌道業営業収益(旅客収入・貨物収入・鉄道路線収入等)、鉄軌道業営業費(線路・電路・車両保存費・運転費・保守管理費等)、鉄道業営業損益、減価償却実施率に関する情報を有するデータです。(2,536レコード)
 
-  元の資料: 鉄道統計年報
+    元の資料: 鉄道統計年報
 
-  G空間情報センターのデータセット links-tetsudoujigyou-2025 の 04_tetsudou_eigyousoneki.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links-tetsudoujigyou-2025 の 04_tetsudou_eigyousoneki.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    Operating revenue of the railway and tramway business (passenger revenue, freight revenue, railway line revenue, etc.), operating expenses (track, electric lines, vehicle maintenance, operation, maintenance and management, etc.), operating profit and loss of the railway business, and depreciation implementation rate. 2,536 records.
+
+    Source documents: Annual Railway Statistics
+
+    This table is the file 04_tetsudou_eigyousoneki.csv of the G-space Information Center dataset links-tetsudoujigyou-2025, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources: [links-tetsudoujigyou-2025]
 columns:
   - name: year

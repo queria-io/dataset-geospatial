@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 自動車輸送統計調査（発地・着地の都道府県の組）
-description: |-
-  自動車の輸送実態として、都道府県の発地・着地別の用途別輸送台数・輸送距離、平均休車日数、輸送当たり積載率等)に関する情報を有するデータ(17,948レコード)
+title:
+  ja: 自動車輸送統計調査（発地・着地の都道府県の組）
+  en: Motor Vehicle Transport Statistics Survey (pairs of origin and destination prefectures)
+description:
+  ja: |-
+    自動車の輸送実態として、都道府県の発地・着地別の用途別輸送台数・輸送距離、平均休車日数、輸送当たり積載率等に関する情報を有するデータ(17,948レコード)
 
-  元の資料: 自動車輸送統計調査
+    元の資料: 自動車輸送統計調査
 
-  G空間情報センターのデータセット links-modalshift-2024 の 02_jidousyayusoutoukeichousa.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links-modalshift-2024 の 02_jidousyayusoutoukeichousa.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    Motor vehicle transport by origin and destination prefecture: number of vehicles transported by use, transport distance, average idle days, and load factor per transport. 17,948 records.
+
+    Source documents: Motor Vehicle Transport Statistics Survey
+
+    This table is the file 02_jidousyayusoutoukeichousa.csv of the G-space Information Center dataset links-modalshift-2024, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources: [links-modalshift-2024]
 columns:
   - name: prefecture_code_origin

@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 自動車運送事業の事故報告書
-description: |-
-  自動車運送事業の事故報告書の概要情報(事故発生日時、車両概要・積載量等、事故発生までの乗務時間・距離、死亡者・重傷者数等)を有するデータ(494,308レコード、2003~2023年度の20年間)
+title:
+  ja: 自動車運送事業の事故報告書
+  en: Accident reports of motor vehicle transport businesses
+description:
+  ja: |-
+    自動車運送事業の事故報告書の概要情報(事故発生日時、車両概要・積載量等、事故発生までの乗務時間・距離、死亡者・重傷者数等)を有するデータ(494,308レコード、2003~2023年度の20年間)
 
-  元の資料: 自動車運送事業の事故報告書データ(別記様式(第3条関係)、別表3 車両故障事故報告書添付票)
+    元の資料: 自動車運送事業の事故報告書データ(別記様式(第3条関係)、別表3 車両故障事故報告書添付票)
 
-  G空間情報センターのデータセット links-jidousyaunsoujigyoujiko-2024 の 02_jikohoukokusyo.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links-jidousyaunsoujigyoujiko-2024 の 02_jikohoukokusyo.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    Summary information from accident reports of motor vehicle transport businesses: date and time of the accident, vehicle overview and load, driving time and distance until the accident, and numbers of deaths and serious injuries. 494,308 records covering 20 years, fiscal 2003 to 2023.
+
+    Source documents: Accident report data of motor vehicle transport businesses (attached form (Article 3), Appended Table 3: attachment to vehicle failure accident reports)
+
+    This table is the file 02_jikohoukokusyo.csv of the G-space Information Center dataset links-jidousyaunsoujigyoujiko-2024, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources:
   - id: links-jidousyaunsoujigyoujiko-2024
     url: https://www.geospatial.jp/ckan/dataset/links-jidousyaunsoujigyoujiko-2024

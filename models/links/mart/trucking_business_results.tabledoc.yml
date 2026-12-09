@@ -1,9 +1,16 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 貨物自動車運送事業の事業実績報告書（全国、2015〜2022年度）
-description: |-
-  事業用車両数や運転者数、地方別の走行キロ・実車キロ/実運送・利用運送/営業収入等の事業実績に関する事業実績情報を有するデータ
+title:
+  ja: 貨物自動車運送事業の事業実績報告書（全国、2015〜2022年度）
+  en: Business results reports of freight motor vehicle transport businesses (nationwide, fiscal 2015 to 2022)
+description:
+  ja: |-
+    事業用車両数や運転者数、地方別の走行キロ・実車キロ/実運送・利用運送/営業収入等の事業実績に関する事業実績情報を有するデータ
 
-  G空間情報センターのデータセット links-kamotsujidousyaunsojigyo-2024 の 01_jigyoujissekihoukokusyo.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links-kamotsujidousyaunsojigyo-2024 の 01_jigyoujissekihoukokusyo.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    Business results such as the number of business vehicles and drivers, distance traveled and loaded distance by region, actual transport and arranged transport, and operating revenue.
+
+    This table is the file 01_jigyoujissekihoukokusyo.csv of the G-space Information Center dataset links-kamotsujidousyaunsojigyo-2024, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources:
   - id: links-kamotsujidousyaunsojigyo-2024
     url: https://www.geospatial.jp/ckan/dataset/links-kamotsujidousyaunsojigyo-2024

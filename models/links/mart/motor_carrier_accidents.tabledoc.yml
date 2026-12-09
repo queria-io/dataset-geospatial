@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 自動車運送事業の事故報告書と交通事故統計の統合データ
-description: |-
-  自動車運送事業の事故報告書の詳細情報(自動車運送事業における車両事故の概況(走行車両や事故状況、被害状況等)および事故に対する再発防止対策、ドライバーの運転状況・実績、当時の道路状況等の詳細情報)と交通事故統計情報(警察庁オープンデータ)に関する情報を統合したデータ(1,302レコード)
+title:
+  ja: 自動車運送事業の事故報告書と交通事故統計の統合データ
+  en: Accident reports of motor vehicle transport businesses combined with traffic accident statistics
+description:
+  ja: |-
+    自動車運送事業の事故報告書の詳細情報(自動車運送事業における車両事故の概況(走行車両や事故状況、被害状況等)および事故に対する再発防止対策、ドライバーの運転状況・実績、当時の道路状況等の詳細情報)と交通事故統計情報(警察庁オープンデータ)に関する情報を統合したデータ(1,302レコード)
 
-  元の資料: 自動車運送事業の事故報告書データ(別記様式(第3条関係)、別表2 運転者の健康状態に起因する事故等の調査事項、別表3 車両故障事故報告書添付票)、交通事故統計情報データ(警察庁オープンデータ)
+    元の資料: 自動車運送事業の事故報告書データ(別記様式(第3条関係)、別表2 運転者の健康状態に起因する事故等の調査事項、別表3 車両故障事故報告書添付票)、交通事故統計情報データ(警察庁オープンデータ)
 
-  G空間情報センターのデータセット links-jidousyaunsoujigyoujiko-2025 の 01_jikohoukokusyo_koutsuujikotoukeijyouhou.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links-jidousyaunsoujigyoujiko-2025 の 01_jikohoukokusyo_koutsuujikotoukeijyouhou.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    Detailed information from accident reports of motor vehicle transport businesses (overview of vehicle accidents such as the vehicle and circumstances and damage, measures to prevent recurrence, the driver's driving situation and record, and road conditions at the time), combined with traffic accident statistics (National Police Agency open data). 1,302 records.
+
+    Source documents: Accident report data of motor vehicle transport businesses (attached form (Article 3), Appended Table 2: items to investigate for accidents caused by a driver's health condition, Appended Table 3: attachment to vehicle failure accident reports) and traffic accident statistics data (National Police Agency open data)
+
+    This table is the file 01_jikohoukokusyo_koutsuujikotoukeijyouhou.csv of the G-space Information Center dataset links-jidousyaunsoujigyoujiko-2025, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources:
   - id: links-jidousyaunsoujigyoujiko-2025
     url: https://www.geospatial.jp/ckan/dataset/links-jidousyaunsoujigyoujiko-2025

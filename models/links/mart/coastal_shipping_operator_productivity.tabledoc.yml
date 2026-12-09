@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 内航船舶輸送統計調査による事業者別の生産性
-description: |-
-  内航海運業者別の船舶の規模(スペック)及び輸送量、積載率、生産性を判定するためのスコア(総トン数スコア、積載率スコア、船員1人当たりの輸送量スコア、生産性グループ)等の情報を結合したデータ(156レコード)
+title:
+  ja: 内航船舶輸送統計調査による事業者別の生産性
+  en: Productivity by operator from the Domestic Vessel Transport Statistics Survey
+description:
+  ja: |-
+    内航海運業者別の船舶の規模(スペック)及び輸送量、積載率、生産性を判定するためのスコア(総トン数スコア、積載率スコア、船員1人当たりの輸送量スコア、生産性グループ)等の情報を結合したデータ(156レコード)
 
-  元の資料: 内航船舶輸送統計調査(内航船舶輸送実績調査票/自家用船舶輸送統計調査)をもとにスコア化
+    元の資料: 内航船舶輸送統計調査(内航船舶輸送実績調査票/自家用船舶輸送統計調査)をもとにスコア化
 
-  G空間情報センターのデータセット links-naikoukaiungyou-2024 の 02_naikoukaiungyou_naikousenpakuyusoutoukei.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links-naikoukaiungyou-2024 の 02_naikoukaiungyou_naikousenpakuyusoutoukei.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    Data joining, for each domestic shipping operator, vessel size (specifications) and transport volume with scores for judging load factor and productivity (gross tonnage score, load factor score, transport volume per seafarer score, and productivity group). 156 records.
+
+    Source documents: Scores calculated from the Domestic Vessel Transport Statistics Survey (domestic vessel transport results survey form and private vessel transport statistics survey)
+
+    This table is the file 02_naikoukaiungyou_naikousenpakuyusoutoukei.csv of the G-space Information Center dataset links-naikoukaiungyou-2024, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources: [links-naikoukaiungyou-2024]
 columns:
   - name: business_management_id

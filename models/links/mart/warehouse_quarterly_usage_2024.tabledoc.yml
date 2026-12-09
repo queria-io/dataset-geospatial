@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 期末倉庫使用状況報告書（2024年度公開）
-description: |-
-  倉庫の使用状況(2023年度の第1~4四半期の年間4時点での期末情報である品目名、前期末保管残高、当期中入出庫高、当期末保管残高)に関する情報を有するデータ(16,095レコード)
+title:
+  ja: 期末倉庫使用状況報告書（2024年度公開）
+  en: Period-end warehouse usage reports (published in fiscal 2024)
+description:
+  ja: |-
+    倉庫の使用状況(2023年度の第1~4四半期の年間4時点での期末情報である品目名、前期末保管残高、当期中入出庫高、当期末保管残高)に関する情報を有するデータ(16,095レコード)
 
-  元の資料: 期末倉庫使用状況報告書(第8号様式)
+    元の資料: 期末倉庫使用状況報告書(第8号様式)
 
-  G空間情報センターのデータセット links-soukogyou-2024 の 02_kimatsusoukoshiyoujyoukyouhoukokusyo.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links-soukogyou-2024 の 02_kimatsusoukoshiyoujyoukyouhoukokusyo.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    Warehouse usage: item names, balance in storage at the end of the previous period, goods received and shipped during the period, and balance in storage at the end of the period, at four points in fiscal 2023 (quarters 1 to 4). 16,095 records.
+
+    Source documents: Period-end warehouse usage report (Form 8)
+
+    This table is the file 02_kimatsusoukoshiyoujyoukyouhoukokusyo.csv of the G-space Information Center dataset links-soukogyou-2024, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources:
   - id: links-soukogyou-2024
     url: https://www.geospatial.jp/ckan/dataset/links-soukogyou-2024

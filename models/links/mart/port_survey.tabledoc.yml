@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 港湾調査
-description: |-
-  港湾別の効率性や稼動性を判定するための、総トン数別の隻数や合計総トン数の集計データ、船舶の長さ別の移出入量に関する集計データ(1622レコード)
+title:
+  ja: 港湾調査
+  en: Port survey
+description:
+  ja: |-
+    港湾別の効率性や稼動性を判定するための、総トン数別の隻数や合計総トン数の集計データ、船舶の長さ別の移出入量に関する集計データ(1622レコード)
 
-  元の資料: 港湾調査(様式NO.1 入港船舶集計表)、港湾調査(様式NO.3-3 海上貨物集計表(移出))、港湾調査(様式NO.3-4 海上貨物集計表(移入))、港湾調査(様式NO4-3 コンテナ個数・シャーシ台数集計表(移出))、港湾調査(様式NO4-4 コンテナ個数・シャーシ台数集計表(移入))
+    元の資料: 港湾調査(様式NO.1 入港船舶集計表)、港湾調査(様式NO.3-3 海上貨物集計表(移出))、港湾調査(様式NO.3-4 海上貨物集計表(移入))、港湾調査(様式NO4-3 コンテナ個数・シャーシ台数集計表(移出))、港湾調査(様式NO4-4 コンテナ個数・シャーシ台数集計表(移入))
 
-  G空間情報センターのデータセット links-naikoukaiungyou-2024 の 03_kouwanchousa.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links-naikoukaiungyou-2024 の 03_kouwanchousa.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    Aggregated data to judge the efficiency and operating status of each port: number of vessels and total gross tonnage by gross tonnage class, and shipment and receipt volumes by vessel length class. 1,622 records.
+
+    Source documents: Port survey (Form 1: summary of vessels entering port; Form 3-3: summary of marine cargo (outgoing); Form 3-4: summary of marine cargo (incoming); Form 4-3: summary of containers and chassis (outgoing); Form 4-4: summary of containers and chassis (incoming))
+
+    This table is the file 03_kouwanchousa.csv of the G-space Information Center dataset links-naikoukaiungyou-2024, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources: [links-naikoukaiungyou-2024]
 columns:
   - name: port_name

@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 地方海上予報区（海域ポリゴン）
-description: |-
-  地方海上予報区における各海域で発生した2023年度の事故件数を集計した情報を有するデータ
+title:
+  ja: 地方海上予報区（海域ポリゴン）
+  en: Regional marine forecast areas (sea area polygons)
+description:
+  ja: |-
+    地方海上予報区における各海域で発生した2023年度の事故件数を集計した情報を有するデータ
 
-  元の資料: 地方海上予報区、船舶事故等調査報告書
+    元の資料: 地方海上予報区、船舶事故等調査報告書
 
-  G空間情報センターのデータセット links-ippanryokyakuteikikourojigyou-2024 の 03_chihoukaijyouyohouku_kaiikipolygon.geojson を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links-ippanryokyakuteikikourojigyou-2024 の 03_chihoukaijyouyohouku_kaiikipolygon.geojson を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    The number of accidents in fiscal 2023, aggregated for each sea area of the regional marine forecast areas.
+
+    Source documents: Regional marine forecast areas and marine accident investigation reports
+
+    This table is the file 03_chihoukaijyouyohouku_kaiikipolygon.geojson of the G-space Information Center dataset links-ippanryokyakuteikikourojigyou-2024, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources:
   - id: links-ippanryokyakuteikikourojigyou-2024
     url: https://www.geospatial.jp/ckan/dataset/links-ippanryokyakuteikikourojigyou-2024

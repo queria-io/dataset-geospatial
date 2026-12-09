@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 全国版空き家・空き地バンクの登録物件
-description: |-
-  登録物件データ(ファイル1)は売りたい・貸したい方の物件(価格/賃料、築年数、建物構造、専有面積、土地面積、土地権利、私道負担、セットバック、接道状況、駐車場、交通機関、病院や小学校等の主要施設への距離等)に関する個別物件情報です。(7,746レコード)。
+title:
+  ja: 全国版空き家・空き地バンクの登録物件
+  en: Registered properties of the national Vacant House and Vacant Lot Bank
+description:
+  ja: |-
+    登録物件データ(ファイル1)は売りたい・貸したい方の物件(価格/賃料、築年数、建物構造、専有面積、土地面積、土地権利、私道負担、セットバック、接道状況、駐車場、交通機関、病院や小学校等の主要施設への距離等)に関する個別物件情報です。(7,746レコード)。
 
-  元の資料: 空き家・空き地バンク総合情報
+    元の資料: 空き家・空き地バンク総合情報
 
-  G空間情報センターのデータセット links-akiyabank-2025 の 01_tourokubukken.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links-akiyabank-2025 の 01_tourokubukken.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    Registered property data (file 1): information on individual properties of owners who want to sell or lease, including price or rent, building age, building structure, floor area, land area, land rights, private road burden, setback, road access, parking, transportation, and distance to major facilities such as hospitals and elementary schools. 7,746 records.
+
+    Source documents: Comprehensive information of the Vacant House and Vacant Lot Bank
+
+    This table is the file 01_tourokubukken.csv of the G-space Information Center dataset links-akiyabank-2025, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources: [links-akiyabank-2025]
 columns:
   - name: property_number_id

@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 鉄道統計年報 運輸成績表（数量）
-description: |-
-  運輸成績表(数量)は、輸送人員(定期:通勤・通学、定期外)、手小荷物個数、輸送トン数(コンテナ、車扱)に関する情報を有するデータです。(3,688レコード)
+title:
+  ja: 鉄道統計年報 運輸成績表（数量）
+  en: "Annual Railway Statistics: transport results (volume)"
+description:
+  ja: |-
+    運輸成績表(数量)は、輸送人員(定期:通勤・通学、定期外)、手小荷物個数、輸送トン数(コンテナ、車扱)に関する情報を有するデータです。(3,688レコード)
 
-  元の資料: 鉄道統計年報
+    元の資料: 鉄道統計年報
 
-  G空間情報センターのデータセット links-tetsudoujigyou-2025 の 01_tetsudou_unyuseiseki1.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links-tetsudoujigyou-2025 の 01_tetsudou_unyuseiseki1.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    Transport results (volume): passengers carried (commuter passes for work and school, and non-pass), number of small baggage pieces, and tons transported (container and carload). 3,688 records.
+
+    Source documents: Annual Railway Statistics
+
+    This table is the file 01_tetsudou_unyuseiseki1.csv of the G-space Information Center dataset links-tetsudoujigyou-2025, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources: [links-tetsudoujigyou-2025]
 columns:
   - name: year

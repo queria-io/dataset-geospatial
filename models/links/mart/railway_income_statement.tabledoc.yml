@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 鉄道統計年報 損益計算書
-description: |-
-  損益計算書は、鉄軌道業の営業収益・営業費・営業損益、自動車業の営業収益・営業費・営業損益、営業損益計、全事業経常利益、税引前損益、法人税等、当期損益、配当率に関する情報を有するデータです。(2,306レコード)
+title:
+  ja: 鉄道統計年報 損益計算書
+  en: "Annual Railway Statistics: income statement"
+description:
+  ja: |-
+    損益計算書は、鉄軌道業の営業収益・営業費・営業損益、自動車業の営業収益・営業費・営業損益、営業損益計、全事業経常利益、税引前損益、法人税等、当期損益、配当率に関する情報を有するデータです。(2,306レコード)
 
-  元の資料: 鉄道統計年報
+    元の資料: 鉄道統計年報
 
-  G空間情報センターのデータセット links-tetsudoujigyou-2025 の 05_tetsudou_sonekikeisansyo.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links-tetsudoujigyou-2025 の 05_tetsudou_sonekikeisansyo.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    Income statement data: operating revenue, expenses, and profit and loss of the railway and tramway business and of the motor vehicle business, total operating profit and loss, ordinary profit of all businesses, profit and loss before tax, corporate tax, net profit and loss, and dividend rate. 2,306 records.
+
+    Source documents: Annual Railway Statistics
+
+    This table is the file 05_tetsudou_sonekikeisansyo.csv of the G-space Information Center dataset links-tetsudoujigyou-2025, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources: [links-tetsudoujigyou-2025]
 columns:
   - name: year

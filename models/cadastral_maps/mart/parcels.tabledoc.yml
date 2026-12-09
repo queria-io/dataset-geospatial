@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 筆
-description: |-
-  登記所備付地図の筆（土地の 1 区画）です。1 行が 1 筆で、地番・座標系・精度区分と、公共座標の図面の筆は形と代表点を持ちます。
+title:
+  ja: 筆
+  en: Parcels
+description:
+  ja: |-
+    登記所備付地図の筆（土地の 1 区画）です。1 行が 1 筆で、地番・座標系・精度区分を持ちます。公共座標の図面の筆は、形と代表点も持ちます。
 
-  - 任意座標系の図面の筆（全国では 53%、東京都では 9 割）は geometry が NULL で、図面の上の座標の形を local_geometry に持ちます
-  - 1 筆を示すキーは (file, parcel_id) です。地番は図面をまたいで重なることがあります
-  - 他の情報と照合して特定の個人を識別する使い方は、利用規約で禁止されています
+    - 任意座標系の図面の筆（全国では 53%、東京都では 9 割）は geometry が NULL で、図面上の座標の形を local_geometry に持ちます
+    - 1 筆を特定するキーは (file, parcel_id) です。地番は図面をまたいで重なることがあります
+    - 他の情報と照合して特定の個人を識別する使い方は、利用規約で禁止されています
+  en: |-
+    The parcels (one section of land) of the registry office maps. Each row is one parcel, with its lot number, coordinate system, and accuracy class. A parcel in a drawing with a public coordinate system also has its shape and a representative point.
+
+    - For a parcel in a drawing with an arbitrary coordinate system (53% nationwide, 90% in Tokyo), geometry is NULL and the shape in the coordinates of the drawing is in local_geometry
+    - The key that identifies a parcel is (file, parcel_id). Lot numbers can overlap across drawings
+    - The terms of use prohibit using the data to identify a specific individual by matching it with other information
 primary_key: [file, parcel_id]
 licenses:
   - JP-MOJ-CHIZU
