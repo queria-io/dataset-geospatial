@@ -8,7 +8,7 @@
 | --- | --- |
 | [Project LINKS](https://www.mlit.go.jp/links/)（国土交通省 総合政策局 情報政策課）がG空間情報センターの[組織 sosei-joho](https://www.geospatial.jp/ckan/organization/sosei-joho)で公開しているオープンデータ（2024・2025 年度） | `links` |
 | [全国の人流オープンデータ（1kmメッシュ、市区町村単位発地別）](https://www.geospatial.jp/ckan/dataset/mlit-1km-fromto)（国土交通省） | `people_flow` |
-| 登記所備付地図データ（法務省、[法務省の案内](https://www.moj.go.jp/MINJI/minji05_00494.html)） | `chizu` |
+| 登記所備付地図データ（法務省、[法務省の案内](https://www.moj.go.jp/MINJI/minji05_00494.html)） | `cadastral_maps` |
 | [現存植生図2024](https://www.geospatial.jp/ckan/dataset/biodic_veg2024)（環境省 生物多様性センター） | `vegetation` |
 
 利用条件はスキーマごとに違います。
@@ -24,9 +24,9 @@
 - [全国の人流オープンデータ利用規約](https://www.geospatial.jp/ckan/dataset/mlit-1km-fromto/resource/5a3705d7-b321-4f33-b0d9-0c4c379e96c3)（政府標準利用規約 2.0 準拠、CC BY 4.0 互換）に従います。商用利用もできます
 - 使うときは「出典：『全国の人流オープンデータ』（国土交通省）（https://www.geospatial.jp/ckan/dataset/mlit-1km-fromto）を加工して作成」のように出典と加工したことを書いてください。Queria の値をさらに集計・加工したときも同じです
 
-### chizu
+### cadastral_maps
 
-- 登記所備付地図データ利用規約にしたがって、使うときは出典（「登記所備付地図データ○○市」（法務省）とデータセットのページ URL）と、加工したものであることを明記してください。市区町村ごとの名前と URL は `chizu.source_file` にあります
+- 登記所備付地図データ利用規約にしたがって、使うときは出典（「登記所備付地図データ○○市」（法務省）とデータセットのページ URL）と、加工したものであることを明記してください。市区町村ごとの名前と URL は `cadastral_maps.source_files` にあります
 - 他の情報と照合して特定の個人を識別する使い方は、規約で禁止されています
 
 ### vegetation
@@ -97,25 +97,25 @@ LIMIT 20;
 
 | テーブル | 内容 |
 | --- | --- |
-| `people_flow.mesh_population` | 1 行が 1 メッシュ・1 か月・平休日・時間帯の滞在人口。3,808 万行 |
-| `people_flow.city_population_by_origin` | 1 行が 1 市区町村・1 か月・平休日・時間帯・居住地区分の滞在人口。234 万行 |
-| `people_flow.mesh` | 1 行が 1 つの 1km メッシュ。形・中心と、属する都道府県・市区町村。38 万行 |
-| `people_flow.city` | 1 行が 1 市区町村。名前と地方区分 |
-| `people_flow.source_file` | 取り込んだ配布物の zip。URL・sha256・取得日時。滞在人口の各行の source_sha256 が指す |
+| `people_flow.population_by_mesh_1km_monthly` | 1 行が 1 メッシュ・1 か月・平休日・時間帯の滞在人口。3,808 万行 |
+| `people_flow.population_by_city_monthly` | 1 行が 1 市区町村・1 か月・平休日・時間帯・居住地区分の滞在人口。234 万行 |
+| `people_flow.meshes_1km` | 1 行が 1 つの 1km メッシュ。形・中心と、属する都道府県・市区町村。38 万行 |
+| `people_flow.cities` | 1 行が 1 市区町村。名前と地方区分 |
+| `people_flow.source_files` | 取り込んだ配布物の zip。URL・sha256・取得日時。滞在人口の各行の source_sha256 が指す |
 
 使い方:
 
-駅の周りの休日の昼の人出を、2019〜2021 年の 4 月で比べる（駅は国土数値情報の `nlftp.railway.station`）:
+駅の周りの休日の昼の人出を、2019〜2021 年の 4 月で比べる（駅は国土数値情報の `nlftp.railway.stations`）:
 
 ```sql
 WITH station_mesh AS (
     SELECT DISTINCT s.station_name, m.mesh_code
-    FROM nlftp.railway.station AS s
-    JOIN geospatial.people_flow.mesh AS m ON ST_Contains(m.geometry, s.geometry)
+    FROM nlftp.railway.stations AS s
+    JOIN geospatial.people_flow.meshes_1km AS m ON ST_Contains(m.geometry, s.geometry)
     WHERE s.station_name IN ('新宿', '渋谷') AND m.prefecture_code = '13'
 )
 SELECT station_name, date, sum(population) AS population
-FROM geospatial.people_flow.mesh_population AS p
+FROM geospatial.people_flow.population_by_mesh_1km_monthly AS p
 JOIN station_mesh USING (mesh_code)
 WHERE p.day_type = '休日' AND p.time_of_day = '昼'
   AND p.date IN ('2019-04-01', '2020-04-01', '2021-04-01')
@@ -125,13 +125,13 @@ ORDER BY station_name, date;
 
 駅の代表点は路線ごとにあるので、1 つの駅が複数のメッシュにかかることがあります。
 
-平日の昼の滞在人口を、国勢調査の夜間人口（`e_stat.census.population_mesh_1km`）と比べる:
+平日の昼の滞在人口を、国勢調査の夜間人口（`e_stat.census.population_by_mesh_1km`）と比べる:
 
 ```sql
 SELECT p.mesh_code, p.population AS weekday_daytime, c.value AS census_population,
        round(p.population / c.value, 1) AS ratio
-FROM geospatial.people_flow.mesh_population AS p
-JOIN e_stat.census.population_mesh_1km AS c ON c.mesh_code = p.mesh_code AND c.cat01 = '0010'
+FROM geospatial.people_flow.population_by_mesh_1km_monthly AS p
+JOIN e_stat.census.population_by_mesh_1km AS c ON c.mesh_code = p.mesh_code AND c.item_code = '0010'
 WHERE p.date = '2019-10-01' AND p.day_type = '平日' AND p.time_of_day = '昼'
   AND p.prefecture_code = '13' AND c.value >= 100
 ORDER BY ratio DESC;
@@ -141,14 +141,14 @@ ORDER BY ratio DESC;
 
 ```sql
 SELECT date, origin, population
-FROM geospatial.people_flow.city_population_by_origin
-WHERE lg_code = '472077'  -- 沖縄県石垣市
+FROM geospatial.people_flow.population_by_city_monthly
+WHERE local_government_code = '472077'  -- 沖縄県石垣市
   AND day_type = '休日' AND time_of_day = '昼'
   AND origin IN ('同一地方', '他の地方')
 ORDER BY date, origin;
 ```
 
-`mesh_code` は e-Stat などのメッシュ統計と同じ 3 次メッシュコード（8 桁）、`city_code` は 5 桁の市区町村コード、`lg_code` は検査数字を付けた 6 桁の全国地方公共団体コードです。地図にするときは `mesh_population` の `lng`・`lat`（メッシュの中心）か、`mesh` の `geometry` を使います。
+`mesh_code` は e-Stat などのメッシュ統計と同じ 3 次メッシュコード（8 桁）、`city_code` は 5 桁の市区町村コード、`local_government_code` は検査数字を付けた 6 桁の全国地方公共団体コードです。地図にするときは `mesh_population` の `lng`・`lat`（メッシュの中心）か、`mesh` の `geometry` を使います。
 
 ### 滞在人口の注意
 
@@ -158,37 +158,37 @@ ORDER BY date, origin;
 - 全日・終日の行は、平日と休日、昼と深夜の合計ではありません（それぞれの平均です）。`day_type` と `time_of_day` は 1 つずつに絞って使います
 - 10 人未満の値は原典が出力していないため、行がありません。人の少ないメッシュ・市区町村・居住地区分は欠けます
 - メッシュの合計は、滞在した人を場所ごとに数えたものです。終日の値を全国で合計すると、ほぼ日本の総人口になります（2020 年 1 月の全日・終日で 1 億 2,688 万人）
-- 居住地区分の「同一都道府県」は同じ都道府県のほかの市区町村、「同一地方」は同じ地方のほかの都道府県、「他の地方」はそれ以外です。地方は `people_flow.city` の `region`（北海道・東北・関東・北陸・中部・近畿・中国・四国・九州・沖縄）です
+- 居住地区分の「同一都道府県」は同じ都道府県のほかの市区町村、「同一地方」は同じ地方のほかの都道府県、「他の地方」はそれ以外です。地方は `people_flow.cities` の `region`（北海道・東北・関東・北陸・中部・近畿・中国・四国・九州・沖縄）です
 - 政令指定都市は区の単位で、市の合計の行はありません
 
 ### コードの注意
 
 - 福岡県那珂川市は、2019 年のデータでは旧那珂川町のコード（40305）です。2020 年から 40231 です。続けて見るときは両方のコードで絞ります
-- `city_population_by_origin` の 2019 年には、北方領土の色丹村・泊村・蘂取村（01695・01696・01699）の行が少しあります。`people_flow.city` には入っていません
-- `people_flow.mesh` の都道府県・市区町村は 2020 年版の 1km メッシュ属性によります。2019 年版とは、那珂川市など 70 メッシュの市区町村コードが違います。各年の値は `mesh_population` の `city_code` にあります
+- `population_by_city_monthly` の 2019 年には、北方領土の色丹村・泊村・蘂取村（01695・01696・01699）の行が少しあります。`people_flow.cities` には入っていません
+- `people_flow.meshes_1km` の都道府県・市区町村は 2020 年版の 1km メッシュ属性によります。2019 年版とは、那珂川市など 70 メッシュの市区町村コードが違います。各年の値は `mesh_population` の `city_code` にあります
 - メッシュの形と中心はメッシュコードから計算しています。原典の座標は単精度に丸められているため、使っていません（差は 1e-5 度以内です）
 
-## テーブル（chizu スキーマ）
+## テーブル（cadastral_maps スキーマ）
 
 | テーブル | 内容 |
 | --- | --- |
-| `chizu.parcel` | 1 行が 1 筆。市区町村・大字・丁目・小字・地番、座標系、精度区分。公共座標の筆だけ形と代表点 |
-| `chizu.source_file` | 取り込んだ zip。出典に書くデータセット名とページ URL、zip の sha256 と取得日時 |
+| `cadastral_maps.parcels` | 1 行が 1 筆。市区町村・大字・丁目・小字・地番、座標系、精度区分。公共座標の筆だけ形と代表点 |
+| `cadastral_maps.source_files` | 取り込んだ zip。出典に書くデータセット名とページ URL、zip の sha256 と取得日時 |
 
 使い方:
 
 日野市の筆を座標系ごとに数える:
 
 ```sql
-SELECT crs, count(*) AS parcels, count(geometry) AS with_shape
-FROM geospatial.chizu.parcel
+SELECT coordinate_system, count(*) AS parcels, count(geometry) AS with_shape
+FROM geospatial.cadastral_maps.parcels
 WHERE city_code = '13212'
-GROUP BY crs;
+GROUP BY coordinate_system;
 ```
 
 ### 筆の形と座標系
 
-- 公共座標（平面直角座標系）の図面の筆だけが、形（`geometry`、経緯度 JGD2011）と代表点（`lng` / `lat`、筆の内側に取った点）を持ちます
+- 公共座標（平面直角座標系）の図面の筆だけが、形（`geometry`、経緯度 JGD2011）と代表点（`longitude` / `latitude`、筆の内側に取った点）を持ちます
 - 任意座標系の図面の筆は図面の上の座標しかなく、地図に重ねられないため `geometry` が NULL です。`geometry` を持つ筆は全国で 47%、東京都では 1 割（区部 5%、市部 9%）です
 - 任意座標系の筆の形は、図面の上の座標のまま `local_geometry` に持ちます。x が原典の Y、y が原典の X で、単位はメートルです。原点は図面ごとに違うので、面積や隣接は同じ図面（`file`）の筆どうしで計算します
 - 筆の形は登記の境界を表すもので、建物や利用の区画ではありません
@@ -197,11 +197,11 @@ GROUP BY crs;
 
 ### 地番の注意
 
-- 1 筆を示すキーは `(file, fude_id)` です。地番（市区町村・大字・丁目・小字・予備のコードと `chiban`）は一意になりません
+- 1 筆を示すキーは `(file, parcel_id)` です。地番（市区町村・大字・丁目・小字・予備のコードと `land_number`）は一意になりません
 - 番号のない土地（「道-1」「水-1」「無地番」など）は図面ごとに振られていて、同じ地番が別の図面に出てきます。数字の地番でも、任意座標系の図面と公共座標の図面の両方に同じ筆が載っていることがあります
 - 地番に「地区外」「別図」とある筆は、その図面の外にある土地を指します
 - 筆界未定地は地番が「筆界未定地-24」のような形で、もとの筆を `undetermined_members` に持ちます
-- `city_name` は原典の市区町村名で、市町村合併の前の名前のことがあります
+- `city_and_county` は原典の市区町村名で、市町村合併の前の名前のことがあります
 
 ### 変換方法
 
@@ -213,8 +213,8 @@ GROUP BY crs;
 
 | テーブル | 内容 |
 | --- | --- |
-| `vegetation.polygon` | 1 行が 1 ポリゴン。凡例（群集・群落の名前）と凡例コード、植生区分、植生自然度、作成年度、形と代表点 |
-| `vegetation.source_file` | 取り込んだ GeoPackage。取得した URL と日時、sha256、G空間情報センターでの名前と更新日時 |
+| `vegetation.polygons` | 1 行が 1 ポリゴン。凡例（群集・群落の名前）と凡例コード、植生区分、植生自然度、作成年度、形と代表点 |
+| `vegetation.source_files` | 取り込んだ GeoPackage。取得した URL と日時、sha256、G空間情報センターでの名前と更新日時 |
 
 使い方:
 
@@ -222,8 +222,8 @@ GROUP BY crs;
 
 ```sql
 SELECT naturalness, naturalness_class, count(*) AS polygons
-FROM geospatial.vegetation.polygon
-WHERE lng BETWEEN 131.55 AND 131.65 AND lat BETWEEN 33.2 AND 33.3
+FROM geospatial.vegetation.polygons
+WHERE longitude BETWEEN 131.55 AND 131.65 AND latitude BETWEEN 33.2 AND 33.3
 GROUP BY ALL
 ORDER BY naturalness;
 ```

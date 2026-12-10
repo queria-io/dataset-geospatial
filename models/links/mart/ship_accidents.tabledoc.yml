@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 船舶事故等調査報告書
-description: |-
-  船舶事故等調査報告書から抽出した事故情報(事故種類、発生日時・場所、事故の概要、船舶の種類、死傷者等、気象・海象、事故の経過、原因、再発防止策 等)を有するデータ
+title:
+  ja: 船舶事故等調査報告書
+  en: Marine accident investigation reports
+description:
+  ja: |-
+    船舶事故等調査報告書から抽出した事故情報(事故種類、発生日時・場所、事故の概要、船舶の種類、死傷者等、気象・海象、事故の経過、原因、再発防止策 等)を有するデータ
 
-  元の資料: 船舶事故等調査報告書、海上分布予報、地方海上予報区
+    元の資料: 船舶事故等調査報告書、海上分布予報、地方海上予報区
 
-  G空間情報センターのデータセット links-ippanryokyakuteikikourojigyou-2024 の 02_senpakujikohoukokusyo.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links-ippanryokyakuteikikourojigyou-2024 の 02_senpakujikohoukokusyo.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    Accident information extracted from marine accident investigation reports: type of accident, date and time and place, accident summary, vessel type, deaths and injuries, weather and sea conditions, sequence of events, cause, and measures to prevent recurrence.
+
+    Source documents: Marine accident investigation reports, marine distribution forecasts, and regional marine forecast areas
+
+    This table is the file 02_senpakujikohoukokusyo.csv of the G-space Information Center dataset links-ippanryokyakuteikikourojigyou-2024, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources: [links-ippanryokyakuteikikourojigyou-2024]
 columns:
   - name: 'no'
@@ -205,4 +214,4 @@ columns:
     description: 緯度・経度の列から作った点。日本の範囲（北緯 20〜46 度・東経 122〜154 度）から外れる値は NULL
   - name: source_sha256
     title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_file の sha256 に当たります
+    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります

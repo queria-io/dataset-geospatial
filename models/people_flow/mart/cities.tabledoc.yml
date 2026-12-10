@@ -1,10 +1,18 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 都道府県・市区町村と地方区分
-description: |-
-  滞在人口のデータに出てくる都道府県・市区町村の名前と、居住地区分に使う地方区分です。1 行が 1 市区町村です。
+title:
+  ja: 都道府県・市区町村と地方区分
+  en: Prefectures, municipalities, and regions
+description:
+  ja: |-
+    滞在人口のデータに出てくる都道府県・市区町村の名前と、居住地区分に使う地方区分です。1 行が 1 市区町村です。
 
-  - 地方区分は北海道・東北・関東・北陸・中部・近畿・中国・四国・九州・沖縄の 10 です
-  - 2019 年のデータだけに出てくる旧那珂川町（40305）も入っています
+    - 地方区分は北海道・東北・関東・北陸・中部・近畿・中国・四国・九州・沖縄の 10 です
+    - 2019 年のデータにだけ出てくる旧那珂川町（40305）も入っています
+  en: |-
+    The names of the prefectures and municipalities that appear in the stay population data, and the regions used for the residence categories. Each row is one municipality.
+
+    - There are 10 regions: Hokkaido, Tohoku, Kanto, Hokuriku, Chubu, Kinki, Chugoku, Shikoku, Kyushu, and Okinawa
+    - Includes the former Nakagawa Town (40305), which appears only in the 2019 data
 primary_key: [city_code]
 sources: [mlit-1km-fromto]
 licenses:
@@ -26,11 +34,11 @@ columns:
     title: 市区町村コード（5 桁）
     description: 政令指定都市は区
     entity: city
-  - name: lg_code
+  - name: local_government_code
     title: 全国地方公共団体コード
     description: city_code に検査数字を付けた 6 桁
     entity: city
-  - name: city_name
+  - name: city_and_county
     title: 市区町村名
     description: 郡名つき（筑紫郡那珂川町）
   - name: address

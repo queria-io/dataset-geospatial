@@ -6,10 +6,10 @@
 
 - links: Project LINKS の公開データ（CSV・GeoJSON・データ仕様書）
 - people_flow: 全国の人流オープンデータ（配布物は約 190MB、2021 年 12 月分で公開を終えている）
-- chizu: 登記所備付地図データ（zip は全国で約 100GB。GitHub のランナーでは作れないので、手元で作る）
+- cadastral_maps: 登記所備付地図データ（zip は全国で約 100GB。GitHub のランナーでは作れないので、手元で作る）
 - vegetation: 現存植生図2024（GeoPackage は全国で約 8.8GB。GitHub のランナーのディスクに収まらないので、手元で作る）
 
-例: SYNC_MODE=chizu scripts/build.sh
+例: SYNC_MODE=cadastral_maps scripts/build.sh
 """
 
 import logging
@@ -29,7 +29,7 @@ logger = logging.getLogger("pipelines")
 DOWNLOADS = {
     "links": download_links,
     "people_flow": download_people_flow,
-    "chizu": download_chizu,
+    "cadastral_maps": download_chizu,
     "vegetation": download_vegetation,
 }
 

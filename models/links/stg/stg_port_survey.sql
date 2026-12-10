@@ -4,7 +4,7 @@ select
     "PORT_NAME" as port_name,
     "Port_Rank_CodeⅠ_KOSHU" as port_rank_codei_koshu,
     "YEAR" as year,
-    "PREFECTURE_NAME" as prefecture_name,
+    "PREFECTURE_NAME" as prefecture,
     "NUMBER_OF_BERTHS" as number_of_berths,
     "MOORING_STATUS_SHIP_COUNT" as mooring_status_ship_count,
     "MOORING_STATUS_GROSS_TONNAGE" as mooring_status_gross_tonnage,
@@ -98,8 +98,8 @@ select
     "IMPORT_EMPTY_CONTAINER_CHASSIS_COUNT" as import_empty_container_chassis_count,
     "IMPORT_EMPTY_CONTAINER_CHASSIS_COUNT_1" as import_empty_container_chassis_count_1,
     "IMPORT_PORTION＿EMPTY＿COUNTAINER" as import_portion_empty_countainer,
-    "LON" as lon,
-    "LAT" as lat,
+    "LON" as longitude,
+    "LAT" as latitude,
     {{ prefecture_code('"PREFECTURE_NAME"') }} as prefecture_code,
     filename as source_path
 from {{ ref('raw_port_survey') }}

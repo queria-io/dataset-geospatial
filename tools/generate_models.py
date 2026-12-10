@@ -87,6 +87,25 @@ def snake(name: str) -> str:
     return re.sub(r"_+", "_", re.sub(r"[^a-z0-9]+", "_", text)).strip("_")
 
 
+def public_name(name: str) -> str:
+    """Published column names follow the vocabulary (README.md「名前」): prefecture_name is prefecture, lon is longitude."""
+    fixed = {
+        "prefecture_name_origin": "origin_prefecture",
+        "prefecture_name_destination": "destination_prefecture",
+        "lon": "longitude",
+        "lat": "latitude",
+    }
+    if name in fixed:
+        return fixed[name]
+    if name.endswith("county_or_designated_city_name"):
+        return name[: -len("name")] + "and_county"
+    if name.endswith("municipality_name"):
+        return name[: -len("municipality_name")] + "city_and_county"
+    if name.endswith("prefecture_name") and not name.endswith("subprefecture_name"):
+        return name[: -len("_name")]
+    return name
+
+
 def key(name: str | None) -> str:
     """仕様書と配布ファイルの列名を突き合わせる鍵。空白と、末尾の単位の括弧（「(kg)」など）を除く。"""
     text = re.sub(r"\s+", "", unicodedata.normalize("NFKC", name or "")).lstrip("\ufeff")
@@ -192,7 +211,7 @@ def csv_model(con, source, path: Path) -> tuple[str, list[dict]]:
     codes = code_values(source.package)
     selects, fields = [], []
     for column, column_type in csv_columns(con, path):
-        name = snake(spec.get(key(column), {}).get("name", column) if not column.isascii() else column)
+        name = public_name(snake(spec.get(key(column), {}).get("name", column) if not column.isascii() else column))
         if not name:
             raise SystemExit(f"{path}: 列 {column} の英語名が仕様書に無い")
         field = {"name": name, **with_codes(describe(spec.get(key(column))), codes.get(key(column)))}
@@ -208,7 +227,7 @@ def csv_model(con, source, path: Path) -> tuple[str, list[dict]]:
         fields.append(field)
     for column, name in PREFECTURE.get(source.table, []):
         selects.append(f"    {{{{ prefecture_code('{quote(column)}') }}}} as {name}")
-        origin = snake(column if column.isascii() else spec.get(key(column), {}).get("name", column))
+        origin = public_name(snake(column if column.isascii() else spec.get(key(column), {}).get("name", column)))
         fields.append(
             {
                 "name": name,
@@ -241,7 +260,7 @@ def geojson_model(con, source, path: Path) -> tuple[str, list[dict]]:
     columns = [r[0] for r in con.sql(f"describe select * from st_read('{path.as_posix()}')").fetchall()]
     selects, fields = [], []
     for column in (c for c in columns if c != "OGC_FID"):
-        name = "geometry" if column == "geom" else snake(column)
+        name = "geometry" if column == "geom" else public_name(snake(column))
         selects.append(f"    {quote(column)} as {name}")
         fields.append({"name": name, **describe(spec.get(key(column)))})
     sql = (

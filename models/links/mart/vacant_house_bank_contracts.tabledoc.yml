@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 全国版空き家・空き地バンクの成約物件
-description: |-
-  成約物件データ(ファイル2)は買いたい・借りたい方とのマッチングや宅地建物取引業協会又は公益社団法人全日本不動産協会に交渉・契約の媒介を依頼(物件所有者の希望による)により取引が行われた情報(成約日、成約金額/賃料、物件種別、物件名、築年数、専有面積、交通機関、建物構造、管理形態、管理組合、私道負担、物件アピール、設備状況(水道、ガス等)、公共施設(病院、小学校等)への距離、容積率、建ぺい率等)に関する個別物件の情報です。(1,203レコード)。
+title:
+  ja: 全国版空き家・空き地バンクの成約物件
+  en: Concluded properties of the national Vacant House and Vacant Lot Bank
+description:
+  ja: |-
+    成約物件データ(ファイル2)は買いたい・借りたい方とのマッチングや宅地建物取引業協会又は公益社団法人全日本不動産協会に交渉・契約の媒介を依頼(物件所有者の希望による)により取引が行われた情報(成約日、成約金額/賃料、物件種別、物件名、築年数、専有面積、交通機関、建物構造、管理形態、管理組合、私道負担、物件アピール、設備状況(水道、ガス等)、公共施設(病院、小学校等)への距離、容積率、建ぺい率等)に関する個別物件の情報です。(1,203レコード)。
 
-  元の資料: 空き家・空き地バンク総合情報
+    元の資料: 空き家・空き地バンク総合情報
 
-  G空間情報センターのデータセット links-akiyabank-2025 の 02_seiyakubukken.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links-akiyabank-2025 の 02_seiyakubukken.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    Concluded property data (file 2): information on individual properties for which a transaction was made through matching with buyers or tenants, or by asking the Association of Real Estate Agents or the All Japan Real Estate Association to mediate negotiation and contract (at the owner's request). It includes the contract date, contract price or rent, property type, property name, building age, floor area, transportation, building structure, management form, management association, private road burden, property appeal, facilities (water, gas, etc.), distance to public facilities (hospitals, elementary schools, etc.), floor area ratio, and building coverage ratio. 1,203 records.
+
+    Source documents: Comprehensive information of the Vacant House and Vacant Lot Bank
+
+    This table is the file 02_seiyakubukken.csv of the G-space Information Center dataset links-akiyabank-2025, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources:
   - id: links-akiyabank-2025
     url: https://www.geospatial.jp/ckan/dataset/links-akiyabank-2025
@@ -137,4 +146,4 @@ columns:
     entity: prefecture
   - name: source_sha256
     title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_file の sha256 に当たります
+    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります

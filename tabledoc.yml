@@ -1,24 +1,45 @@
 $schema: https://tabledoc.queria.io/schemas/dataset/v1.json
 name: geospatial
-title: G空間情報センター
-description: |-
-  G空間情報センター（https://www.geospatial.jp/）で公開されているデータを、SQL で集計・地図表示できるテーブルにしたデータセットです。
+title:
+  ja: G空間情報センター
+  en: G-space Information Center
+description:
+  ja: |-
+    G空間情報センター（https://www.geospatial.jp/）で公開されているデータを、SQL で集計・地図表示できるテーブルにしたデータセットです。
 
-  links スキーマには、国土交通省 総合政策局 情報政策課が Project LINKS で行政手続の報告書や申請書をデータ化して公開したデータを収録しています。観光統計、無人航空機の事故と空域、路線バス・貸切バス・タクシー、自家用有償旅客運送、レンタカー、貨物自動車運送事業、自動車運送事業の事故、鉄道統計年報、内航海運業と船員、一般旅客定期航路と船舶事故、モーダルシフト、倉庫業、空き家・空き地バンクの 2024・2025 年度の公開分です。
+    links スキーマには、国土交通省 総合政策局 情報政策課が Project LINKS で行政手続の報告書や申請書をデータ化して公開したデータを収録しています。観光統計、無人航空機の事故と空域、路線バス・貸切バス・タクシー、自家用有償旅客運送、レンタカー、貨物自動車運送事業、自動車運送事業の事故、鉄道統計年報、内航海運業と船員、一般旅客定期航路と船舶事故、モーダルシフト、倉庫業、空き家・空き地バンクの 2024・2025 年度の公開分です。
 
-  people_flow スキーマには、国土交通省の「全国の人流オープンデータ」を収録しています。2019〜2021 年の月ごとの滞在人口で、全国の 1km メッシュ別と、市区町村別に滞在者の居住地で分けたものがあり、平日・休日と昼・深夜で分かれています。スマートフォンの位置情報から Agoop が推計した値です。
+    people_flow スキーマには、国土交通省の「全国の人流オープンデータ」を収録しています。2019〜2021 年の月ごとの滞在人口で、全国の 1km メッシュ別と、市区町村別に滞在者の居住地で分けたものがあり、平日・休日と昼・深夜で分かれています。スマートフォンの位置情報から Agoop が推計した値です。
 
-  chizu スキーマには、法務省の登記所備付地図データを収録しています。全国の筆（土地の 1 区画）ごとに地番・座標系・精度区分を持ち、公共座標の図面の筆は形と代表点の緯度経度を持ちます。
+    cadastral_maps スキーマには、法務省の登記所備付地図データを収録しています。全国の筆（土地の 1 区画）ごとに地番・座標系・精度区分を持ち、公共座標の図面の筆は形と代表点の緯度経度を持ちます。
 
-  vegetation スキーマには、環境省 生物多様性センターの「現存植生図2024」（1/25,000 植生図）を収録しています。全国の植物群落のポリゴンごとに、凡例（群集・群落の名前）、植生区分、植生自然度、作成年度と形を持ちます。
+    vegetation スキーマには、環境省 生物多様性センターの「現存植生図2024」（1/25,000 植生図）を収録しています。全国の植物群落のポリゴンごとに、凡例（群集・群落の名前）、植生区分、植生自然度、作成年度と形を持ちます。
 
-  links スキーマの事業者は新しく付けた ID で表され、多くの数値は 10 段階のランク（「9.0以上～12.0未満」など）や都道府県・市区町村の単位に秘匿化されています。対象の地域や期間はファイルごとに違い、全国の一部を抜き出したサンプルもあります。各テーブルの説明を確認してから使ってください。
+    links スキーマの事業者は新しく付けた ID で表され、多くの数値は 10 段階のランク（「9.0以上～12.0未満」など）や都道府県・市区町村の単位に秘匿化されています。対象の地域や期間はファイルごとに違い、全国の一部を抜き出したサンプルもあります。各テーブルの説明を確認してから使ってください。
 
-  出典：
-  - links: Project LINKS（国土交通省）（https://www.mlit.go.jp/links/）のオープンデータ（G空間情報センター https://www.geospatial.jp/ckan/organization/sosei-joho）を加工して作成
-  - people_flow: 「全国の人流オープンデータ」（国土交通省）（https://www.geospatial.jp/ckan/dataset/mlit-1km-fromto）を加工して作成
-  - chizu: 「登記所備付地図データ」（法務省）を加工して作成。市区町村ごとのデータ名と URL は chizu.source_file にあります
-  - vegetation: 「現存植生図2024」（環境省 生物多様性センター）（https://www.geospatial.jp/ckan/dataset/biodic_veg2024）を加工して作成
+    出典：
+    - links: Project LINKS（国土交通省）（https://www.mlit.go.jp/links/）のオープンデータ（G空間情報センター https://www.geospatial.jp/ckan/organization/sosei-joho）を加工して作成
+    - people_flow: 「全国の人流オープンデータ」（国土交通省）（https://www.geospatial.jp/ckan/dataset/mlit-1km-fromto）を加工して作成
+    - cadastral_maps: 「登記所備付地図データ」（法務省）を加工して作成。市区町村ごとのデータ名と URL は cadastral_maps.source_files にあります
+    - vegetation: 「現存植生図2024」（環境省 生物多様性センター）（https://www.geospatial.jp/ckan/dataset/biodic_veg2024）を加工して作成
+  en: |-
+    A dataset that turns data published on the G-space Information Center (https://www.geospatial.jp/) into tables you can aggregate with SQL and show on a map.
+
+    The links schema has data that the Information Policy Division of the Policy Bureau, Ministry of Land, Infrastructure, Transport and Tourism, converted from administrative reports and applications into data under Project LINKS and published. It covers tourism statistics, accidents and airspace of unmanned aircraft, route buses, chartered buses, and taxis, private passenger transport for compensation, rental cars, freight motor vehicle transport business, accidents in motor vehicle transport business, annual railway statistics, domestic shipping business and seafarers, regular passenger routes and ship accidents, modal shift, warehousing business, and vacant house and vacant lot banks, as published for fiscal years 2024 and 2025.
+
+    The people_flow schema has the Ministry of Land, Infrastructure, Transport and Tourism's "Nationwide People Flow Open Data". It holds the monthly stay population for 2019 to 2021, by 1 km mesh nationwide and by municipality split by the visitors' residence, divided into weekdays and holidays and into daytime and late night. Agoop estimated the values from smartphone location data.
+
+    The cadastral_maps schema has the Ministry of Justice's registry office map data. For each parcel (one section of land) nationwide, it has the lot number, coordinate system, and accuracy class. For parcels in drawings with a public coordinate system, it also has the shape and the latitude and longitude of a representative point.
+
+    The vegetation schema has the "Current Vegetation Map 2024" (1/25,000 vegetation map) of the Biodiversity Center of Japan, Ministry of the Environment. For each plant community polygon nationwide, it has the legend (name of the association or community), vegetation division, vegetation naturalness, the year created, and the shape.
+
+    In the links schema, businesses are identified by newly assigned IDs, and many numbers are concealed as 10-level ranks (such as "9.0 or more and less than 12.0") or aggregated to the prefecture or municipality level. The area and period differ by file, and some files are samples extracted from part of the country. Read the description of each table before you use it.
+
+    Source:
+    - links: Compiled from Project LINKS open data (Ministry of Land, Infrastructure, Transport and Tourism) (https://www.mlit.go.jp/links/) (G-space Information Center https://www.geospatial.jp/ckan/organization/sosei-joho)
+    - people_flow: Compiled from "Nationwide People Flow Open Data" (Ministry of Land, Infrastructure, Transport and Tourism) (https://www.geospatial.jp/ckan/dataset/mlit-1km-fromto)
+    - cadastral_maps: Compiled from "Registry Office Map Data" (Ministry of Justice). The data name and URL for each municipality are in cadastral_maps.source_files
+    - vegetation: Compiled from "Current Vegetation Map 2024" (Biodiversity Center of Japan, Ministry of the Environment) (https://www.geospatial.jp/ckan/dataset/biodic_veg2024)
 image: cover.png
 topics:
   - G空間情報センター
@@ -69,7 +90,7 @@ topics:
   - 生物多様性センター
   - 環境省
 language: ja
-# テーブルごとのライセンスはテーブルの tabledoc.yml に書く（people_flow と chizu は別の利用規約）
+# テーブルごとのライセンスはテーブルの tabledoc.yml に書く（people_flow と cadastral_maps は別の利用規約）
 licenses:
   - JP-PDL-1.0
   - id: JP-MLIT-PEOPLE-FLOW
@@ -125,7 +146,7 @@ schemas:
     title: Project LINKS
   - name: people_flow
     title: 全国の人流オープンデータ
-  - name: chizu
+  - name: cadastral_maps
     title: 登記所備付地図
   - name: vegetation
     title: 現存植生図2024

@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 旅行・観光消費動向調査（日帰り旅行）
-description: |-
-  旅行・観光消費動向調査データをもとに、都道府県単位での日帰り旅行の費目別旅行消費額および旅行消費単価(団体・パックツアー料金、宿泊費、飲食費、交通費、娯楽サービス費、買い物代、その他)を、2021~2024年の時系列に集計を行いデータ化したものです(188レコード)。
+title:
+  ja: 旅行・観光消費動向調査（日帰り旅行）
+  en: Travel and Tourism Consumption Trend Survey (day trips)
+description:
+  ja: |-
+    旅行・観光消費動向調査データをもとに、都道府県単位での日帰り旅行の費目別旅行消費額および旅行消費単価(団体・パックツアー料金、宿泊費、飲食費、交通費、娯楽サービス費、買い物代、その他)を、2021~2024年の時系列に集計を行いデータ化したものです(188レコード)。
 
-  元の資料: 旅行・観光消費動向調査
+    元の資料: 旅行・観光消費動向調査
 
-  G空間情報センターのデータセット links_kankoutoukei_2025 の 03_ryokoukankousyouhidoukou_higaeri.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links_kankoutoukei_2025 の 03_ryokoukankousyouhidoukou_higaeri.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    Travel spending and spending per trip on day trips by prefecture and by expense item (group and package tour fees, accommodation, food and drink, transportation, entertainment services, shopping, other), from the Travel and Tourism Consumption Trend Survey, as a time series for 2021 to 2024. 188 records.
+
+    Source documents: Travel and Tourism Consumption Trend Survey
+
+    This table is the file 03_ryokoukankousyouhidoukou_higaeri.csv of the G-space Information Center dataset links_kankoutoukei_2025, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources: [links_kankoutoukei_2025]
 columns:
   - name: year
@@ -64,4 +73,4 @@ columns:
     description: '単位: 万円/人'
   - name: source_sha256
     title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_file の sha256 に当たります
+    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります

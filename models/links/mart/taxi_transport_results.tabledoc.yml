@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 一般乗用旅客自動車運送事業輸送実績報告（タクシー・ハイヤー）
-description: |-
-  タクシーの輸送実績は、事業用自動車数、従業員数、運転者数、走行キロ、実車キロ、輸送人員、実働率、運送回数、営業収入、実働社1日1車あたり営業収入、交通事故件数、重大事故件数、死者数、負傷者数、1人平均乗車キロ、輸送人キロ、平均乗車密度等の実績に関する情報を、ランク化及び偏差値により秘匿化したデータ化です。(924レコード)
+title:
+  ja: 一般乗用旅客自動車運送事業輸送実績報告（タクシー・ハイヤー）
+  en: Transport results of taxis and hired cars (general passenger car transport business)
+description:
+  ja: |-
+    タクシーの輸送実績は、事業用自動車数、従業員数、運転者数、走行キロ、実車キロ、輸送人員、実働率、運送回数、営業収入、実働社1日1車あたり営業収入、交通事故件数、重大事故件数、死者数、負傷者数、1人平均乗車キロ、輸送人キロ、平均乗車密度等の実績に関する情報を、ランク化及び偏差値により秘匿化したデータです。(924レコード)
 
-  元の資料: 一般乗用旅客自動車運送事業輸送実績報告書
+    元の資料: 一般乗用旅客自動車運送事業輸送実績報告書
 
-  G空間情報センターのデータセット links-ippanryokyaku-2025 の 03_ippanjyouyouryokyaku_yusoujisseki.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links-ippanryokyaku-2025 の 03_ippanjyouyouryokyaku_yusoujisseki.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    Transport results of taxi operators: number of business vehicles, employees, drivers, distance traveled, loaded distance, passengers carried, operating rate, number of trips, operating revenue, operating revenue per operating vehicle per day, traffic accidents, serious accidents, deaths and injuries, average distance per passenger, passenger-kilometers, and average load factor. Values are anonymized by converting them to ranks and deviation values. 924 records.
+
+    Source documents: Annual transport results report of the general passenger car transport business
+
+    This table is the file 03_ippanjyouyouryokyaku_yusoujisseki.csv of the G-space Information Center dataset links-ippanryokyaku-2025, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources: [links-ippanryokyaku-2025]
 columns:
   - name: business_id
@@ -316,4 +325,4 @@ columns:
     entity: prefecture
   - name: source_sha256
     title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_file の sha256 に当たります
+    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります

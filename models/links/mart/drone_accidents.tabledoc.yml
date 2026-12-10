@@ -1,9 +1,16 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 無人航空機の事故等報告
-description: |-
-  事故発生日時や場所、機体(型式)、事故概要、事故原因をはじめとする無人航空機に係る事故等報告(重大インシデント)に関する情報を有するデータ(194レコード)
+title:
+  ja: 無人航空機の事故等報告
+  en: Accident reports of unmanned aircraft
+description:
+  ja: |-
+    事故発生日時や場所、機体(型式)、事故概要、事故原因をはじめとする無人航空機に係る事故等報告(重大インシデント)に関する情報を有するデータ(194レコード)
 
-  G空間情報センターのデータセット links-mujinkoukuukihikoukeikaku-2025_ の 02_jikojyouhou.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links-mujinkoukuukihikoukeikaku-2025_ の 02_jikojyouhou.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    Accident reports (serious incidents) concerning unmanned aircraft: date and time and place of the accident, aircraft (model), accident summary, and cause. 194 records.
+
+    This table is the file 02_jikojyouhou.csv of the G-space Information Center dataset links-mujinkoukuukihikoukeikaku-2025_, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources:
   - id: links-mujinkoukuukihikoukeikaku-2025_
     url: https://www.geospatial.jp/ckan/dataset/links-mujinkoukuukihikoukeikaku-2025_
@@ -37,4 +44,4 @@ columns:
     entity: prefecture
   - name: source_sha256
     title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_file の sha256 に当たります
+    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります

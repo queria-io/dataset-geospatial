@@ -1,9 +1,16 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 貨物自動車運送事業の事業実績と財務情報（全国のサンプル）
-description: |-
-  ファイル1の事業実績に関する情報と、営業費用、経常損益、流動・固定資産、負債・純資産等の財務情報を結合したデータ
+title:
+  ja: 貨物自動車運送事業の事業実績と財務情報（全国のサンプル）
+  en: Business results and financial information of freight motor vehicle transport businesses (nationwide sample)
+description:
+  ja: |-
+    ファイル1の事業実績に関する情報と、営業費用、経常損益、流動・固定資産、負債・純資産等の財務情報を結合したデータ
 
-  G空間情報センターのデータセット links-kamotsujidousyaunsojigyo-2024 の 02_jigyoujissekihoukokusyo_zaimujyouho.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links-kamotsujidousyaunsojigyo-2024 の 02_jigyoujissekihoukokusyo_zaimujyouho.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    Data that joins the business results of file 1 with financial information such as operating expenses, ordinary profit and loss, current and fixed assets, and liabilities and net assets.
+
+    This table is the file 02_jigyoujissekihoukokusyo_zaimujyouho.csv of the G-space Information Center dataset links-kamotsujidousyaunsojigyo-2024, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources: [links-kamotsujidousyaunsojigyo-2024]
 columns:
   - name: business_operator_id_2
@@ -972,4 +979,4 @@ columns:
     title: 年度
   - name: source_sha256
     title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_file の sha256 に当たります
+    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります

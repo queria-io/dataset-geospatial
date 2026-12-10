@@ -2,7 +2,7 @@
 
 select
     file,
-    url,
+    url as source_url,
     sha256,
     bytes,
     media_type,

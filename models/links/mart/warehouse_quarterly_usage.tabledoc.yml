@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 期末倉庫使用状況報告書（全国、2019〜2024年度）
-description: |-
-  倉庫期末情報として、2019~2024年度までの第1~4四半期の年間4時点における品目名、前期末保管残高、当期中入出庫高、当期末保管残高を整理した、倉庫の使用状況に関する情報を有するデータ(80,747レコード)
+title:
+  ja: 期末倉庫使用状況報告書（全国、2019〜2024年度）
+  en: Period-end warehouse usage reports (nationwide, fiscal 2019 to 2024)
+description:
+  ja: |-
+    倉庫期末情報として、2019~2024年度までの第1~4四半期の年間4時点における品目名、前期末保管残高、当期中入出庫高、当期末保管残高を整理した、倉庫の使用状況に関する情報を有するデータ(80,747レコード)
 
-  元の資料: 期末倉庫使用状況報告書(第8号様式)
+    元の資料: 期末倉庫使用状況報告書(第8号様式)
 
-  G空間情報センターのデータセット links-soukogyou-2025 の 01_kimatsusoukoshiyoujyoukyouhoukokusyo.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+    G空間情報センターのデータセット links-soukogyou-2025 の 01_kimatsusoukoshiyoujyoukyouhoukokusyo.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    Warehouse usage at the end of the period: item names, balance in storage at the end of the previous period, goods received and shipped during the period, and balance in storage at the end of the period, at four points a year (quarters 1 to 4) for fiscal 2019 to 2024. 80,747 records.
+
+    Source documents: Period-end warehouse usage report (Form 8)
+
+    This table is the file 01_kimatsusoukoshiyoujyoukyouhoukokusyo.csv of the G-space Information Center dataset links-soukogyou-2025, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
 sources: [links-soukogyou-2025]
 columns:
   - name: business_operator_id
@@ -47,4 +56,4 @@ columns:
     entity: prefecture
   - name: source_sha256
     title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_file の sha256 に当たります
+    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
