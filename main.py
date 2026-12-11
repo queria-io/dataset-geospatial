@@ -5,6 +5,7 @@
 （shared/scripts/build-fdl.sh は公開中のカタログを checkout してから作る）。
 
 - links: Project LINKS の公開データ（CSV・GeoJSON・データ仕様書）
+- links_flight_plans: Project LINKS の無人航空機飛行計画（月別 GeoJSON）
 - people_flow: 全国の人流オープンデータ（配布物は約 190MB、2021 年 12 月分で公開を終えている）
 - cadastral_maps: 登記所備付地図データ（zip は全国で約 100GB。GitHub のランナーでは作れないので、手元で作る）
 - vegetation: 現存植生図2024（GeoPackage は全国で約 8.8GB。GitHub のランナーのディスクに収まらないので、手元で作る）
@@ -19,6 +20,7 @@ from dbt.cli.main import dbtRunner
 
 from pipelines.chizu import download_chizu
 from pipelines.links import download_links
+from pipelines.links_flight_plans import download_flight_plans
 from pipelines.people_flow import download_people_flow
 from pipelines.vegetation import download_vegetation
 
@@ -28,6 +30,7 @@ logger = logging.getLogger("pipelines")
 
 DOWNLOADS = {
     "links": download_links,
+    "links_flight_plans": download_flight_plans,
     "people_flow": download_people_flow,
     "cadastral_maps": download_chizu,
     "vegetation": download_vegetation,

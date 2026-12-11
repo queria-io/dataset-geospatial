@@ -2,7 +2,7 @@
 
 G空間情報センターの組織 sosei-joho（国土交通省 総合政策局 情報政策課）のデータセット（CKAN の package）と、
 その中のファイル名の先頭（01_ など）で指す。同じ内容を後の年度のデータセットが含み直しているもの
-（自動車運送事業の事故の統合データ、無人航空機の事故等報告）は、後の年度のファイルだけを使う。
+（自動車運送事業の事故の統合データ）は、後の年度のファイルだけを使う。
 """
 
 from typing import NamedTuple
@@ -22,6 +22,7 @@ TABLES = [
     Source("tourism_spending_day_trip", "links_kankoutoukei_2025", "03_", "旅行・観光消費動向調査（日帰り旅行）"),
     # 無人航空機飛行計画データ
     Source("drone_accidents", "links-mujinkoukuukihikoukeikaku-2025_", "02_", "無人航空機の事故等報告"),
+    Source("drone_accidents_2024", "links-mujinkoukuukihikoukeikaku-2024", "02_", "無人航空機の事故等報告（2024年度公開）"),
     Source("drone_airspace_airport_vicinity", "links-mujinkoukuukihikoukeikaku-2024", "03_", "空港等の周辺空域"),
     Source("drone_airspace_yellow_zone", "links-mujinkoukuukihikoukeikaku-2024", "04_", "小型無人機等飛行禁止法のイエローゾーン"),
     Source("drone_airspace_red_zone", "links-mujinkoukuukihikoukeikaku-2024", "05_", "小型無人機等飛行禁止法のレッドゾーン"),

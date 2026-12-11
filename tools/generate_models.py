@@ -33,6 +33,7 @@ PREFECTURE = {
     "passenger_motor_carrier_overview": [("Address", "prefecture_code")],
     "motor_carrier_accidents": [("ACCIDENT_LOCATION", "prefecture_code")],
     "drone_accidents": [("OCCURRENCE_LOCATION", "prefecture_code")],
+    "drone_accidents_2024": [("OCCURRENCE_LOCATION", "prefecture_code")],
     "coastal_shipping_business_report": [("Address", "prefecture_code")],
     "coastal_shipping_business_report_2024": [("Address", "prefecture_code")],
     "rental_car_results": [("PREFECTURE_NAME", "prefecture_code")],

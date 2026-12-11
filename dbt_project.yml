@@ -24,6 +24,11 @@ models:
         +materialized: ephemeral
       stg:
         +materialized: ephemeral
+    links_flight_plans:
+      raw:
+        +materialized: ephemeral
+      stg:
+        +materialized: ephemeral
     people_flow:
       raw:
         +materialized: ephemeral
