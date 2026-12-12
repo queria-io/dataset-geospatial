@@ -144,6 +144,8 @@ update_frequency: irregular
 schemas:
   - name: links
     title: Project LINKS
+  - name: links_flight_plans
+    title: Project LINKS 無人航空機飛行計画
   - name: people_flow
     title: 全国の人流オープンデータ
   - name: cadastral_maps

@@ -1,0 +1,25 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: 飛行計画の取得ファイル
+description: 月別飛行計画を作成するときに使ったGeoJSONの取得記録です。1行は配布ファイル1件です。月によって複数ファイルに分かれています。
+sources:
+- id: links-mujinkoukuukihikoukeikaku-2024
+  path: https://www.geospatial.jp/ckan/dataset/links-mujinkoukuukihikoukeikaku-2024
+- id: links-mujinkoukuukihikoukeikaku-2025_
+  path: https://www.geospatial.jp/ckan/dataset/links-mujinkoukuukihikoukeikaku-2025_
+columns:
+- name: source_url
+  title: 取得URL
+- name: page_url
+  title: 配布ページURL
+- name: sha256
+  title: SHA-256
+- name: bytes
+  title: ファイルサイズ（バイト）
+- name: media_type
+  title: メディアタイプ
+- name: retrieved_at
+  title: 取得日時
+- name: etag
+  title: ETag
+- name: last_modified
+  title: 配布元の更新日時

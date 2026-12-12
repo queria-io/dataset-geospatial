@@ -28,3 +28,16 @@ SYNC_MODE=vegetation scripts/build.sh    # 現存植生図2024（GeoPackage は�
 - `people_flow`・`cadastral_maps`・`vegetation` の列やテーブルを変える PR は、マージする前にそのブランチで手元のビルド（`SYNC_MODE=<スキーマ> scripts/build.sh`）を流して公開します。main の Sync は `links` だけを作るので、説明だけが先に main に入ると、カタログに無い列やテーブルの説明で `tabledoc load` が止まり、`links` の更新も止まります
 
 `models/links/` の SQL とテーブルの説明（`<テーブル>.tabledoc.yml`）は `tools/generate_models.py` が作ります。手で直さず、`pipelines/links_tables.py`（テーブルとファイルの対応）か `tools/generate_models.py`（都道府県コードと geometry を付ける列）を直して作り直してください。
+
+## Project LINKSの収録状況を確認する
+
+`uv run python tools/audit_links_coverage.py` は、G空間情報センターの公開リソース一覧と、手元の取得履歴を照合します。取得済み、後継版を取得済み、未取得に分けてリソースIDを出します。
+
+月別飛行計画は配布ファイルが合計約13.46 GBあるため、手元で取得・変換します。2024年度版と2025年度版は、配布元の仕様書を使って日本語と英語の列名をそろえます。変換済みのParquetは手元に保存し、再実行時に配布元のファイルと仕様書の更新を確認して使い回します。
+
+```bash
+SYNC_MODE=links_flight_plans uv run python -c "import main; main.download()"
+uv run dbt build --profiles-dir ci --select links_flight_plans
+```
+
+飛行計画のテーブルを追加する最初の公開では、先に変更ブランチで `SYNC_MODE=links,links_flight_plans` を指定してビルド・公開します。通常の Sync は `links` のみをビルドするため、飛行計画のテーブルがカタログに追加されてからマージしてください。

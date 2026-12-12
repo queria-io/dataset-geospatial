@@ -1,0 +1,194 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: 無人航空機の飛行計画
+description: Project LINKS の2024・2025年度公開分を取得ファイルごとに変換し、同じ列名でまとめました。1行は配布GeoJSONの1フィーチャーです。2022年12月〜2025年6月の月別ファイルを収録します。出発地と目的地の座標は配布元が行政区域の代表地点に置き換えています。出典は source_sha256 で flight_plan_source_files と照合できます。
+sources:
+- id: links-mujinkoukuukihikoukeikaku-2024
+  path: https://www.geospatial.jp/ckan/dataset/links-mujinkoukuukihikoukeikaku-2024
+- id: links-mujinkoukuukihikoukeikaku-2025_
+  path: https://www.geospatial.jp/ckan/dataset/links-mujinkoukuukihikoukeikaku-2025_
+columns:
+- name: 'no'
+  title: 'No'
+- name: flight_plan_id_new
+  title: 飛行計画ID_独自(新規)
+  description: '秘匿化: 秘匿化有(新規ID付与)'
+- name: flight_purpose_business_aerial_photography
+  title: 飛行目的(業務)_空撮
+- name: flight_purpose_business_news_coverage
+  title: 飛行目的(業務)_報道取材
+- name: flight_purpose_business_security
+  title: 飛行目的(業務)_警備
+- name: flight_purpose_business_agriculture
+  title: 飛行目的(業務)_農林水産業
+- name: flight_purpose_business_surveying
+  title: 飛行目的(業務)_測量
+- name: flight_purpose_business_environmental_research
+  title: 飛行目的(業務)_環境調査
+- name: flight_purpose_business_equipment_maintenance
+  title: 飛行目的(業務)_設備メンテナンス
+- name: flight_purpose_business_infrastructure_inspection
+  title: 飛行目的(業務)_インフラ点検・保守
+- name: flight_purpose_business_material_management
+  title: 飛行目的(業務)_資材管理
+- name: flight_purpose_business_delivery
+  title: 飛行目的(業務)_輸送・宅配
+- name: flight_purpose_business_nature_observation
+  title: 飛行目的(業務)_自然観測
+- name: flight_purpose_business_disaster_response
+  title: 飛行目的(業務)_事故・災害対応等
+- name: flight_purpose_business_other
+  title: 飛行目的(業務)_その他
+- name: flight_purpose_non_business_hobby
+  title: 飛行目的(業務以外)_趣味
+- name: flight_purpose_non_business_other
+  title: 飛行目的(業務以外)_その他
+- name: flight_airspace_did
+  title: 飛行空域_DID
+  description: ※通報者の報告にもとづき整理された情報 飛行させる空域が人口集中地区(DID)に該当することを示す。(特定飛行)
+- name: flight_airspace_over_150m
+  title: 飛行空域_150m
+  description: ※通報者の報告にもとづき整理された情報 飛行させる空域が地上から150m以上の高度であることを示す。(特定飛行)
+- name: flight_airspace_around_airport
+  title: 飛行空域_空港周辺
+  description: ※通報者の報告にもとづき整理された情報 飛行させる空域が空港等周辺の制限表面等に該当することを示す。(特定飛行)
+- name: flight_airspace_none
+  title: 飛行空域_対象無し
+  description: ※通報者の報告にもとづき整理された情報 上記3空域のいずれにも該当しない
+- name: flight_method_within_30m
+  title: 飛行方法_30m
+  description: ※通報者の報告にもとづき整理された情報 無人航空機と地上又は水上の人又は物件との間に30mの距離を保てない飛行(特定飛行)
+- name: flight_method_event
+  title: 飛行方法_催し物
+  description: ※通報者の報告にもとづき整理された情報 催し物が行われている場所の上空での飛行(特定飛行)
+- name: flight_method_night
+  title: 飛行方法_夜間
+  description: ※通報者の報告にもとづき整理された情報 日没から日出までの間に行われる飛行(特定飛行)
+- name: flight_method_bvlos
+  title: 飛行方法_目視外
+  description: ※通報者の報告にもとづき整理された情報 無人航空機及びその周囲の状況を目視により常時監視できない飛行(特定飛行)
+- name: flight_method_near_danger_zone
+  title: 飛行方法_危険物
+  description: ※通報者の報告にもとづき整理された情報 無人航空機で危険物の輸送を行う飛行(特定飛行)
+- name: flight_method_object_dropping
+  title: 飛行方法_物件投下
+  description: ※通報者の報告にもとづき整理された情報 無人航空機から物件の投下を行う飛行(特定飛行)
+- name: flight_method_none
+  title: 飛行方法_対象無し
+  description: ※通報者の報告にもとづき整理された情報 上記6点のいずれにも該当しない
+- name: flight_datetime_start
+  title: 飛行予定日時_開始
+- name: flight_datetime_end
+  title: 飛行予定日時_終了
+- name: planned_flight_datetime_start
+  title: 飛行日時_開始
+- name: planned_flight_datetime_end
+  title: 飛行日時_終了
+- name: management_area
+  title: 立ち入り監視措置_管理区画
+  description: 飛行経路下に第三者等が進入しないための措置を行うか否か
+- name: management_area_lv3
+  title: 立ち入り監視措置_管理区画(LV3)
+  description: 飛行経路下に第三者等が進入しないための措置を行うか否か
+- name: prohibited_area
+  title: 立ち入り監視措置_禁止区画
+  description: 飛行経路下に第三者等が進入しないための措置を行うか否か
+- name: tethered_flight_flag
+  title: 係留有無
+  description: 無人航空機を十分な強度を有する紐等(30m以内)で係留して行う飛行
+- name: number_of_assistants
+  title: 補助者数
+  description: '単位: 人。立入管理措置を行うに際し、配置する補助者の人数'
+- name: departure_location
+  title: 出発地
+  description: '秘匿化: 街区レベルに秘匿化'
+- name: departure_latitude
+  title: 出発地緯度
+  description: '単位: 度。秘匿化: 出発地の行政区域の代表地点に秘匿化'
+- name: departure_longitude
+  title: 出発地経度
+  description: '単位: 度。秘匿化: 出発地の行政区域の代表地点に秘匿化'
+- name: destination_location
+  title: 目的地
+  description: '秘匿化: 街区レベルに秘匿化'
+- name: destination_latitude
+  title: 目的地緯度
+  description: '単位: 度。秘匿化: 目的地の行政区域の代表地点に秘匿化'
+- name: destination_longitude
+  title: 目的地経度
+  description: '単位: 度。秘匿化: 目的地の行政区域の代表地点に秘匿化'
+- name: max_flight_duration
+  title: 最大飛行時間
+  description: '単位: 分。飛行させる無人航空機が最大で飛行できる時間'
+- name: required_time
+  title: 所要時間
+  description: '単位: 分。当該飛行に必要な時間'
+- name: flight_speed
+  title: 飛行速度
+  description: '単位: km/h。当該飛行で予定する飛行速度'
+- name: flight_altitude
+  title: 飛行高度
+  description: '単位: m。当該飛行で予定する飛行高度'
+- name: aircraft_certification_type1
+  title: 機体認証(一種)
+- name: aircraft_certification_type2
+  title: 機体認証(二種)
+- name: pilot_license_class1
+  title: 技能証明(一等)
+  description: 当該飛行を行う者の一等無人航空機操縦者技能証明保有有無
+- name: pilot_license_class2
+  title: 技能証明(二等)
+  description: 当該飛行を行う者の二等無人航空機操縦者技能証明保有有無
+- name: registration_date_y
+  title: 登録日
+  description: 飛行計画通報の登録日時
+- name: update_date_y
+  title: 更新日
+  description: 飛行計画通報の更新日時
+- name: manufacturing_category
+  title: 製造区分
+  description: 無人航空機メーカが製造した機体か自作した機体かの別
+- name: aircraft_type
+  title: 機体の種類
+  description: 回転翼航空機(マルチローター、ヘリコプター)、飛行機等、機体の種類
+- name: manufacturing_number
+  title: 製造番号ID(新規)
+- name: has_modification
+  title: 改造の有無
+  description: 機体に改造を加えたかの別
+- name: aircraft_weight_category
+  title: 機体重量
+  description: '秘匿化: ランク(階層化)による秘匿化 1:0.1kg以上-1.0kg未満 2:1.0kg以上-5.0kg未満 3:5.0kg以上-25kg未満 4:25.0kg以上。飛行させる機体の重量'
+- name: max_takeoff_weight_category
+  title: 最大離陸重量
+  description: '秘匿化: ランク(階層化)による秘匿化 1:0.1kg以上-1.0kg未満 2:1.0kg以上-5.0kg未満 3:5.0kg以上-25kg未満 4:25.0kg以上。飛行させる機体が離陸することができる総重量の最大値'
+- name: aircraft_width_category
+  title: 全幅
+  description: '秘匿化: ランク(階層化)による秘匿化 1:0.50m未満 2:0.50m以上-1.00m未満 3:1.00m以上-2.00m未満 4:2.00m以上'
+- name: aircraft_length_category
+  title: 全長
+  description: '秘匿化: ランク(階層化)による秘匿化 1:0.50m未満 2:0.50m以上-1.00m未満 3:1.00m以上-2.00m未満 4:2.00m以上'
+- name: aircraft_height_category
+  title: 全高
+  description: '秘匿化: ランク(階層化)による秘匿化 1:0.50m未満 2:0.50m以上-1.00m未満 3:1.00m以上-2.00m未満 4:2.00m以上'
+- name: manned_aircraft_area
+  title: 有人機発着エリアの飛行有無
+  description: 出発地又は目的地が当該エリア(ポリゴン)に含まれる場合に「1」を付与 ※水平位置のみで判定し、飛行高度等の条件は考慮していない情報
+- name: yellow_zone
+  title: イエローゾーンの飛行有無
+  description: 出発地又は目的地が当該エリア(ポリゴン)に含まれる場合に「1」を付与 ※水平位置のみで判定し、飛行高度等の条件は考慮していない情報
+- name: red_zone
+  title: レッドゾーンの飛行有無
+  description: 出発地又は目的地が当該エリア(ポリゴン)に含まれる場合に「1」を付与 ※水平位置のみで判定し、飛行高度等の条件は考慮していない情報
+- name: airport_area
+  title: 空港等の周辺空域の飛行有無
+  description: 出発地又は目的地が当該エリア(ポリゴン)に含まれる場合に「1」を付与 ※水平位置のみで判定し、飛行高度等の条件は考慮していない情報
+- name: geometry
+  title: 飛行計画のポリゴン
+  description: 配布GeoJSONに含まれる形状。座標系はEPSG:4326。
+- name: release_year
+  title: 公開年度
+- name: source_month
+  title: 配布ファイルの対象月
+  description: ファイル名の年月を月初の日付で表します。
+- name: source_sha256
+  title: 取得ファイルのSHA-256
