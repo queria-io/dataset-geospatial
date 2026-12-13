@@ -41,3 +41,4 @@ uv run dbt build --profiles-dir ci --select links_flight_plans
 ```
 
 飛行計画のテーブルを追加する最初の公開では、先に変更ブランチで `SYNC_MODE=links,links_flight_plans` を指定してビルド・公開します。通常の Sync は `links` のみをビルドするため、飛行計画のテーブルがカタログに追加されてからマージしてください。
+手元で流せないときは、Actions の Apply を手動で実行し、`mode` に `links,links_flight_plans` を渡します。
