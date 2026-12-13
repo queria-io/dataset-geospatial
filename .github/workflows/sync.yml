@@ -5,6 +5,14 @@ on:
     branches: [main]
   # Project LINKS のデータの更新は不定期なので、定期実行はしない。更新されたら手で回す
   workflow_dispatch:
+    inputs:
+      mode:
+        # main.py の SYNC_MODE。空なら links だけを作る。新しいスキーマの初回の公開や、
+        # people_flow などを作り直すときに、links_flight_plans のようにスキーマ名をカンマ区切りで渡す
+        description: 作るスキーマ（カンマ区切り。空なら links）
+        required: false
+        type: string
+        default: ""
 
 concurrency:
   group: sync
@@ -19,5 +27,6 @@ jobs:
     uses: queria-io/dataset-shared/.github/workflows/sync.yml@main
     with:
       dataset_name: geospatial
+      mode: ${{ inputs.mode }}
     secrets:
       DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
