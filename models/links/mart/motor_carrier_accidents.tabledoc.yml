@@ -307,7 +307,7 @@ columns:
     title: 都道府県コード
     description: accident_location の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
     entity: prefecture
-  - name: geometry
+  - name: geometry_1
     title: 地点
     description: 緯度・経度の列から作った点。日本の範囲（北緯 20〜46 度・東経 122〜154 度）から外れる値は NULL
   - name: source_sha256
