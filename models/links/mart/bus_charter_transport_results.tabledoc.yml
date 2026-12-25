@@ -20,119 +20,271 @@ sources:
     url: https://www.geospatial.jp/ckan/dataset/links-ippanryokyaku-2025
 columns:
   - name: report_date_fiscal_year
-    title: 報告年月日_報告年度
+    title:
+      ja: 報告年月日_報告年度
+      en: Report date_report fiscal year
   - name: report_date_full_date
-    title: 報告年月日_報告年(年月日)
+    title:
+      ja: 報告年月日_報告年(年月日)
+      en: Report date_report year (date)
   - name: business_info_operator_id
-    title: 事業者基本情報_事業者番号
-    description: '秘匿化: 秘匿化あり。事業者番号をもとに新規作成'
+    title:
+      ja: 事業者基本情報_事業者番号
+      en: 'Operator basic information: operator number'
+    description:
+      ja: '秘匿化: 秘匿化あり。事業者番号をもとに新規作成'
+      en: 'Anonymization: anonymized. Newly created based on the business operator number'
   - name: report_business_type_fixed_route_regular
-    title: 報告事業種別_乗合(路線定期運航)
+    title:
+      ja: 報告事業種別_乗合(路線定期運航)
+      en: Reported business type_shared ride (fixed-schedule route operation)
   - name: report_business_type_fixed_route_irregular
-    title: 報告事業種別_乗合(路線不定期運航)
+    title:
+      ja: 報告事業種別_乗合(路線不定期運航)
+      en: Reported business type_shared ride (non-fixed-schedule route operation)
   - name: report_business_type_area_operation
-    title: 報告事業種別_乗合(区域運行)
+    title:
+      ja: 報告事業種別_乗合(区域運行)
+      en: Reported business type_shared ride (area operation)
   - name: chartered_business
-    title: 貸切
+    title:
+      ja: 貸切
+      en: Chartered
   - name: business_overview_vehicles_rank
-    title: 事業概況_事業用自動車数_両_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 事業概況_事業用自動車数_両_ランク
+      en: Business overview_number of business vehicles_vehicles_rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: business_overview_employees_rank
-    title: 事業概況_従業員数_人_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 事業概況_従業員数_人_ランク
+      en: Business overview_number of employees_persons_rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: business_overview_drivers_rank
-    title: 事業概況_うち運転者数_人_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 事業概況_うち運転者数_人_ランク
+      en: Business overview_of which number of drivers_persons_rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: transport_results_vehicles_total_existing_regional_rank
-    title: 輸送実績_事業用自動車_延実在車両数_管轄区域内_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 輸送実績_事業用自動車_延実在車両数_管轄区域内_ランク
+      en: 'Transport performance: commercial vehicles, total existing vehicle-days, within jurisdiction, rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: transport_results_vehicles_total_operating_regional_rank
-    title: 輸送実績_事業用自動車_延実働車両数_管轄区域内_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 輸送実績_事業用自動車_延実働車両数_管轄区域内_ランク
+      en: 'Transport performance: commercial vehicles, total working vehicle-days, within jurisdiction, rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: transport_results_total_distance_regional_rank
-    title: 輸送実績_走行キロ_管轄区域内_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 輸送実績_走行キロ_管轄区域内_ランク
+      en: 'Transport performance: distance traveled (km), within jurisdiction, rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: transport_results_occupied_distance_regional_rank
-    title: 輸送実績_うち実車キロ_管轄区域内_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 輸送実績_うち実車キロ_管轄区域内_ランク
+      en: 'Transport performance: of which loaded distance (km), within jurisdiction, rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: transport_results_passengers_regional_rank
-    title: 輸送実績_輸送人員_管轄区域内_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 輸送実績_輸送人員_管轄区域内_ランク
+      en: 'Transport performance: passengers carried, within jurisdiction, rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: transport_results_operations_regional_rank
-    title: 輸送実績_運行回数_管轄区域内_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 輸送実績_運行回数_管轄区域内_ランク
+      en: 'Transport performance: service runs, within jurisdiction, rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: transport_results_operations_travel_agency_regional_rank
-    title: 輸送実績_運行回数_うち旅行業者扱い_管轄区域内_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 輸送実績_運行回数_うち旅行業者扱い_管轄区域内_ランク
+      en: 'Transport performance: service runs, of which handled by travel agencies, within jurisdiction, rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: transport_results_operations_travel_agency_type1_local_tour_regional_rank
-    title: 輸送実績_運行回数_うち旅行業者扱い_1.企画旅行(2.に該当しないもの)_管轄区域内_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 輸送実績_運行回数_うち旅行業者扱い_1.企画旅行(2.に該当しないもの)_管轄区域内_ランク
+      en: 'Transport performance: service runs, of which handled by travel agencies, 1. planned tours (not falling under 2.), within jurisdiction, rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: transport_results_operations_travel_agency_type2_intercity_tour_regional_rank
-    title: 輸送実績_運行回数_うち旅行業者扱い_2.企画旅行(専ら都市間の移動を目的とするもの)_管轄区域内_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 輸送実績_運行回数_うち旅行業者扱い_2.企画旅行(専ら都市間の移動を目的とするもの)_管轄区域内_ランク
+      en: 'Transport performance: service runs, of which handled by travel agencies, 2. planned tours (solely for intercity travel), within jurisdiction, rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: transport_results_operations_travel_agency_type3_other_regional_rank
-    title: 輸送実績_運行回数_うち旅行業者扱い_3.その他_管轄区域内_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 輸送実績_運行回数_うち旅行業者扱い_3.その他_管轄区域内_ランク
+      en: 'Transport performance: service runs, of which handled by travel agencies, 3. other, within jurisdiction, rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: transport_results_operating_revenue_regional_rank
-    title: 輸送実績_営業収入_管轄区域内_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 輸送実績_営業収入_管轄区域内_ランク
+      en: 'Transport performance: operating revenue, within jurisdiction, rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: transport_results_vehicles_total_existing_national_rank
-    title: 輸送実績_事業用自動車_延実在車両数_全国_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 輸送実績_事業用自動車_延実在車両数_全国_ランク
+      en: 'Transport performance: commercial vehicles, total existing vehicle-days, national, rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: transport_results_vehicles_total_operating_national_rank
-    title: 輸送実績_事業用自動車_延実働車両数_全国_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 輸送実績_事業用自動車_延実働車両数_全国_ランク
+      en: 'Transport performance: commercial vehicles, total working vehicle-days, national, rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: transport_results_total_distance_national_rank
-    title: 輸送実績_走行キロ_全国_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 輸送実績_走行キロ_全国_ランク
+      en: 'Transport performance: distance traveled (km), national, rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: transport_results_occupied_distance_national_rank
-    title: 輸送実績_うち実車キロ_全国_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 輸送実績_うち実車キロ_全国_ランク
+      en: 'Transport performance: of which loaded distance (km), national, rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: transport_results_passengers_national_rank
-    title: 輸送実績_輸送人員_全国_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 輸送実績_輸送人員_全国_ランク
+      en: 'Transport performance: passengers carried, national, rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: transport_results_operations_national_rank
-    title: 輸送実績_運行回数_全国_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 輸送実績_運行回数_全国_ランク
+      en: 'Transport performance: service runs, national, rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: transport_results_operations_travel_agency_national_rank
-    title: 輸送実績_運行回数_うち旅行業者扱い_全国_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 輸送実績_運行回数_うち旅行業者扱い_全国_ランク
+      en: 'Transport performance: service runs, of which handled by travel agencies, national, rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: transport_results_operations_travel_agency_type1_local_tour_national_rank
-    title: 輸送実績_運行回数_うち旅行業者扱い_1.企画旅行(2.に該当しないもの)_全国_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 輸送実績_運行回数_うち旅行業者扱い_1.企画旅行(2.に該当しないもの)_全国_ランク
+      en: 'Transport performance: service runs, of which handled by travel agencies, 1. planned tours (not falling under 2.), national, rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: transport_results_operations_travel_agency_type2_intercity_tour_national_rank
-    title: 輸送実績_運行回数_うち旅行業者扱い_2.企画旅行(専ら都市間の移動を目的とするもの)_全国_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 輸送実績_運行回数_うち旅行業者扱い_2.企画旅行(専ら都市間の移動を目的とするもの)_全国_ランク
+      en: 'Transport performance: service runs, of which handled by travel agencies, 2. planned tours (solely for intercity travel), national, rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: transport_results_operations_travel_agency_type3_other_national_rank
-    title: 輸送実績_運行回数_うち旅行業者扱い_3.その他_全国_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 輸送実績_運行回数_うち旅行業者扱い_3.その他_全国_ランク
+      en: 'Transport performance: service runs, of which handled by travel agencies, 3. other, national, rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: transport_results_operating_revenue_national_rank
-    title: 輸送実績_営業収入_全国_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 輸送実績_営業収入_全国_ランク
+      en: 'Transport performance: operating revenue, national, rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: accidents_traffic_accidents_regional_rank
-    title: 事故件数_交通事故件数_管轄区域内_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 事故件数_交通事故件数_管轄区域内_ランク
+      en: Number of accidents_number of traffic accidents_within jurisdiction_rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: accidents_serious_accidents_regional_rank
-    title: 事故件数_重大事故件数_管轄区域内_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 事故件数_重大事故件数_管轄区域内_ランク
+      en: Number of accidents_number of serious accidents_within jurisdiction_rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: accidents_fatalities_regional_rank
-    title: 事故件数_死者数_管轄区域内_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 事故件数_死者数_管轄区域内_ランク
+      en: Number of accidents_number of deaths_within jurisdiction_rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: accidents_injuries_regional_rank
-    title: 事故件数_負傷者数_管轄区域内_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 事故件数_負傷者数_管轄区域内_ランク
+      en: Number of accidents_number of injured_within jurisdiction_rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: accidents_traffic_accidents_national_rank
-    title: 事故件数_交通事故件数_全国_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 事故件数_交通事故件数_全国_ランク
+      en: Number of accidents_number of traffic accidents_nationwide_rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: accidents_serious_accidents_national_rank
-    title: 事故件数_重大事故件数_全国_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 事故件数_重大事故件数_全国_ランク
+      en: Number of accidents_number of serious accidents_nationwide_rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: accidents_fatalities_national_rank
-    title: 事故件数_死者数_全国_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 事故件数_死者数_全国_ランク
+      en: Number of accidents_number of deaths_nationwide_rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: accidents_injuries_national_rank
-    title: 事故件数_負傷者数_全国_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 事故件数_負傷者数_全国_ランク
+      en: Number of accidents_number of injured_nationwide_rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files

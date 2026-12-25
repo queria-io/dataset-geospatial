@@ -18,20 +18,44 @@ description:
 sources: [links-naikoukaiungyou-2024]
 columns:
   - name: business_management_id
-    title: 内航海運業者ID
-    description: '秘匿化: 秘匿化あり'
+    title:
+      ja: 内航海運業者ID
+      en: Coastal shipping operator ID
+    description:
+      ja: '秘匿化: 秘匿化あり'
+      en: 'Anonymization: anonymized'
   - name: gross_tonnage_score_operator
-    title: 総トン数スコア(内航海運業者別)
-    description: '秘匿化: 正規化スコア化による秘匿化。内航海運業者保有船舶の規模(総トン数)を0~100で正規化スコア化したもの'
+    title:
+      ja: 総トン数スコア(内航海運業者別)
+      en: Gross tonnage score (by coastal shipping operator)
+    description:
+      ja: '秘匿化: 正規化スコア化による秘匿化。内航海運業者保有船舶の規模(総トン数)を0~100で正規化スコア化したもの'
+      en: 'Anonymization: anonymized by normalized scoring. Size (gross tonnage) of vessels owned by the coastal shipping operator, normalized to a score of 0 to 100'
   - name: loading_rate_score_operator
-    title: 積載率スコア(内航海運業者別)
-    description: '秘匿化: 正規化スコア化による秘匿化。内航海運業者保有船舶の運航時の平均積載率を0~100で正規化スコア化したもの 積載率=(輸送重量×輸送距離)/(載貨重量トン数×航海距離)'
+    title:
+      ja: 積載率スコア(内航海運業者別)
+      en: Load factor score (by coastal shipping operator)
+    description:
+      ja: '秘匿化: 正規化スコア化による秘匿化。内航海運業者保有船舶の運航時の平均積載率を0~100で正規化スコア化したもの 積載率=(輸送重量×輸送距離)/(載貨重量トン数×航海距離)'
+      en: 'Anonymization: anonymized by normalized scoring. Average load factor during operation of vessels owned by the coastal shipping operator, normalized to a score of 0 to 100. Load factor = (transport weight × transport distance)/(deadweight tonnage × voyage distance)'
   - name: transportation_amount_per_crew_operator
-    title: 船員1人当たりの輸送量スコア(内航海運業者別)
-    description: '秘匿化: 正規化スコア化による秘匿化。内航海運業者の海上従業員(船員)の一人あたり輸送量=(輸送重量×輸送距離)/(船員数×労働時間(172.3時間*)×12)を0~100で正規化スコア化したもの *船員勤労統計の貨物船舶の船員の平均月労働時間'
+    title:
+      ja: 船員1人当たりの輸送量スコア(内航海運業者別)
+      en: Transport volume per 1 seafarer score (by coastal shipping operator)
+    description:
+      ja: '秘匿化: 正規化スコア化による秘匿化。内航海運業者の海上従業員(船員)の一人あたり輸送量=(輸送重量×輸送距離)/(船員数×労働時間(172.3時間*)×12)を0~100で正規化スコア化したもの *船員勤労統計の貨物船舶の船員の平均月労働時間'
+      en: 'Anonymization: anonymized by normalized scoring. Transport volume per seagoing employee (seafarer) of the coastal shipping operator = (transport weight × transport distance)/(number of seafarers × working hours (172.3 hours*) × 12), normalized to a score of 0 to 100 *average monthly working hours of seafarers on cargo vessels in the Seafarers Labor Statistics'
   - name: productivity_group_operator
-    title: 生産性グループ(内航海運業者別)
-    description: '秘匿化: 正規化スコア化による秘匿化。内航海運業者の生産性を総合的に判定するため、 32、33、34のスコアを合計した総合スコアについて 各階層のサンプル数が全業者の20%ずつの等量分布となるよう5つの階層にグループ化したもの グループ1が上位20%、グループ5が下位20%に相当'
+    title:
+      ja: 生産性グループ(内航海運業者別)
+      en: Productivity group (by coastal shipping operator)
+    description:
+      ja: '秘匿化: 正規化スコア化による秘匿化。内航海運業者の生産性を総合的に判定するため、 32、33、34のスコアを合計した総合スコアについて 各階層のサンプル数が全業者の20%ずつの等量分布となるよう5つの階層にグループ化したもの グループ1が上位20%、グループ5が下位20%に相当'
+      en: 'Anonymization: anonymized by normalized scoring. To comprehensively assess the productivity of coastal shipping operators, the total score summing scores 32, 33 and 34 is grouped into 5 tiers so that the number of samples in each tier is evenly distributed at 20% of all operators. Group 1 corresponds to the top 20% and group 5 to the bottom 20%'
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files

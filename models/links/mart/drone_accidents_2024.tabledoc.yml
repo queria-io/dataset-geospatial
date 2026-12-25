@@ -16,32 +16,62 @@ sources:
     url: https://www.geospatial.jp/ckan/dataset/links-mujinkoukuukihikoukeikaku-2024
 columns:
   - name: 'no'
-    title: 番号
+    title:
+      ja: 番号
+      en: Number
   - name: occurrence_date
-    title: 発生日時
+    title:
+      ja: 発生日時
+      en: Date and time of occurrence
   - name: occurrence_location
-    title: 発生場所
+    title:
+      ja: 発生場所
+      en: Place of occurrence
   - name: operator
-    title: 飛行させた者
+    title:
+      ja: 飛行させた者
+      en: Person who conducted the flight
     dimension: categorical
   - name: model_or_manufacturer
-    title: 型式若しくは製造者
+    title:
+      ja: 型式若しくは製造者
+      en: Model or manufacturer
   - name: departure_location_arrival_destination
-    title: 出発地/到着予定地
+    title:
+      ja: 出発地/到着予定地
+      en: Place of departure/expected place of arrival
   - name: incident_summary
-    title: 事案の概要
+    title:
+      ja: 事案の概要
+      en: Summary of the case
   - name: casualties_summary
-    title: 人の死傷等
+    title:
+      ja: 人の死傷等
+      en: Deaths and injuries
   - name: aircraft_damage_summary
-    title: 機体の損壊概要
+    title:
+      ja: 機体の損壊概要
+      en: Summary of aircraft damage
   - name: recurrence_prevention_measures
-    title: 再発防止策等
+    title:
+      ja: 再発防止策等
+      en: Recurrence prevention measures, etc.
   - name: remarks
-    title: 備考
+    title:
+      ja: 備考
+      en: Remarks
   - name: prefecture_code
-    title: 都道府県コード
-    description: occurrence_location の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+    title:
+      ja: 都道府県コード
+      en: Prefecture code
+    description:
+      ja: occurrence_location の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+      en: Code assigned from the prefecture name at the start of occurrence_location. NULL for rows that do not start with a prefecture name
     entity: prefecture
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files

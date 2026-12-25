@@ -18,17 +18,33 @@ description:
 sources: [links-naikoukaiungyou-2024]
 columns:
   - name: port_name
-    title: 港湾名
-    description: '秘匿化: 原票をもとに集計化'
+    title:
+      ja: 港湾名
+      en: Port and harbor name
+    description:
+      ja: '秘匿化: 原票をもとに集計化'
+      en: 'Anonymization: aggregated based on the original forms'
   - name: port_rank_codei_koshu
-    title: 港格別コード
-    description: '秘匿化: 原票をもとに集計化'
+    title:
+      ja: 港格別コード
+      en: Port class code
+    description:
+      ja: '秘匿化: 原票をもとに集計化'
+      en: 'Anonymization: aggregated based on the original forms'
   - name: year
-    title: 調査年(西暦)
-    description: '単位: 年。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 調査年(西暦)
+      en: Survey year (Western calendar)
+    description:
+      ja: '単位: 年。秘匿化: 原票をもとに集計化'
+      en: 'Unit: years. Suppression: aggregated based on the survey forms'
   - name: prefecture
-    title: 都道府県名
-    description: '秘匿化: 原票をもとに集計化'
+    title:
+      ja: 都道府県名
+      en: Prefecture name
+    description:
+      ja: '秘匿化: 原票をもとに集計化'
+      en: 'Anonymization: aggregated based on the original forms'
   - name: number_of_berths
   - name: mooring_status_ship_count
   - name: mooring_status_gross_tonnage
@@ -47,229 +63,521 @@ columns:
   - name: cargo_weight_unloading_per_berth
   - name: cargo_weight_total_per_berth
   - name: all_ship_gt_total
-    title: 入港船_総トン数_計
-    description: '単位: トン。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 入港船_総トン数_計
+      en: 'Ships entering port: gross tonnage, total'
+    description:
+      ja: '単位: トン。秘匿化: 原票をもとに集計化'
+      en: 'Unit: tons. Suppression: aggregated based on the survey forms'
   - name: all_ship_count_total
-    title: 入港船_隻数計
-    description: '単位: 隻。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 入港船_隻数計
+      en: 'Ships entering port: number of ships, total'
+    description:
+      ja: '単位: 隻。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vessels. Suppression: aggregated based on the survey forms'
   - name: type_domestic_merchant_gt
-    title: 種別_内航商船_総トン数
-    description: '単位: トン。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 種別_内航商船_総トン数
+      en: Type, coastal merchant vessels, gross tonnage
+    description:
+      ja: '単位: トン。秘匿化: 原票をもとに集計化'
+      en: 'Unit: tons. Suppression: aggregated based on the survey forms'
   - name: type_domestic_private_count
-    title: 種別_内航商船_隻数計
-    description: '単位: 隻。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 種別_内航商船_隻数計
+      en: Type, coastal merchant vessels, total number of vessels
+    description:
+      ja: '単位: 隻。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vessels. Suppression: aggregated based on the survey forms'
   - name: type_domestic_private_gt
-    title: 種別_内航自船_総トン数
-    description: '単位: トン。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 種別_内航自船_総トン数
+      en: Type, own coastal vessels, gross tonnage
+    description:
+      ja: '単位: トン。秘匿化: 原票をもとに集計化'
+      en: 'Unit: tons. Suppression: aggregated based on the survey forms'
   - name: type_domestic_private_count_1
   - name: over_30000gt_count_all
   - name: over_30000gt_gt_all
-    title: 30000総トン数以上_総トン数_計
-    description: '単位: トン。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 30000総トン数以上_総トン数_計
+      en: 30000 gross tons or more_gross tonnage_total
+    description:
+      ja: '単位: トン。秘匿化: 原票をもとに集計化'
+      en: 'Unit: tons. Suppression: aggregated based on the survey forms'
   - name: over_30000gt_count_domestic_merchant
-    title: 30000総トン数以上_隻数_内航商船
-    description: '単位: 隻。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 30000総トン数以上_隻数_内航商船
+      en: 30000 gross tons or more_number of vessels_coastal merchant ships
+    description:
+      ja: '単位: 隻。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vessels. Suppression: aggregated based on the survey forms'
   - name: over_30000gt_gt_domestic_merchant
-    title: 30000総トン数以上_総トン数_内航商船
-    description: '単位: トン。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 30000総トン数以上_総トン数_内航商船
+      en: 30000 gross tons or more_gross tonnage_coastal merchant ships
+    description:
+      ja: '単位: トン。秘匿化: 原票をもとに集計化'
+      en: 'Unit: tons. Suppression: aggregated based on the survey forms'
   - name: over_30000gt_count_domestic_private
-    title: 30000総トン数以上_隻数_内航自船
-    description: '単位: 隻。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 30000総トン数以上_隻数_内航自船
+      en: 30000 gross tons or more_number of vessels_own coastal ships
+    description:
+      ja: '単位: 隻。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vessels. Suppression: aggregated based on the survey forms'
   - name: over_30000gt_gt_domestic_private
-    title: 30000総トン数以上_総トン数_内航自船
-    description: '単位: トン。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 30000総トン数以上_総トン数_内航自船
+      en: 30000 gross tons or more_gross tonnage_own coastal ships
+    description:
+      ja: '単位: トン。秘匿化: 原票をもとに集計化'
+      en: 'Unit: tons. Suppression: aggregated based on the survey forms'
   - name: over_10000gt_under_30000gt_count_all
-    title: 10000総トン以上30000総トン未満_隻数_計
-    description: '単位: 隻。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 10000総トン以上30000総トン未満_隻数_計
+      en: 10000 to under 30000 gross tons_number of vessels_total
+    description:
+      ja: '単位: 隻。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vessels. Suppression: aggregated based on the survey forms'
   - name: over_10000gt_under_30000gt_gt_all
-    title: 10000総トン以上30000総トン未満_総トン数_計
-    description: '単位: トン。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 10000総トン以上30000総トン未満_総トン数_計
+      en: 10000 to under 30000 gross tons_gross tonnage_total
+    description:
+      ja: '単位: トン。秘匿化: 原票をもとに集計化'
+      en: 'Unit: tons. Suppression: aggregated based on the survey forms'
   - name: over_10000gt_under_30000gt_count_domestic_merchant
-    title: 10000総トン以上30000総トン未満_隻数_内航商船
-    description: '単位: 隻。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 10000総トン以上30000総トン未満_隻数_内航商船
+      en: 10000 to under 30000 gross tons_number of vessels_coastal merchant ships
+    description:
+      ja: '単位: 隻。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vessels. Suppression: aggregated based on the survey forms'
   - name: over_10000gt_under_30000gt_gt_domestic_merchant
-    title: 10000総トン以上30000総トン未満_総トン数_内航商船
-    description: '単位: トン。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 10000総トン以上30000総トン未満_総トン数_内航商船
+      en: 10000 to under 30000 gross tons_gross tonnage_coastal merchant ships
+    description:
+      ja: '単位: トン。秘匿化: 原票をもとに集計化'
+      en: 'Unit: tons. Suppression: aggregated based on the survey forms'
   - name: over_10000gt_under_30000gt_count_domestic_private
-    title: 10000総トン以上30000総トン未満_隻数_内航自船
-    description: '単位: 隻。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 10000総トン以上30000総トン未満_隻数_内航自船
+      en: 10000 to under 30000 gross tons_number of vessels_own coastal ships
+    description:
+      ja: '単位: 隻。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vessels. Suppression: aggregated based on the survey forms'
   - name: over_10000gt_under_30000gt_gt_domestic_private
-    title: 10000総トン以上30000総トン未満_総トン数_内航自船
-    description: '単位: トン。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 10000総トン以上30000総トン未満_総トン数_内航自船
+      en: 10000 to under 30000 gross tons_gross tonnage_own coastal ships
+    description:
+      ja: '単位: トン。秘匿化: 原票をもとに集計化'
+      en: 'Unit: tons. Suppression: aggregated based on the survey forms'
   - name: over_6000gt_under_10000gt_count_all
-    title: 6000総トン以上10000総トン未満_隻数_計
-    description: '単位: 隻。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 6000総トン以上10000総トン未満_隻数_計
+      en: 6000 to under 10000 gross tons_number of vessels_total
+    description:
+      ja: '単位: 隻。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vessels. Suppression: aggregated based on the survey forms'
   - name: over_6000gt_under_10000gt_gt_all
-    title: 6000総トン以上10000総トン未満_総トン数_計
-    description: '単位: トン。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 6000総トン以上10000総トン未満_総トン数_計
+      en: 6000 to under 10000 gross tons_gross tonnage_total
+    description:
+      ja: '単位: トン。秘匿化: 原票をもとに集計化'
+      en: 'Unit: tons. Suppression: aggregated based on the survey forms'
   - name: over_6000gt_under_10000gt_count_domestic_merchant
-    title: 6000総トン以上10000総トン未満_隻数_内航商船
-    description: '単位: 隻。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 6000総トン以上10000総トン未満_隻数_内航商船
+      en: 6000 to under 10000 gross tons_number of vessels_coastal merchant ships
+    description:
+      ja: '単位: 隻。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vessels. Suppression: aggregated based on the survey forms'
   - name: over_6000gt_under_10000gt_gt_domestic_merchant
-    title: 6000総トン以上10000総トン未満_総トン数_内航商船
-    description: '単位: トン。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 6000総トン以上10000総トン未満_総トン数_内航商船
+      en: 6000 to under 10000 gross tons_gross tonnage_coastal merchant ships
+    description:
+      ja: '単位: トン。秘匿化: 原票をもとに集計化'
+      en: 'Unit: tons. Suppression: aggregated based on the survey forms'
   - name: over_6000gt_under_30000gt_count_domestic_private
-    title: 6000総トン以上10000総トン未満_隻数_内航自船
-    description: '単位: 隻。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 6000総トン以上10000総トン未満_隻数_内航自船
+      en: 6000 to under 10000 gross tons_number of vessels_own coastal ships
+    description:
+      ja: '単位: 隻。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vessels. Suppression: aggregated based on the survey forms'
   - name: over_10000gt_under_30000gt_gt_domestic_private_1
   - name: over_3000gt_under_6000gt_count_all
-    title: 3000総トン以上6000総トン未満_隻数_計
-    description: '単位: 隻。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 3000総トン以上6000総トン未満_隻数_計
+      en: 3000 to under 6000 gross tons_number of vessels_total
+    description:
+      ja: '単位: 隻。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vessels. Suppression: aggregated based on the survey forms'
   - name: over_3000gt_under_6000gt_gt_all
-    title: 3000総トン以上6000総トン未満_総トン数_計
-    description: '単位: トン。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 3000総トン以上6000総トン未満_総トン数_計
+      en: 3000 to under 6000 gross tons_gross tonnage_total
+    description:
+      ja: '単位: トン。秘匿化: 原票をもとに集計化'
+      en: 'Unit: tons. Suppression: aggregated based on the survey forms'
   - name: over_3000gt_under_6000gt_count_domestic_merchant
-    title: 3000総トン以上6000総トン未満_隻数_内航商船
-    description: '単位: 隻。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 3000総トン以上6000総トン未満_隻数_内航商船
+      en: 3000 to under 6000 gross tons_number of vessels_coastal merchant ships
+    description:
+      ja: '単位: 隻。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vessels. Suppression: aggregated based on the survey forms'
   - name: over_3000gt_under_6000gt_gt_domestic_merchant
-    title: 3000総トン以上6000総トン未満_総トン数_内航商船
-    description: '単位: トン。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 3000総トン以上6000総トン未満_総トン数_内航商船
+      en: 3000 to under 6000 gross tons_gross tonnage_coastal merchant ships
+    description:
+      ja: '単位: トン。秘匿化: 原票をもとに集計化'
+      en: 'Unit: tons. Suppression: aggregated based on the survey forms'
   - name: over_3000gt_under_30000gt_count_domestic_private
-    title: 3000総トン以上6000総トン未満_隻数_内航自船
-    description: '単位: 隻。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 3000総トン以上6000総トン未満_隻数_内航自船
+      en: 3000 to under 6000 gross tons_number of vessels_own coastal ships
+    description:
+      ja: '単位: 隻。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vessels. Suppression: aggregated based on the survey forms'
   - name: over_3000gt_under_6000gt_gt_domestic_private
-    title: 3000総トン以上6000総トン未満_総トン数_内航自船
-    description: '単位: トン。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 3000総トン以上6000総トン未満_総トン数_内航自船
+      en: 3000 to under 6000 gross tons_gross tonnage_own coastal ships
+    description:
+      ja: '単位: トン。秘匿化: 原票をもとに集計化'
+      en: 'Unit: tons. Suppression: aggregated based on the survey forms'
   - name: over_1000gt_under_3000gt_count_all
-    title: 1000総トン以上3000総トン未満_隻数_計
-    description: '単位: 隻。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 1000総トン以上3000総トン未満_隻数_計
+      en: 1000 to under 3000 gross tons_number of vessels_total
+    description:
+      ja: '単位: 隻。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vessels. Suppression: aggregated based on the survey forms'
   - name: over_1000gt_under_3000gt_gt_all
-    title: 1000総トン以上3000総トン未満_総トン数_計
-    description: '単位: トン。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 1000総トン以上3000総トン未満_総トン数_計
+      en: 1000 to under 3000 gross tons_gross tonnage_total
+    description:
+      ja: '単位: トン。秘匿化: 原票をもとに集計化'
+      en: 'Unit: tons. Suppression: aggregated based on the survey forms'
   - name: over_1000gt_under_3000gt_count_domestic_merchant
-    title: 1000総トン以上3000総トン未満_隻数_内航商船
-    description: '単位: 隻。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 1000総トン以上3000総トン未満_隻数_内航商船
+      en: 1000 to under 3000 gross tons_number of vessels_coastal merchant ships
+    description:
+      ja: '単位: 隻。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vessels. Suppression: aggregated based on the survey forms'
   - name: over_1000gt_under_3000gt_gt_domestic_merchant
-    title: 1000総トン以上3000総トン未満_総トン数_内航商船
-    description: '単位: トン。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 1000総トン以上3000総トン未満_総トン数_内航商船
+      en: 1000 to under 3000 gross tons_gross tonnage_coastal merchant ships
+    description:
+      ja: '単位: トン。秘匿化: 原票をもとに集計化'
+      en: 'Unit: tons. Suppression: aggregated based on the survey forms'
   - name: over_1000gt_under_10000gt_count_domestic_private
-    title: 1000総トン以上3000総トン未満_隻数_内航自船
-    description: '単位: 隻。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 1000総トン以上3000総トン未満_隻数_内航自船
+      en: 1000 to under 3000 gross tons_number of vessels_own coastal ships
+    description:
+      ja: '単位: 隻。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vessels. Suppression: aggregated based on the survey forms'
   - name: over_1000gt_under_3000gt_gt_domestic_private
-    title: 1000総トン以上3000総トン未満_総トン数_内航自船
-    description: '単位: トン。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 1000総トン以上3000総トン未満_総トン数_内航自船
+      en: 1000 to under 3000 gross tons_gross tonnage_own coastal ships
+    description:
+      ja: '単位: トン。秘匿化: 原票をもとに集計化'
+      en: 'Unit: tons. Suppression: aggregated based on the survey forms'
   - name: under_1000gt_count_all
-    title: 1000総トン未満_隻数_計
-    description: '単位: 隻。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 1000総トン未満_隻数_計
+      en: Under 1000 gross tons_number of vessels_total
+    description:
+      ja: '単位: 隻。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vessels. Suppression: aggregated based on the survey forms'
   - name: under_1000gt_gt_all
-    title: 1000総トン未満_総トン数_計
-    description: '単位: トン。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 1000総トン未満_総トン数_計
+      en: Under 1000 gross tons_gross tonnage_total
+    description:
+      ja: '単位: トン。秘匿化: 原票をもとに集計化'
+      en: 'Unit: tons. Suppression: aggregated based on the survey forms'
   - name: under_1000gt_count_domestic_merchant
-    title: 1000総トン未満_隻数_内航商船
-    description: '単位: 隻。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 1000総トン未満_隻数_内航商船
+      en: Under 1000 gross tons_number of vessels_coastal merchant ships
+    description:
+      ja: '単位: 隻。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vessels. Suppression: aggregated based on the survey forms'
   - name: under_1000gt_gt_domestic_merchant
-    title: 1000総トン未満_総トン数_内航商船
-    description: '単位: トン。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 1000総トン未満_総トン数_内航商船
+      en: Under 1000 gross tons_gross tonnage_coastal merchant ships
+    description:
+      ja: '単位: トン。秘匿化: 原票をもとに集計化'
+      en: 'Unit: tons. Suppression: aggregated based on the survey forms'
   - name: under_1000gt_count_domestic_private
-    title: 1000総トン未満_隻数_内航自船
-    description: '単位: 隻。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 1000総トン未満_隻数_内航自船
+      en: Under 1000 gross tons_number of vessels_own coastal ships
+    description:
+      ja: '単位: 隻。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vessels. Suppression: aggregated based on the survey forms'
   - name: under_1000gt_gt_domestic_private
-    title: 1000総トン未満_総トン数_内航自船
-    description: '単位: トン。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 1000総トン未満_総トン数_内航自船
+      en: Under 1000 gross tons_gross tonnage_own coastal ships
+    description:
+      ja: '単位: トン。秘匿化: 原票をもとに集計化'
+      en: 'Unit: tons. Suppression: aggregated based on the survey forms'
   - name: export_all_ton_count
-    title: 移出_合計(トン又は台)
-    description: '単位: トン。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 移出_合計(トン又は台)
+      en: Outbound domestic, total (tons or units)
+    description:
+      ja: '単位: トン。秘匿化: 原票をもとに集計化'
+      en: 'Unit: tons. Suppression: aggregated based on the survey forms'
   - name: export_container_cargo_ton
-    title: 移出_コンテナ貨物(トン)
-    description: '単位: トン。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 移出_コンテナ貨物(トン)
+      en: Outbound domestic, container cargo (tons)
+    description:
+      ja: '単位: トン。秘匿化: 原票をもとに集計化'
+      en: 'Unit: tons. Suppression: aggregated based on the survey forms'
   - name: export_chassis_cargo_ton
-    title: 移出_シャーシ貨物(トン)
-    description: '単位: トン。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 移出_シャーシ貨物(トン)
+      en: Outbound domestic, chassis cargo (tons)
+    description:
+      ja: '単位: トン。秘匿化: 原票をもとに集計化'
+      en: 'Unit: tons. Suppression: aggregated based on the survey forms'
   - name: export_chassis_container_ton
-    title: 移出_うちシャーシコンテナ(トン)
-    description: '単位: トン。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 移出_うちシャーシコンテナ(トン)
+      en: Outbound domestic, of which chassis containers (tons)
+    description:
+      ja: '単位: トン。秘匿化: 原票をもとに集計化'
+      en: 'Unit: tons. Suppression: aggregated based on the survey forms'
   - name: export_others_cargo_ton
-    title: 移出_その他の貨物(トン)
-    description: '単位: トン。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 移出_その他の貨物(トン)
+      en: Outbound domestic, other cargo (tons)
+    description:
+      ja: '単位: トン。秘匿化: 原票をもとに集計化'
+      en: 'Unit: tons. Suppression: aggregated based on the survey forms'
   - name: import_all_ton_count
-    title: 移入_合計(トン又は台)
-    description: '単位: トン。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 移入_合計(トン又は台)
+      en: Inbound domestic, total (tons or units)
+    description:
+      ja: '単位: トン。秘匿化: 原票をもとに集計化'
+      en: 'Unit: tons. Suppression: aggregated based on the survey forms'
   - name: import_container_cargo_ton
-    title: 移入_コンテナ貨物(トン)
-    description: '単位: トン。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 移入_コンテナ貨物(トン)
+      en: Inbound domestic, container cargo (tons)
+    description:
+      ja: '単位: トン。秘匿化: 原票をもとに集計化'
+      en: 'Unit: tons. Suppression: aggregated based on the survey forms'
   - name: import_chassis_cargo_ton
-    title: 移入_シャーシ貨物(トン)
-    description: '単位: トン。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 移入_シャーシ貨物(トン)
+      en: Inbound domestic, chassis cargo (tons)
+    description:
+      ja: '単位: トン。秘匿化: 原票をもとに集計化'
+      en: 'Unit: tons. Suppression: aggregated based on the survey forms'
   - name: import_chassis_container_ton
-    title: 移入_うちシャーシコンテナ(トン)
-    description: '単位: トン。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 移入_うちシャーシコンテナ(トン)
+      en: Inbound domestic, of which chassis containers (tons)
+    description:
+      ja: '単位: トン。秘匿化: 原票をもとに集計化'
+      en: 'Unit: tons. Suppression: aggregated based on the survey forms'
   - name: import_others_cargo_ton
-    title: 移入_その他の貨物(トン)
-    description: '単位: トン。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 移入_その他の貨物(トン)
+      en: Inbound domestic, other cargo (tons)
+    description:
+      ja: '単位: トン。秘匿化: 原票をもとに集計化'
+      en: 'Unit: tons. Suppression: aggregated based on the survey forms'
   - name: export_length_8ft
-    title: 移出_長さ別(個数・台数)_8ft
-    description: '単位: 台。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 移出_長さ別(個数・台数)_8ft
+      en: Outbound domestic, by length (number of containers or units), 8ft
+    description:
+      ja: '単位: 台。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vehicles. Suppression: aggregated based on the survey forms'
   - name: export_length_10ft
-    title: 移出_長さ別(個数・台数)_10ft
-    description: '単位: 台。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 移出_長さ別(個数・台数)_10ft
+      en: Outbound domestic, by length (number of containers or units), 10ft
+    description:
+      ja: '単位: 台。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vehicles. Suppression: aggregated based on the survey forms'
   - name: export_length_12ft
-    title: 移出_長さ別(個数・台数)_12ft
-    description: '単位: 台。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 移出_長さ別(個数・台数)_12ft
+      en: Outbound domestic, by length (number of containers or units), 12ft
+    description:
+      ja: '単位: 台。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vehicles. Suppression: aggregated based on the survey forms'
   - name: export_length_20ft
-    title: 移出_長さ別(個数・台数)_20ft
-    description: '単位: 台。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 移出_長さ別(個数・台数)_20ft
+      en: Outbound domestic, by length (number of containers or units), 20ft
+    description:
+      ja: '単位: 台。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vehicles. Suppression: aggregated based on the survey forms'
   - name: export_length_24ft
-    title: 移出_長さ別(個数・台数)_24ft
-    description: '単位: 台。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 移出_長さ別(個数・台数)_24ft
+      en: Outbound domestic, by length (number of containers or units), 24ft
+    description:
+      ja: '単位: 台。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vehicles. Suppression: aggregated based on the survey forms'
   - name: export_length_35ft
-    title: 移出_長さ別(個数・台数)_35ft
-    description: '単位: 台。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 移出_長さ別(個数・台数)_35ft
+      en: Outbound domestic, by length (number of containers or units), 35ft
+    description:
+      ja: '単位: 台。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vehicles. Suppression: aggregated based on the survey forms'
   - name: export_length_40ft
-    title: 移出_長さ別(個数・台数)_40ft
-    description: '単位: 台。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 移出_長さ別(個数・台数)_40ft
+      en: Outbound domestic, by length (number of containers or units), 40ft
+    description:
+      ja: '単位: 台。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vehicles. Suppression: aggregated based on the survey forms'
   - name: export_length_45ft
-    title: 移出_長さ別(個数・台数)_45ft
-    description: '単位: 台。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 移出_長さ別(個数・台数)_45ft
+      en: Outbound domestic, by length (number of containers or units), 45ft
+    description:
+      ja: '単位: 台。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vehicles. Suppression: aggregated based on the survey forms'
   - name: export_length_chassis
-    title: 移出_長さ別(個数・台数)_シャーシ
-    description: '単位: 台。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 移出_長さ別(個数・台数)_シャーシ
+      en: Outbound domestic, by length (number of containers or units), chassis
+    description:
+      ja: '単位: 台。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vehicles. Suppression: aggregated based on the survey forms'
   - name: export_empty_container_chassis_count
-    title: 移出_コンテナ個数又はシャーシ台数
-    description: '単位: 台。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 移出_コンテナ個数又はシャーシ台数
+      en: Outbound domestic, number of containers or chassis
+    description:
+      ja: '単位: 台。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vehicles. Suppression: aggregated based on the survey forms'
   - name: export_empty_container_chassis_count_1
   - name: export_portion_empty_countainer
-    title: 移出_空コンテナ又は空シャーシの割合(%)
-    description: '単位: %。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 移出_空コンテナ又は空シャーシの割合(%)
+      en: Outbound domestic, share of empty containers or chassis (%)
+    description:
+      ja: '単位: %。秘匿化: 原票をもとに集計化'
+      en: 'Unit: %. Suppression: aggregated based on the survey forms'
   - name: import_length_8ft
-    title: 移入_長さ別(個数・台数)_8ft
-    description: '単位: 台。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 移入_長さ別(個数・台数)_8ft
+      en: Inbound domestic, by length (number of containers or units), 8ft
+    description:
+      ja: '単位: 台。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vehicles. Suppression: aggregated based on the survey forms'
   - name: import_length_10ft
-    title: 移入_長さ別(個数・台数)_10ft
-    description: '単位: 台。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 移入_長さ別(個数・台数)_10ft
+      en: Inbound domestic, by length (number of containers or units), 10ft
+    description:
+      ja: '単位: 台。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vehicles. Suppression: aggregated based on the survey forms'
   - name: import_length_12ft
-    title: 移入_長さ別(個数・台数)_12ft
-    description: '単位: 台。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 移入_長さ別(個数・台数)_12ft
+      en: Inbound domestic, by length (number of containers or units), 12ft
+    description:
+      ja: '単位: 台。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vehicles. Suppression: aggregated based on the survey forms'
   - name: import_length_20ft
-    title: 移入_長さ別(個数・台数)_20ft
-    description: '単位: 台。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 移入_長さ別(個数・台数)_20ft
+      en: Inbound domestic, by length (number of containers or units), 20ft
+    description:
+      ja: '単位: 台。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vehicles. Suppression: aggregated based on the survey forms'
   - name: import_length_24ft
-    title: 移入_長さ別(個数・台数)_24ft
-    description: '単位: 台。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 移入_長さ別(個数・台数)_24ft
+      en: Inbound domestic, by length (number of containers or units), 24ft
+    description:
+      ja: '単位: 台。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vehicles. Suppression: aggregated based on the survey forms'
   - name: import_length_35ft
-    title: 移入_長さ別(個数・台数)_35ft
-    description: '単位: 台。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 移入_長さ別(個数・台数)_35ft
+      en: Inbound domestic, by length (number of containers or units), 35ft
+    description:
+      ja: '単位: 台。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vehicles. Suppression: aggregated based on the survey forms'
   - name: import_length_40ft
-    title: 移入_長さ別(個数・台数)_40ft
-    description: '単位: 台。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 移入_長さ別(個数・台数)_40ft
+      en: Inbound domestic, by length (number of containers or units), 40ft
+    description:
+      ja: '単位: 台。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vehicles. Suppression: aggregated based on the survey forms'
   - name: import_length_45ft
-    title: 移入_長さ別(個数・台数)_45ft
-    description: '単位: 台。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 移入_長さ別(個数・台数)_45ft
+      en: Inbound domestic, by length (number of containers or units), 45ft
+    description:
+      ja: '単位: 台。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vehicles. Suppression: aggregated based on the survey forms'
   - name: import_length_chassis
-    title: 移入_長さ別(個数・台数)_シャーシ
-    description: '単位: 台。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 移入_長さ別(個数・台数)_シャーシ
+      en: Inbound domestic, by length (number of containers or units), chassis
+    description:
+      ja: '単位: 台。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vehicles. Suppression: aggregated based on the survey forms'
   - name: import_empty_container_chassis_count
-    title: 移入_コンテナ個数又はシャーシ台数
-    description: '単位: 台。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 移入_コンテナ個数又はシャーシ台数
+      en: Inbound domestic, number of containers or chassis
+    description:
+      ja: '単位: 台。秘匿化: 原票をもとに集計化'
+      en: 'Unit: vehicles. Suppression: aggregated based on the survey forms'
   - name: import_empty_container_chassis_count_1
   - name: import_portion_empty_countainer
-    title: 移入_空コンテナ又は空シャーシの割合(%)
-    description: '単位: %。秘匿化: 原票をもとに集計化'
+    title:
+      ja: 移入_空コンテナ又は空シャーシの割合(%)
+      en: Inbound domestic, share of empty containers or chassis (%)
+    description:
+      ja: '単位: %。秘匿化: 原票をもとに集計化'
+      en: 'Unit: %. Suppression: aggregated based on the survey forms'
   - name: longitude
   - name: latitude
   - name: prefecture_code
-    title: 都道府県コード
-    description: prefecture の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+    title:
+      ja: 都道府県コード
+      en: Prefecture code
+    description:
+      ja: prefecture の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+      en: Code assigned from the prefecture name at the start of prefecture. NULL for rows that do not start with a prefecture name
     entity: prefecture
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files

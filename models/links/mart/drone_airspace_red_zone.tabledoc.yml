@@ -14,9 +14,17 @@ description:
 sources: [links-mujinkoukuukihikoukeikaku-2024]
 columns:
   - name: name
-    title: 空域名称
-    description: '秘匿化: 秘匿化有(一部のみ公開)。以下の8空港のみジオメトリデータを公開 新千歳空港、成田国際空港、東京国際空港、中部国際空港、大阪国際空港、関西国際空港、福岡空港、那覇空港'
+    title:
+      ja: 空域名称
+      en: Airspace name
+    description:
+      ja: '秘匿化: 秘匿化有(一部のみ公開)。以下の8空港のみジオメトリデータを公開 新千歳空港、成田国際空港、東京国際空港、中部国際空港、大阪国際空港、関西国際空港、福岡空港、那覇空港'
+      en: 'Anonymization: anonymized (only partially published). Geometry data is published only for the following 8 airports: New Chitose Airport, Narita International Airport, Tokyo International Airport, Chubu Centrair International Airport, Osaka International Airport, Kansai International Airport, Fukuoka Airport, Naha Airport'
   - name: geometry
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files

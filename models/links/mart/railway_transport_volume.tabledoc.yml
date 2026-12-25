@@ -18,48 +18,106 @@ description:
 sources: [links-tetsudoujigyou-2025]
 columns:
   - name: year
-    title: 年度
-    description: '単位: 年度'
+    title:
+      ja: 年度
+      en: Fiscal year
+    description:
+      ja: '単位: 年度'
+      en: 'Unit: fiscal year'
   - name: corporation_name
-    title: 事業者名
+    title:
+      ja: 事業者名
+      en: Operator name
   - name: jurisdiction
-    title: 管轄
+    title:
+      ja: 管轄
+      en: Jurisdiction
   - name: category
-    title: 区分
+    title:
+      ja: 区分
+      en: Category
     dimension: categorical
   - name: transported_number_commuter_pass_working
-    title: 輸送人員_定期_通勤
-    description: '単位: 千人'
+    title:
+      ja: 輸送人員_定期_通勤
+      en: 'Passengers carried: commuter pass, work commuting'
+    description:
+      ja: '単位: 千人'
+      en: 'Unit: thousand persons'
   - name: transported_number_commuter_pass_student
-    title: 輸送人員_定期_通学
-    description: '単位: 千人'
+    title:
+      ja: 輸送人員_定期_通学
+      en: 'Passengers carried: commuter pass, school commuting'
+    description:
+      ja: '単位: 千人'
+      en: 'Unit: thousand persons'
   - name: transported_number_commuter_pass_total
-    title: 輸送人員_定期_計
-    description: '単位: 千人'
+    title:
+      ja: 輸送人員_定期_計
+      en: 'Passengers carried: commuter pass, subtotal'
+    description:
+      ja: '単位: 千人'
+      en: 'Unit: thousand persons'
   - name: transported_number_commuter_pass_ratio
-    title: 輸送人員_定期_構成比
-    description: '単位: %'
+    title:
+      ja: 輸送人員_定期_構成比
+      en: 'Passengers carried: commuter pass, share'
+    description:
+      ja: '単位: %'
+      en: 'Unit: %'
   - name: transported_number_non_commuter_pass
-    title: 輸送人員_定期外
-    description: '単位: 千人'
+    title:
+      ja: 輸送人員_定期外
+      en: 'Passengers carried: non-pass'
+    description:
+      ja: '単位: 千人'
+      en: 'Unit: thousand persons'
   - name: transported_number_non_commuter_pass_ratio
-    title: 輸送人員_定期外_構成比
-    description: '単位: %'
+    title:
+      ja: 輸送人員_定期外_構成比
+      en: 'Passengers carried: non-pass, share'
+    description:
+      ja: '単位: %'
+      en: 'Unit: %'
   - name: transported_number_total
-    title: 輸送人員_合計
-    description: '単位: 千人'
+    title:
+      ja: 輸送人員_合計
+      en: 'Passengers carried: total'
+    description:
+      ja: '単位: 千人'
+      en: 'Unit: thousand persons'
   - name: number_of_carry_on_baggage
-    title: 手小荷物個数
-    description: '単位: 千個'
+    title:
+      ja: 手小荷物個数
+      en: Number of parcels and hand baggage
+    description:
+      ja: '単位: 千個'
+      en: 'Unit: thousand pieces'
   - name: transported_tonnage_container
-    title: 輸送トン数_コンテナ
-    description: '単位: トン'
+    title:
+      ja: 輸送トン数_コンテナ
+      en: 'Tons transported: containers'
+    description:
+      ja: '単位: トン'
+      en: 'Unit: tons'
   - name: transported_tonnage_carload_service
-    title: 輸送トン数_車扱
-    description: '単位: トン'
+    title:
+      ja: 輸送トン数_車扱
+      en: 'Tons transported: carload'
+    description:
+      ja: '単位: トン'
+      en: 'Unit: tons'
   - name: transported_tonnage_total
-    title: 輸送トン数_合計
-    description: '単位: トン'
+    title:
+      ja: 輸送トン数_合計
+      en: 'Tons transported: total'
+    description:
+      ja: '単位: トン'
+      en: 'Unit: tons'
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files

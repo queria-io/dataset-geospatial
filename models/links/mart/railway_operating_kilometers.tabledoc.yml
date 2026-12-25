@@ -18,165 +18,379 @@ description:
 sources: [links-tetsudoujigyou-2025]
 columns:
   - name: year
-    title: 年度
-    description: '単位: 年度'
+    title:
+      ja: 年度
+      en: Fiscal year
+    description:
+      ja: '単位: 年度'
+      en: 'Unit: fiscal year'
   - name: corporation_name
-    title: 名称
+    title:
+      ja: 名称
+      en: Name
   - name: jurisdiction
-    title: 管轄
+    title:
+      ja: 管轄
+      en: Jurisdiction
   - name: category
-    title: 区分
+    title:
+      ja: 区分
+      en: Category
     dimension: categorical
   - name: fiscal_year_total_operating_kilometers_passenger
-    title: 年度末営業キロ_旅客
-    description: '単位: キロメートル'
+    title:
+      ja: 年度末営業キロ_旅客
+      en: 'Operating kilometers at fiscal year end: passengers'
+    description:
+      ja: '単位: キロメートル'
+      en: 'Unit: kilometers'
   - name: fiscal_year_total_operating_kilometers_cargo
-    title: 年度末営業キロ_貨物
-    description: '単位: キロメートル'
+    title:
+      ja: 年度末営業キロ_貨物
+      en: 'Operating kilometers at fiscal year end: freight'
+    description:
+      ja: '単位: キロメートル'
+      en: 'Unit: kilometers'
   - name: own_cars_own_line_running_kilometers_cars_locomotive_electric
-    title: 自己車両自線走行キロ_車両_機関車_電気
-    description: '単位: 千キロメートル'
+    title:
+      ja: 自己車両自線走行キロ_車両_機関車_電気
+      en: Kilometers run by own rolling stock on own lines, rolling stock, locomotives, electric
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: own_cars_own_line_running_kilometers_cars_locomotive_internal_combustion
-    title: 自己車両自線走行キロ_車両_機関車_内燃
-    description: '単位: 千キロメートル'
+    title:
+      ja: 自己車両自線走行キロ_車両_機関車_内燃
+      en: Kilometers run by own rolling stock on own lines, rolling stock, locomotives, internal combustion
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: own_cars_own_line_running_kilometers_cars_locomotive_steam
-    title: 自己車両自線走行キロ_車両_機関車_蒸気
-    description: '単位: 千キロメートル'
+    title:
+      ja: 自己車両自線走行キロ_車両_機関車_蒸気
+      en: Kilometers run by own rolling stock on own lines, rolling stock, locomotives, steam
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: own_cars_own_line_running_kilometers_cars_locomotive_other
-    title: 自己車両自線走行キロ_車両_機関車_その他
-    description: '単位: 千キロメートル'
+    title:
+      ja: 自己車両自線走行キロ_車両_機関車_その他
+      en: Kilometers run by own rolling stock on own lines, rolling stock, locomotives, other
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: own_cars_own_line_running_kilometers_cars_passenger_electric
-    title: 自己車両自線走行キロ_車両_旅客車_電車
-    description: '単位: 千キロメートル'
+    title:
+      ja: 自己車両自線走行キロ_車両_旅客車_電車
+      en: Kilometers run by own rolling stock on own lines, rolling stock, passenger cars, electric railcars
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: own_cars_own_line_running_kilometers_cars_passenger_internal_combustion
-    title: 自己車両自線走行キロ_車両_旅客車_内燃動車
-    description: '単位: 千キロメートル'
+    title:
+      ja: 自己車両自線走行キロ_車両_旅客車_内燃動車
+      en: Kilometers run by own rolling stock on own lines, rolling stock, passenger cars, internal combustion railcars
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: own_cars_own_line_running_kilometers_cars_passenger_passenger
-    title: 自己車両自線走行キロ_車両_旅客車_客車
-    description: '単位: 千キロメートル'
+    title:
+      ja: 自己車両自線走行キロ_車両_旅客車_客車
+      en: Kilometers run by own rolling stock on own lines, rolling stock, passenger cars, coaches
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: own_cars_own_line_running_kilometers_cars_passenger_other
-    title: 自己車両自線走行キロ_車両_旅客車_その他
-    description: '単位: 千キロメートル'
+    title:
+      ja: 自己車両自線走行キロ_車両_旅客車_その他
+      en: Kilometers run by own rolling stock on own lines, rolling stock, passenger cars, other
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: own_cars_own_line_running_kilometers_cars_freight
-    title: 自己車両自線走行キロ_車両_貨物車
-    description: '単位: 千キロメートル'
+    title:
+      ja: 自己車両自線走行キロ_車両_貨物車
+      en: Kilometers run by own rolling stock on own lines, rolling stock, freight cars
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: own_cars_own_line_running_kilometers_cars_special
-    title: 自己車両自線走行キロ_車両_特殊車
-    description: '単位: 千キロメートル'
+    title:
+      ja: 自己車両自線走行キロ_車両_特殊車
+      en: Kilometers run by own rolling stock on own lines, rolling stock, special cars
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: own_cars_own_line_running_kilometers_cars_total
-    title: 自己車両自線走行キロ_車両_合計
-    description: '単位: 千キロメートル'
+    title:
+      ja: 自己車両自線走行キロ_車両_合計
+      en: Kilometers run by own rolling stock on own lines, rolling stock, total
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: other_cars_own_line_running_kilometers_cars_locomotive_electric
-    title: 他鉄道車両自線走行キロ_車両_機関車_電気
-    description: '単位: 千キロメートル'
+    title:
+      ja: 他鉄道車両自線走行キロ_車両_機関車_電気
+      en: 'Other railways'' rolling stock on own lines, distance (km): vehicles, locomotives, electric'
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: other_cars_own_line_running_kilometers_cars_locomotive_internal_combustion
-    title: 他鉄道車両自線走行キロ_車両_機関車_内燃
-    description: '単位: 千キロメートル'
+    title:
+      ja: 他鉄道車両自線走行キロ_車両_機関車_内燃
+      en: 'Other railways'' rolling stock on own lines, distance (km): vehicles, locomotives, diesel'
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: other_cars_own_line_running_kilometers_cars_locomotive_steam
-    title: 他鉄道車両自線走行キロ_車両_機関車_蒸気
-    description: '単位: 千キロメートル'
+    title:
+      ja: 他鉄道車両自線走行キロ_車両_機関車_蒸気
+      en: 'Other railways'' rolling stock on own lines, distance (km): vehicles, locomotives, steam'
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: other_cars_own_line_running_kilometers_cars_locomotive_other
-    title: 他鉄道車両自線走行キロ_車両_機関車_その他
-    description: '単位: 千キロメートル'
+    title:
+      ja: 他鉄道車両自線走行キロ_車両_機関車_その他
+      en: 'Other railways'' rolling stock on own lines, distance (km): vehicles, locomotives, other'
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: other_cars_own_line_running_kilometers_cars_passenger_electric
-    title: 他鉄道車両自線走行キロ_車両_旅客車_電車
-    description: '単位: 千キロメートル'
+    title:
+      ja: 他鉄道車両自線走行キロ_車両_旅客車_電車
+      en: 'Other railways'' rolling stock on own lines, distance (km): vehicles, passenger cars, electric railcars'
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: other_cars_own_line_running_kilometers_cars_passenger_internal_combustion
-    title: 他鉄道車両自線走行キロ_車両_旅客車_内燃動車
-    description: '単位: 千キロメートル'
+    title:
+      ja: 他鉄道車両自線走行キロ_車両_旅客車_内燃動車
+      en: 'Other railways'' rolling stock on own lines, distance (km): vehicles, passenger cars, diesel railcars'
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: other_cars_own_line_running_kilometers_cars_passenger_passenger
-    title: 他鉄道車両自線走行キロ_車両_旅客車_客車
-    description: '単位: 千キロメートル'
+    title:
+      ja: 他鉄道車両自線走行キロ_車両_旅客車_客車
+      en: 'Other railways'' rolling stock on own lines, distance (km): vehicles, passenger cars, coaches'
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: other_cars_own_line_running_kilometers_cars_passenger_other
-    title: 他鉄道車両自線走行キロ_車両_旅客車_その他
-    description: '単位: 千キロメートル'
+    title:
+      ja: 他鉄道車両自線走行キロ_車両_旅客車_その他
+      en: 'Other railways'' rolling stock on own lines, distance (km): vehicles, passenger cars, other'
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: other_cars_own_line_running_kilometers_cars_freight
-    title: 他鉄道車両自線走行キロ_車両_貨物車
-    description: '単位: 千キロメートル'
+    title:
+      ja: 他鉄道車両自線走行キロ_車両_貨物車
+      en: 'Other railways'' rolling stock on own lines, distance (km): vehicles, freight cars'
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: other_cars_own_line_running_kilometers_cars_special
-    title: 他鉄道車両自線走行キロ_車両_特殊車
-    description: '単位: 千キロメートル'
+    title:
+      ja: 他鉄道車両自線走行キロ_車両_特殊車
+      en: 'Other railways'' rolling stock on own lines, distance (km): vehicles, special cars'
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: other_cars_own_line_running_kilometers_cars_total
-    title: 他鉄道車両自線走行キロ_車両_合計
-    description: '単位: 千キロメートル'
+    title:
+      ja: 他鉄道車両自線走行キロ_車両_合計
+      en: 'Other railways'' rolling stock on own lines, distance (km): vehicles, total'
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: total_train_passenger
-    title: 合計_列車_旅客
-    description: '単位: 千キロメートル'
+    title:
+      ja: 合計_列車_旅客
+      en: 'Total: trains: passenger'
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: total_train_freight
-    title: 合計_列車_貨物
-    description: '単位: 千キロメートル'
+    title:
+      ja: 合計_列車_貨物
+      en: 'Total: trains: freight'
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: total_train_mix
-    title: 合計_列車_混合
-    description: '単位: 千キロメートル'
+    title:
+      ja: 合計_列車_混合
+      en: 'Total: trains: mixed'
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: total_train_total
-    title: 合計_列車_合計
-    description: '単位: 千キロメートル'
+    title:
+      ja: 合計_列車_合計
+      en: 'Total: trains: total'
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: total_cars_locomotive_electric
-    title: 合計_車両_機関車_電気
-    description: '単位: 千キロメートル'
+    title:
+      ja: 合計_車両_機関車_電気
+      en: 'Total: vehicles: locomotives: electric'
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: total_cars_locomotive_internal_combustion
-    title: 合計_車両_機関車_内燃
-    description: '単位: 千キロメートル'
+    title:
+      ja: 合計_車両_機関車_内燃
+      en: 'Total: vehicles: locomotives: diesel'
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: total_cars_locomotive_vaipor
-    title: 合計_車両_機関車
-    description: '単位: 千キロメートル'
+    title:
+      ja: 合計_車両_機関車
+      en: 'Total: vehicles: locomotives'
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: total_cars_locomotive_other
-    title: 合計_車両_機関車_その他
-    description: '単位: 千キロメートル'
+    title:
+      ja: 合計_車両_機関車_その他
+      en: 'Total: vehicles: locomotives: other'
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: total_cars_passenger_electric
-    title: 合計_車両_旅客車_電車
-    description: '単位: 千キロメートル'
+    title:
+      ja: 合計_車両_旅客車_電車
+      en: 'Total: vehicles: passenger cars: electric railcars'
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: total_cars_passenger_internal_combustion
-    title: 合計_車両_旅客車_内燃動車
-    description: '単位: 千キロメートル'
+    title:
+      ja: 合計_車両_旅客車_内燃動車
+      en: 'Total: vehicles: passenger cars: diesel railcars'
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: total_cars_passenger_passenger
-    title: 合計_車両_旅客車_客車
-    description: '単位: 千キロメートル'
+    title:
+      ja: 合計_車両_旅客車_客車
+      en: 'Total: vehicles: passenger cars: coaches'
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: total_cars_passenger_other
-    title: 合計_車両_旅客車_その他
-    description: '単位: 千キロメートル'
+    title:
+      ja: 合計_車両_旅客車_その他
+      en: 'Total: vehicles: passenger cars: other'
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: total_cars_freight
-    title: 合計_車両_貨物車
-    description: '単位: 千キロメートル'
+    title:
+      ja: 合計_車両_貨物車
+      en: 'Total: vehicles: freight cars'
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: total_cars_special
-    title: 合計_車両_特殊車
-    description: '単位: 千キロメートル'
+    title:
+      ja: 合計_車両_特殊車
+      en: 'Total: vehicles: special cars'
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: total_cars_total
-    title: 合計_車両_合計
-    description: '単位: 千キロメートル'
+    title:
+      ja: 合計_車両_合計
+      en: 'Total: vehicles: total'
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: own_cars_other_line_running_kilometers_cars_locomotive_electric
-    title: 自己車両他線走行キロ_車両_機関車_電気
-    description: '単位: 千キロメートル'
+    title:
+      ja: 自己車両他線走行キロ_車両_機関車_電気
+      en: Kilometers run by own rolling stock on other lines, rolling stock, locomotives, electric
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: own_cars_other_line_running_kilometers_cars_locomotive_internal_combustion
-    title: 自己車両他線走行キロ_車両_機関車_内燃
-    description: '単位: 千キロメートル'
+    title:
+      ja: 自己車両他線走行キロ_車両_機関車_内燃
+      en: Kilometers run by own rolling stock on other lines, rolling stock, locomotives, internal combustion
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: own_cars_other_line_running_kilometers_cars_locomotive_steam
-    title: 自己車両他線走行キロ_車両_機関車_蒸気
-    description: '単位: 千キロメートル'
+    title:
+      ja: 自己車両他線走行キロ_車両_機関車_蒸気
+      en: Kilometers run by own rolling stock on other lines, rolling stock, locomotives, steam
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: own_cars_other_line_running_kilometers_cars_locomotive_other
-    title: 自己車両他線走行キロ_車両_機関車_その他
-    description: '単位: 千キロメートル'
+    title:
+      ja: 自己車両他線走行キロ_車両_機関車_その他
+      en: Kilometers run by own rolling stock on other lines, rolling stock, locomotives, other
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: own_cars_other_line_running_kilometers_cars_passenger_electric
-    title: 自己車両他線走行キロ_車両_旅客車_電車
-    description: '単位: 千キロメートル'
+    title:
+      ja: 自己車両他線走行キロ_車両_旅客車_電車
+      en: Kilometers run by own rolling stock on other lines, rolling stock, passenger cars, electric railcars
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: own_cars_other_line_running_kilometers_cars_passenger_internal_combustion
-    title: 自己車両他線走行キロ_車両_旅客車_内燃動車
-    description: '単位: 千キロメートル'
+    title:
+      ja: 自己車両他線走行キロ_車両_旅客車_内燃動車
+      en: Kilometers run by own rolling stock on other lines, rolling stock, passenger cars, internal combustion railcars
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: own_cars_other_line_running_kilometers_cars_passenger_passenger
-    title: 自己車両他線走行キロ_車両_旅客車_客車
-    description: '単位: 千キロメートル'
+    title:
+      ja: 自己車両他線走行キロ_車両_旅客車_客車
+      en: Kilometers run by own rolling stock on other lines, rolling stock, passenger cars, coaches
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: own_cars_other_line_running_kilometers_cars_passenger_other
-    title: 自己車両他線走行キロ_車両_旅客車_その他
-    description: '単位: 千キロメートル'
+    title:
+      ja: 自己車両他線走行キロ_車両_旅客車_その他
+      en: Kilometers run by own rolling stock on other lines, rolling stock, passenger cars, other
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: own_cars_other_line_running_kilometers_cars_freight
-    title: 自己車両他線走行キロ_車両_貨物車
-    description: '単位: 千キロメートル'
+    title:
+      ja: 自己車両他線走行キロ_車両_貨物車
+      en: Kilometers run by own rolling stock on other lines, rolling stock, freight cars
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: own_cars_other_line_running_kilometers_cars_special
-    title: 自己車両他線走行キロ_車両_特殊車
-    description: '単位: 千キロメートル'
+    title:
+      ja: 自己車両他線走行キロ_車両_特殊車
+      en: Kilometers run by own rolling stock on other lines, rolling stock, special cars
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: own_cars_other_line_running_kilometers_cars_total
-    title: 自己車両他線走行キロ_車両_合計
-    description: '単位: 千キロメートル'
+    title:
+      ja: 自己車両他線走行キロ_車両_合計
+      en: Kilometers run by own rolling stock on other lines, rolling stock, total
+    description:
+      ja: '単位: 千キロメートル'
+      en: 'Unit: thousand kilometers'
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files

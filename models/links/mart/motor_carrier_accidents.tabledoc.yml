@@ -20,296 +20,616 @@ sources:
     url: https://www.geospatial.jp/ckan/dataset/links-jidousyaunsoujigyoujiko-2025
 columns:
   - name: accident_occurrence_date_and_time
-    title: 発生日時
+    title:
+      ja: 発生日時
+      en: Date and time of occurrence
   - name: weather_conditions
-    title: 事故当時の天候
+    title:
+      ja: 事故当時の天候
+      en: Weather at the time of the accident
     dimension: categorical
   - name: accident_location
-    title: 発生場所
-    description: 発生場所を番地まで記入
+    title:
+      ja: 発生場所
+      en: Place of occurrence
+    description:
+      ja: 発生場所を番地まで記入
+      en: Enter the location of occurrence down to the block number
   - name: latitude
-    title: 緯度
-    description: '単位: 度。発生場所住所代表地点の緯度を付与'
+    title:
+      ja: 緯度
+      en: Latitude
+    description:
+      ja: '単位: 度。発生場所住所代表地点の緯度を付与'
+      en: 'Unit: degrees. Latitude of the representative point of the address of the place of occurrence is assigned'
   - name: longitude
-    title: 経度
-    description: '単位: 度。発生場所住所代表地点の緯度を付与'
+    title:
+      ja: 経度
+      en: Longitude
+    description:
+      ja: '単位: 度。発生場所住所代表地点の緯度を付与'
+      en: 'Unit: degrees. Latitude of the representative point of the address of the place of occurrence is assigned'
   - name: line_or_road_name
-    title: 路線名又は道路名
+    title:
+      ja: 路線名又は道路名
+      en: Route name or road name
   - name: vehicle_id
-    title: 自動車車両ID
-    description: '秘匿化: 秘匿化有'
+    title:
+      ja: 自動車車両ID
+      en: Vehicle ID
+    description:
+      ja: '秘匿化: 秘匿化有'
+      en: 'Anonymization: anonymized'
   - name: circumstances_categories_1
-    title: 当時の状況_大分類1
-    description: '秘匿化: 秘匿化有 (キーワード分類)。当時の状況に関する主要なキーワード分類を以下の8分類から最大3つ付与 1)車両状況 : オーバーヒート警告、ベルト異常、ブレーキ異常 等 2)負傷者状況 : 怪我、体調不良、緊急搬送 等 3)事故状況 : 横転事故、自動車事故、夜間 等 4)報告・記録・点検状況 : 整備実施、運行管理、点検不良 等 5)運転状況 : 運転ミス、居眠り運転、速度違反 等 6)乗客対応 : 乗降作業、振替輸送、安全確保 等 7)運行状況 : 運行計画、運行中止、運行遅延 等 8)その他 : 1)~7)以外の内容'
+    title:
+      ja: 当時の状況_大分類1
+      en: 'Situation at the time: major category 1'
+    description:
+      ja: '秘匿化: 秘匿化有 (キーワード分類)。当時の状況に関する主要なキーワード分類を以下の8分類から最大3つ付与 1)車両状況 : オーバーヒート警告、ベルト異常、ブレーキ異常 等 2)負傷者状況 : 怪我、体調不良、緊急搬送 等 3)事故状況 : 横転事故、自動車事故、夜間 等 4)報告・記録・点検状況 : 整備実施、運行管理、点検不良 等 5)運転状況 : 運転ミス、居眠り運転、速度違反 等 6)乗客対応 : 乗降作業、振替輸送、安全確保 等 7)運行状況 : 運行計画、運行中止、運行遅延 等 8)その他 : 1)~7)以外の内容'
+      en: 'Anonymization: anonymized (keyword classification). Up to 3 of the following 8 categories of main keywords about the situation at the time are assigned 1) Vehicle condition: overheating warning, belt abnormality, brake abnormality, etc. 2) Condition of injured persons: injury, illness, emergency transport, etc. 3) Accident situation: rollover accident, automobile accident, nighttime, etc. 4) Reporting, records and inspections: maintenance performed, operation management, inadequate inspection, etc. 5) Driving situation: driving error, drowsy driving, speeding, etc. 6) Passenger handling: boarding and alighting, substitute transport, ensuring safety, etc. 7) Service operation status: operation plan, service suspension, service delay, etc. 8) Other: content other than 1)-7)'
     dimension: categorical
   - name: circumstances_categories_2
-    title: 当時の状況_大分類2
-    description: '秘匿化: 秘匿化有 (キーワード分類)。同上'
+    title:
+      ja: 当時の状況_大分類2
+      en: 'Situation at the time: major category 2'
+    description:
+      ja: '秘匿化: 秘匿化有 (キーワード分類)。同上'
+      en: 'Anonymization: anonymized (keyword classification). Same as above'
     dimension: categorical
   - name: circumstances_categories_3
-    title: 当時の状況_大分類3
-    description: '秘匿化: 秘匿化有 (キーワード分類)。同上'
+    title:
+      ja: 当時の状況_大分類3
+      en: 'Situation at the time: major category 3'
+    description:
+      ja: '秘匿化: 秘匿化有 (キーワード分類)。同上'
+      en: 'Anonymization: anonymized (keyword classification). Same as above'
     dimension: categorical
   - name: circumstances_subcategories_1
-    title: 当時の状況_中分類1
-    description: '秘匿化: 秘匿化有 (キーワード抽出)。当時の状況に関するキーワードを自由抽出し、最大3つ付与 ※キーワード分類と関連のあるキーワードを抽出'
+    title:
+      ja: 当時の状況_中分類1
+      en: 'Situation at the time: middle category 1'
+    description:
+      ja: '秘匿化: 秘匿化有 (キーワード抽出)。当時の状況に関するキーワードを自由抽出し、最大3つ付与 ※キーワード分類と関連のあるキーワードを抽出'
+      en: 'Anonymization: anonymized (keyword extraction). Keywords about the situation at the time are freely extracted, and up to 3 are assigned. * Keywords related to the keyword classification are extracted'
     dimension: categorical
   - name: circumstances_subcategories_2
-    title: 当時の状況_中分類2
-    description: '秘匿化: 秘匿化有 (キーワード抽出)。同上'
+    title:
+      ja: 当時の状況_中分類2
+      en: 'Situation at the time: middle category 2'
+    description:
+      ja: '秘匿化: 秘匿化有 (キーワード抽出)。同上'
+      en: 'Anonymization: anonymized (keyword extraction). Same as above'
     dimension: categorical
   - name: circumstances_subcategories_3
-    title: 当時の状況_中分類3
-    description: '秘匿化: 秘匿化有 (キーワード抽出)。同上'
+    title:
+      ja: 当時の状況_中分類3
+      en: 'Situation at the time: middle category 3'
+    description:
+      ja: '秘匿化: 秘匿化有 (キーワード抽出)。同上'
+      en: 'Anonymization: anonymized (keyword extraction). Same as above'
     dimension: categorical
   - name: prevention_measure_keyword_category_1
-    title: 再発防止対策_大分類1
-    description: '秘匿化: 秘匿化有 (キーワード分類)。再発防止対策に関する主要なキーワード分類を以下の6分類から最大3つ付与 1)車両点検・検査 : 車両の定期・日常点検、各部品の点検・メンテナンス 等 2)車両整備・管理・部品交換 : 車両の不具合整備・定期整備、各部品の交換・交換時期の管理 等 3)報告・記録・調査 : 整備管理者への報告、管理表記録、原因調査 等 4)運転・ドライバー : 運転指導・周囲確認、体調管理・運転適性確認、ドライブレコーダー映像の活用 等 5)社内教育・啓発 : 注意喚起、教育訓練、周知徹底・安全対策の徹底、啓発活動 等 6)その他 : 1)~5)以外の内容。値: 1)車両点検・検査 = 車両の定期・日常点検、各部品の点検・メンテナンス 等、2)車両整備・管理・部品交換 = 車両の不具合整備・定期整備、各部品の交換・交換時期の管理 等、3)報告・記録・調査 = 整備管理者への報告、管理表記録、原因調査 等、4)運転・ドライバー = 運転指導・周囲確認、体調管理・運転適性確認、ドライブレコーダー映像の活用 等、5)社内教育・啓発 = 注意喚起、教育訓練、周知徹底・安全対策の徹底、啓発活動 等、6)その他 = 1)~5)以外の内容'
+    title:
+      ja: 再発防止対策_大分類1
+      en: 'Recurrence prevention measures: major category 1'
+    description:
+      ja: '秘匿化: 秘匿化有 (キーワード分類)。再発防止対策に関する主要なキーワード分類を以下の6分類から最大3つ付与 1)車両点検・検査 : 車両の定期・日常点検、各部品の点検・メンテナンス 等 2)車両整備・管理・部品交換 : 車両の不具合整備・定期整備、各部品の交換・交換時期の管理 等 3)報告・記録・調査 : 整備管理者への報告、管理表記録、原因調査 等 4)運転・ドライバー : 運転指導・周囲確認、体調管理・運転適性確認、ドライブレコーダー映像の活用 等 5)社内教育・啓発 : 注意喚起、教育訓練、周知徹底・安全対策の徹底、啓発活動 等 6)その他 : 1)~5)以外の内容。値: 1)車両点検・検査 = 車両の定期・日常点検、各部品の点検・メンテナンス 等、2)車両整備・管理・部品交換 = 車両の不具合整備・定期整備、各部品の交換・交換時期の管理 等、3)報告・記録・調査 = 整備管理者への報告、管理表記録、原因調査 等、4)運転・ドライバー = 運転指導・周囲確認、体調管理・運転適性確認、ドライブレコーダー映像の活用 等、5)社内教育・啓発 = 注意喚起、教育訓練、周知徹底・安全対策の徹底、啓発活動 等、6)その他 = 1)~5)以外の内容'
+      en: 'Anonymization: anonymized (keyword classification). Up to 3 of the following 6 main keyword classifications of recurrence prevention measures are assigned 1) vehicle inspection and testing : periodic and daily vehicle inspection, inspection and maintenance of parts, etc. 2) vehicle servicing, management and parts replacement : defect repair and periodic servicing of vehicles, replacement of parts and management of replacement timing, etc. 3) reporting, recording and investigation : reporting to the maintenance manager, recording in management sheets, cause investigation, etc. 4) driving and drivers : driving guidance and checking surroundings, health management and driving aptitude checks, use of drive recorder footage, etc. 5) in-house education and awareness : alerts, education and training, thorough dissemination and safety measures, awareness activities, etc. 6) other : content other than 1) to 5). Values: 1) vehicle inspection and testing = periodic and daily vehicle inspection, inspection and maintenance of parts, etc., 2) vehicle servicing, management and parts replacement = defect repair and periodic servicing of vehicles, replacement of parts and management of replacement timing, etc., 3) reporting, recording and investigation = reporting to the maintenance manager, recording in management sheets, cause investigation, etc., 4) driving and drivers = driving guidance and checking surroundings, health management and driving aptitude checks, use of drive recorder footage, etc., 5) in-house education and awareness = alerts, education and training, thorough dissemination and safety measures, awareness activities, etc., 6) other = content other than 1) to 5)'
     dimension: categorical
   - name: prevention_measure_keyword_category_2
-    title: 再発防止対策_大分類2
-    description: '秘匿化: 秘匿化有 (キーワード分類)。同上。値: 1)車両点検・検査 = 車両の定期・日常点検、各部品の点検・メンテナンス 等、2)車両整備・管理・部品交換 = 車両の不具合整備・定期整備、各部品の交換・交換時期の管理 等、3)報告・記録・調査 = 整備管理者への報告、管理表記録、原因調査 等、4)運転・ドライバー = 運転指導・周囲確認、体調管理・運転適性確認、ドライブレコーダー映像の活用 等、5)社内教育・啓発 = 注意喚起、教育訓練、周知徹底・安全対策の徹底、啓発活動 等、6)その他 = 1)~5)以外の内容'
+    title:
+      ja: 再発防止対策_大分類2
+      en: 'Recurrence prevention measures: major category 2'
+    description:
+      ja: '秘匿化: 秘匿化有 (キーワード分類)。同上。値: 1)車両点検・検査 = 車両の定期・日常点検、各部品の点検・メンテナンス 等、2)車両整備・管理・部品交換 = 車両の不具合整備・定期整備、各部品の交換・交換時期の管理 等、3)報告・記録・調査 = 整備管理者への報告、管理表記録、原因調査 等、4)運転・ドライバー = 運転指導・周囲確認、体調管理・運転適性確認、ドライブレコーダー映像の活用 等、5)社内教育・啓発 = 注意喚起、教育訓練、周知徹底・安全対策の徹底、啓発活動 等、6)その他 = 1)~5)以外の内容'
+      en: 'Anonymization: anonymized (keyword classification). Same as above. Values: 1) vehicle inspection and testing = periodic and daily vehicle inspection, inspection and maintenance of parts, etc., 2) vehicle servicing, management and parts replacement = defect repair and periodic servicing of vehicles, replacement of parts and management of replacement timing, etc., 3) reporting, recording and investigation = reporting to the maintenance manager, recording in management sheets, cause investigation, etc., 4) driving and drivers = driving guidance and checking surroundings, health management and driving aptitude checks, use of drive recorder footage, etc., 5) in-house education and awareness = alerts, education and training, thorough dissemination and safety measures, awareness activities, etc., 6) other = content other than 1) to 5)'
     dimension: categorical
   - name: prevention_measure_keyword_category_3
-    title: 再発防止対策_大分類3
-    description: '秘匿化: 秘匿化有 (キーワード分類)。同上。値: 1)車両点検・検査 = 車両の定期・日常点検、各部品の点検・メンテナンス 等、2)車両整備・管理・部品交換 = 車両の不具合整備・定期整備、各部品の交換・交換時期の管理 等、3)報告・記録・調査 = 整備管理者への報告、管理表記録、原因調査 等、4)運転・ドライバー = 運転指導・周囲確認、体調管理・運転適性確認、ドライブレコーダー映像の活用 等、5)社内教育・啓発 = 注意喚起、教育訓練、周知徹底・安全対策の徹底、啓発活動 等、6)その他 = 1)~5)以外の内容'
+    title:
+      ja: 再発防止対策_大分類3
+      en: 'Recurrence prevention measures: major category 3'
+    description:
+      ja: '秘匿化: 秘匿化有 (キーワード分類)。同上。値: 1)車両点検・検査 = 車両の定期・日常点検、各部品の点検・メンテナンス 等、2)車両整備・管理・部品交換 = 車両の不具合整備・定期整備、各部品の交換・交換時期の管理 等、3)報告・記録・調査 = 整備管理者への報告、管理表記録、原因調査 等、4)運転・ドライバー = 運転指導・周囲確認、体調管理・運転適性確認、ドライブレコーダー映像の活用 等、5)社内教育・啓発 = 注意喚起、教育訓練、周知徹底・安全対策の徹底、啓発活動 等、6)その他 = 1)~5)以外の内容'
+      en: 'Anonymization: anonymized (keyword classification). Same as above. Values: 1) vehicle inspection and testing = periodic and daily vehicle inspection, inspection and maintenance of parts, etc., 2) vehicle servicing, management and parts replacement = defect repair and periodic servicing of vehicles, replacement of parts and management of replacement timing, etc., 3) reporting, recording and investigation = reporting to the maintenance manager, recording in management sheets, cause investigation, etc., 4) driving and drivers = driving guidance and checking surroundings, health management and driving aptitude checks, use of drive recorder footage, etc., 5) in-house education and awareness = alerts, education and training, thorough dissemination and safety measures, awareness activities, etc., 6) other = content other than 1) to 5)'
     dimension: categorical
   - name: prevention_measure_custom_keyword_1
-    title: 再発防止対策_中分類1
-    description: '秘匿化: 秘匿化有 (キーワード抽出)。再発防止対策に関するキーワードを自由抽出し、最大3つ付与 ※キーワード分類と関連のあるキーワードを抽出'
+    title:
+      ja: 再発防止対策_中分類1
+      en: 'Recurrence prevention measures: middle category 1'
+    description:
+      ja: '秘匿化: 秘匿化有 (キーワード抽出)。再発防止対策に関するキーワードを自由抽出し、最大3つ付与 ※キーワード分類と関連のあるキーワードを抽出'
+      en: 'Anonymization: anonymized (keyword extraction). Keywords about measures to prevent recurrence are freely extracted, and up to 3 are assigned. * Keywords related to the keyword classification are extracted'
   - name: prevention_measure_custom_keyword_2
-    title: 再発防止対策_中分類2
-    description: '秘匿化: 秘匿化有 (キーワード抽出)。同上'
+    title:
+      ja: 再発防止対策_中分類2
+      en: 'Recurrence prevention measures: middle category 2'
+    description:
+      ja: '秘匿化: 秘匿化有 (キーワード抽出)。同上'
+      en: 'Anonymization: anonymized (keyword extraction). Same as above'
   - name: prevention_measure_custom_keyword_3
-    title: 再発防止対策_中分類3
-    description: '秘匿化: 秘匿化有 (キーワード抽出)。同上'
+    title:
+      ja: 再発防止対策_中分類3
+      en: 'Recurrence prevention measures: middle category 3'
+    description:
+      ja: '秘匿化: 秘匿化有 (キーワード抽出)。同上'
+      en: 'Anonymization: anonymized (keyword extraction). Same as above'
   - name: accident_type_category_overturn
-    title: 事故の種類_区分_転覆
+    title:
+      ja: 事故の種類_区分_転覆
+      en: Accident type_category_overturn
   - name: accident_type_category_fall
-    title: 事故の種類_区分_転落
+    title:
+      ja: 事故の種類_区分_転落
+      en: Accident type_category_fall
   - name: accident_type_category_off_road
-    title: 事故の種類_区分_路外逸脱
+    title:
+      ja: 事故の種類_区分_路外逸脱
+      en: Accident type_category_road departure
   - name: accident_type_category_fire
-    title: 事故の種類_区分_火災
+    title:
+      ja: 事故の種類_区分_火災
+      en: Accident type_category_fire
   - name: accident_type_category_railroad_crossing
-    title: 事故の種類_区分_踏切
+    title:
+      ja: 事故の種類_区分_踏切
+      en: Accident type_category_level crossing
   - name: accident_type_category_collision
-    title: 事故の種類_区分_衝突
+    title:
+      ja: 事故の種類_区分_衝突
+      en: Accident type_category_collision
   - name: accident_type_category_injury_or_fatality
-    title: 事故の種類_区分_死傷
+    title:
+      ja: 事故の種類_区分_死傷
+      en: Accident type_category_death or injury
   - name: accident_type_category_hazardous_material
-    title: 事故の種類_区分_危険物等
+    title:
+      ja: 事故の種類_区分_危険物等
+      en: Accident type_category_hazardous materials, etc.
   - name: accident_type_category_inside_vehicle
-    title: 事故の種類_区分_車内
+    title:
+      ja: 事故の種類_区分_車内
+      en: Accident type_category_inside the vehicle
   - name: accident_type_category_alcohol
-    title: 事故の種類_区分_飲酒等
+    title:
+      ja: 事故の種類_区分_飲酒等
+      en: Accident type_category_drunk driving, etc.
   - name: accident_type_category_health_related
-    title: 事故の種類_区分_健康起因
+    title:
+      ja: 事故の種類_区分_健康起因
+      en: Accident type_category_health-related
   - name: accident_type_category_aid_violation
-    title: 事故の種類_区分_救護違反
+    title:
+      ja: 事故の種類_区分_救護違反
+      en: Accident type_category_violation of the duty to aid
   - name: accident_type_category_vehicle_failure
-    title: 事故の種類_区分_車両故障
+    title:
+      ja: 事故の種類_区分_車両故障
+      en: Accident type_category_vehicle breakdown
   - name: accident_type_category_traffic_obstruction
-    title: 事故の種類_区分_交通障害
+    title:
+      ja: 事故の種類_区分_交通障害
+      en: Accident type_category_traffic obstruction
   - name: accident_type_category_other
-    title: 事故の種類_区分_その他
+    title:
+      ja: 事故の種類_区分_その他
+      en: Accident type_category_other
   - name: accident_type_fall_condition_drop_height
-    title: 事故の種類_転落の状態_落差
+    title:
+      ja: 事故の種類_転落の状態_落差
+      en: Accident type_state of fall_drop height
   - name: accident_type_fall_condition_water_depth
-    title: 事故の種類_転落の状態_水深
+    title:
+      ja: 事故の種類_転落の状態_水深
+      en: Accident type_state of fall_water depth
   - name: accident_type_collision_details
-    title: 事故の種類_衝突等の状態
+    title:
+      ja: 事故の種類_衝突等の状態
+      en: Accident type_state of collision, etc.
     dimension: categorical
   - name: vehicle_details_model_name
-    title: 当該自動車の概要_車名
+    title:
+      ja: 当該自動車の概要_車名
+      en: 'Vehicle overview: vehicle name'
   - name: vehicle_details_model_type
-    title: 当該自動車の概要_型式
+    title:
+      ja: 当該自動車の概要_型式
+      en: 'Vehicle overview: model designation'
   - name: vehicle_details_body_type
-    title: 当該自動車の概要_車体の形状
+    title:
+      ja: 当該自動車の概要_車体の形状
+      en: 'Vehicle overview: body shape'
   - name: vehicle_details_year_of_initial_registration
-    title: 当該自動車の概要_初度登録年又は初度検査年
+    title:
+      ja: 当該自動車の概要_初度登録年又は初度検査年
+      en: 'Vehicle overview: year of first registration or first inspection'
   - name: vehicle_details_commercial_or_private
-    title: 当該自動車の概要_事業用または自家用の別
+    title:
+      ja: 当該自動車の概要_事業用または自家用の別
+      en: 'Vehicle overview: business or private use'
   - name: vehicle_details_category
-    title: 当該自動車の概要_種別
+    title:
+      ja: 当該自動車の概要_種別
+      en: 'Vehicle overview: class'
     dimension: categorical
   - name: vehicle_details_seating_capacity
-    title: 当該自動車の概要_乗車定員
-    description: '単位: 人'
+    title:
+      ja: 当該自動車の概要_乗車定員
+      en: 'Vehicle overview: seating capacity'
+    description:
+      ja: '単位: 人'
+      en: 'Unit: persons'
   - name: vehicle_details_number_of_occupants_at_the_time
-    title: 当該自動車の概要_当時の乗車人員
-    description: '単位: 人'
+    title:
+      ja: 当該自動車の概要_当時の乗車人員
+      en: 'Vehicle overview: number of occupants at the time'
+    description:
+      ja: '単位: 人'
+      en: 'Unit: persons'
   - name: vehicle_details_maximum_load_capacity
-    title: 当該自動車の概要_最大積載量
-    description: '単位: kg'
+    title:
+      ja: 当該自動車の概要_最大積載量
+      en: 'Vehicle overview: maximum load capacity'
+    description:
+      ja: '単位: kg'
+      en: 'Unit: kg'
   - name: vehicle_details_load_at_the_time
-    title: 当該自動車の概要_当時の積載量
-    description: '単位: kg'
+    title:
+      ja: 当該自動車の概要_当時の積載量
+      en: 'Vehicle overview: load at the time'
+    description:
+      ja: '単位: kg'
+      en: 'Unit: kg'
   - name: vehicle_details_cargo_contents
-    title: 当該自動車の概要_貨物の内容
+    title:
+      ja: 当該自動車の概要_貨物の内容
+      en: 'Vehicle overview: cargo contents'
     dimension: categorical
   - name: vehicle_details_hazardous_material_transported
-    title: 当該自動車の概要_積載危険物等_運搬の有無
+    title:
+      ja: 当該自動車の概要_積載危険物等_運搬の有無
+      en: 'Vehicle overview: dangerous goods, etc. loaded: whether carried'
   - name: vehicle_details_type_of_hazardous_material
-    title: 当該自動車の概要_積載危険物等_種類
+    title:
+      ja: 当該自動車の概要_積載危険物等_種類
+      en: 'Vehicle overview: dangerous goods, etc. loaded: type'
     dimension: categorical
   - name: road_conditions_type
-    title: 道路等の状況_種類
+    title:
+      ja: 道路等の状況_種類
+      en: 'Road and related conditions: type'
   - name: road_conditions_width
-    title: 道路等の状況_道路の幅員
-    description: '単位: m'
+    title:
+      ja: 道路等の状況_道路の幅員
+      en: 'Road and related conditions: road width'
+    description:
+      ja: '単位: m'
+      en: 'Unit: m'
   - name: road_conditions_incline
-    title: 道路等の状況_こう配
+    title:
+      ja: 道路等の状況_こう配
+      en: 'Road and related conditions: gradient'
   - name: road_conditions_surface
-    title: 道路等の状況_道路の状態
+    title:
+      ja: 道路等の状況_道路の状態
+      en: 'Road and related conditions: road condition'
   - name: road_conditions_pavement_conditions
-    title: 道路等の状況_路面の状態
+    title:
+      ja: 道路等の状況_路面の状態
+      en: 'Road and related conditions: road surface state'
   - name: road_conditions_warning_signs_installed
-    title: 道路等の状況_警戒標識の設置
+    title:
+      ja: 道路等の状況_警戒標識の設置
+      en: 'Road and related conditions: installation of warning signs'
   - name: road_conditions_speed_limit
-    title: 道路等の状況_当該道路の制限速度
-    description: '単位: km/h'
+    title:
+      ja: 道路等の状況_当該道路の制限速度
+      en: 'Road and related conditions: speed limit of the road'
+    description:
+      ja: '単位: km/h'
+      en: 'Unit: km/h'
   - name: road_conditions_railway_crossing_conditions
-    title: 道路等の状況_踏切の状態
+    title:
+      ja: 道路等の状況_踏切の状態
+      en: 'Road and related conditions: level crossing condition'
   - name: circumstances_speed_at_risk_recognition
-    title: 当時の状況_危険認知時の速度
-    description: '単位: km/h'
+    title:
+      ja: 当時の状況_危険認知時の速度
+      en: 'Situation at the time: speed when danger was recognized'
+    description:
+      ja: '単位: km/h'
+      en: 'Unit: km/h'
   - name: circumstances_distance_at_risk_recognition
-    title: 当時の状況_危険認知時の距離
-    description: '単位: m'
+    title:
+      ja: 当時の状況_危険認知時の距離
+      en: 'Situation at the time: distance when danger was recognized'
+    description:
+      ja: '単位: m'
+      en: 'Unit: m'
   - name: circumstances_slip_distance
-    title: 当時の状況_スリップ距離
-    description: '単位: m'
+    title:
+      ja: 当時の状況_スリップ距離
+      en: 'Situation at the time: slip distance'
+    description:
+      ja: '単位: m'
+      en: 'Unit: m'
   - name: circumstances_vehicle_behavior_at_accident
-    title: 当時の状況_当該自動車の事故時の走行等の態様
+    title:
+      ja: 当時の状況_当該自動車の事故時の走行等の態様
+      en: 'Situation at the time: driving or other behavior of the vehicle at the time of the accident'
   - name: circumstances_accident_location_on_road
-    title: 当時の状況_道路上での事故の場合には事故発生地点
+    title:
+      ja: 当時の状況_道路上での事故の場合には事故発生地点
+      en: 'Situation at the time: accident location in case of an accident on a road'
   - name: circumstances_injuries_or_death_condition
-    title: 当時の状況_死傷事故の場合には死傷者の状態
+    title:
+      ja: 当時の状況_死傷事故の場合には死傷者の状態
+      en: 'Situation at the time: condition of casualties in case of a fatal or injury accident'
   - name: circumstances_vehicle_fault_causing_accident
-    title: 当時の状況_車両の故障に起因する場合は故障箇所
+    title:
+      ja: 当時の状況_車両の故障に起因する場合は故障箇所
+      en: 'Situation at the time: failed part if caused by vehicle breakdown'
   - name: driver_details_age
-    title: 乗務員_運転者_年齢
-    description: '秘匿化: ランク(階層化)による秘匿化 2:20代未満 3:30代 4:40代 5:50代 6:60代 7:70代以上。値: 1 = 20歳未満、2 = 20代、3 = 30代、4 = 40代、5 = 50代、6 = 60代、7 = 70代以上'
+    title:
+      ja: 乗務員_運転者_年齢
+      en: Crew_driver_age
+    description:
+      ja: '秘匿化: ランク(階層化)による秘匿化 2:20代未満 3:30代 4:40代 5:50代 6:60代 7:70代以上。値: 1 = 20歳未満、2 = 20代、3 = 30代、4 = 40代、5 = 50代、6 = 60代、7 = 70代以上'
+      en: 'Anonymization: anonymized by rank (stratification) 2: under 20s 3: 30s 4: 40s 5: 50s 6: 60s 7: 70s and over. Values: 1 = under 20 years old, 2 = 20s, 3 = 30s, 4 = 40s, 5 = 50s, 6 = 60s, 7 = 70s and over'
   - name: driver_details_years_of_experience_category
-    title: 乗務員_運転者_経験年数_区分
+    title:
+      ja: 乗務員_運転者_経験年数_区分
+      en: Crew_driver_years of experience_class
   - name: driver_details_permanent_or_temporary
-    title: 乗務員_運転者_本務・臨時の別
+    title:
+      ja: 乗務員_運転者_本務・臨時の別
+      en: Crew_driver_regular or temporary
   - name: driver_details_days_off_in_past_month
-    title: 乗務員_運転者_事故日以前1ヶ月間に出勤しなかった日数
+    title:
+      ja: 乗務員_運転者_事故日以前1ヶ月間に出勤しなかった日数
+      en: Crew_driver_number of days not at work in the month before the accident date
   - name: driver_details_work_hours_before_accident
-    title: 乗務員_運転者_乗務開始から事故発生までの乗務時間
+    title:
+      ja: 乗務員_運転者_乗務開始から事故発生までの乗務時間
+      en: Crew_driver_duty time from start of duty to the accident
   - name: driver_details_distance_driven_before_accident
-    title: 乗務員_運転者_乗務開始から事故発生までの乗務距離
+    title:
+      ja: 乗務員_運転者_乗務開始から事故発生までの乗務距離
+      en: Crew_driver_driving distance from start of duty to the accident
   - name: driver_details_days_worked_since_last_off_day
-    title: 乗務員_運転者_最近出勤しなかった日から事故日までの勤務日数の合計
+    title:
+      ja: 乗務員_運転者_最近出勤しなかった日から事故日までの勤務日数の合計
+      en: Crew_driver_total working days from last day off to the accident date
   - name: driver_details_distance_driven_since_last_off_day
-    title: 乗務員_運転者_最近出勤しなかった日から事故日までの乗務距離の合計
+    title:
+      ja: 乗務員_運転者_最近出勤しなかった日から事故日までの乗務距離の合計
+      en: Crew_driver_total driving distance from last day off to the accident date
   - name: driver_details_damage_severity
-    title: 乗務員_運転者_損害の程度
+    title:
+      ja: 乗務員_運転者_損害の程度
+      en: Crew_driver_extent of injury
   - name: driver_details_seatbelt_usage
-    title: 乗務員_運転者_シートベルトの着用状況
+    title:
+      ja: 乗務員_運転者_シートベルトの着用状況
+      en: Crew_driver_seat belt use
   - name: driver_details_presence_of_relief_driver
-    title: 乗務員_運転者_交替運転者の配置
+    title:
+      ja: 乗務員_運転者_交替運転者の配置
+      en: Crew_driver_assignment of relief driver
   - name: driver_details_accident_history_in_last_3_years
-    title: 乗務員_運転者_過去3年間の事故の状況
-    description: '秘匿化: ランク(階層化)による秘匿化 1:0件 2:1-2件 3:3件以上。値: 1 = 0件(未記載も含む)、2 = 1,2件、3 = 3件以上'
+    title:
+      ja: 乗務員_運転者_過去3年間の事故の状況
+      en: Crew_driver_accident record in the past 3 years
+    description:
+      ja: '秘匿化: ランク(階層化)による秘匿化 1:0件 2:1-2件 3:3件以上。値: 1 = 0件(未記載も含む)、2 = 1,2件、3 = 3件以上'
+      en: 'Anonymization: anonymized by rank (stratification) 1: 0 cases 2: 1 to 2 cases 3: 3 or more cases. Values: 1 = 0 cases (including not stated), 2 = 1 or 2 cases, 3 = 3 or more cases'
   - name: driver_details_traffic_law_violations_in_last_3_years
-    title: 乗務員_運転者_過去3年間の道路交通法の違反の状況
-    description: '秘匿化: 「違反あり(1件以上)」「違反なし」による秘匿化。値: 無 = 違反あり(1件以上)、有 = 違反なし(0件)'
+    title:
+      ja: 乗務員_運転者_過去3年間の道路交通法の違反の状況
+      en: Crew_driver_Road Traffic Act violation record in the past 3 years
+    description:
+      ja: '秘匿化: 「違反あり(1件以上)」「違反なし」による秘匿化。値: 無 = 違反あり(1件以上)、有 = 違反なし(0件)'
+      en: 'Anonymization: anonymized as "違反あり(1件以上)" (violations, 1 or more) or "違反なし" (no violations). Values: "無" (no) = violations (1 or more), "有" (yes) = no violations (0 cases)'
   - name: driver_details_aptitude_test_history_in_last_3_years
-    title: 乗務員_運転者_過去3年間の適性診断の受診状況
-    description: '値: False = 受診なし、True = 受診あり'
+    title:
+      ja: 乗務員_運転者_過去3年間の適性診断の受診状況
+      en: Crew_driver_aptitude test history in the past 3 years
+    description:
+      ja: '値: False = 受診なし、True = 受診あり'
+      en: 'Values: False = did not receive medical care, True = received medical care'
   - name: damage_level_death
-    title: 損害の程度_死亡
+    title:
+      ja: 損害の程度_死亡
+      en: 'Extent of damage: deaths'
   - name: damage_level_death_passenger
-    title: 損害の程度_死亡_うち乗客
+    title:
+      ja: 損害の程度_死亡_うち乗客
+      en: 'Extent of damage: deaths: of which passengers'
   - name: damage_level_serious_injury
-    title: 損害の程度_重傷
+    title:
+      ja: 損害の程度_重傷
+      en: 'Extent of damage: serious injuries'
   - name: damage_level_serious_injury_passenger
-    title: 損害の程度_重傷_うち乗客
+    title:
+      ja: 損害の程度_重傷_うち乗客
+      en: 'Extent of damage: serious injuries: of which passengers'
   - name: damage_level_minor_injury
-    title: 損害の程度_軽傷
+    title:
+      ja: 損害の程度_軽傷
+      en: 'Extent of damage: minor injuries'
   - name: damage_level_minor_injury_passenger
-    title: 損害の程度_軽傷_うち乗客
+    title:
+      ja: 損害の程度_軽傷_うち乗客
+      en: 'Extent of damage: minor injuries: of which passengers'
   - name: company_details_number_of_drivers_at_branch
-    title: 事業者_営業所運転者数
-    description: '値: 1 = 1以上5人未満、2 = 5以上10人未満、3 = 10以上20人未満、4 = 20以上50人未満、5 = 50以上100人未満、6 = 100人以上、7 = その他(不明)'
+    title:
+      ja: 事業者_営業所運転者数
+      en: 'Operator: drivers at business offices'
+    description:
+      ja: '値: 1 = 1以上5人未満、2 = 5以上10人未満、3 = 10以上20人未満、4 = 20以上50人未満、5 = 50以上100人未満、6 = 100人以上、7 = その他(不明)'
+      en: 'Values: 1 = 1 to under 5 persons, 2 = 5 to under 10, 3 = 10 to under 20, 4 = 20 to under 50, 5 = 50 to under 100, 6 = 100 persons or more, 7 = other (unknown)'
   - name: company_details_number_of_vehicles_at_branch
-    title: 事業者_営業所車両数
-    description: '値: 1 = 1以上5台未満、2 = 5以上10台未満、3 = 10以上20台未満、4 = 20以上50台未満、5 = 50以上100台未満、6 = 100台以上、7 = その他(不明)'
+    title:
+      ja: 事業者_営業所車両数
+      en: 'Operator: vehicles at business offices'
+    description:
+      ja: '値: 1 = 1以上5台未満、2 = 5以上10台未満、3 = 10以上20台未満、4 = 20以上50台未満、5 = 50以上100台未満、6 = 100台以上、7 = その他(不明)'
+      en: 'Values: 1 = 1 to under 5 vehicles, 2 = 5 to under 10, 3 = 10 to under 20, 4 = 20 to under 50, 5 = 50 to under 100, 6 = 100 vehicles or more, 7 = other (unknown)'
   - name: vehicle_inspection_certificate_expiry_date
-    title: 自動車検査証の有効期間
+    title:
+      ja: 自動車検査証の有効期間
+      en: Validity period of vehicle inspection certificate
   - name: total_distance_driven_since_usage_start
-    title: 使用開始後の総走行距離
+    title:
+      ja: 使用開始後の総走行距離
+      en: Total distance traveled since start of use
   - name: recent_major_modifications_details
-    title: 最近における大規模な改造_内容
+    title:
+      ja: 最近における大規模な改造_内容
+      en: 'Recent large-scale modification: details'
   - name: recent_major_modifications_date_of_trial
-    title: 最近における大規模な改造_試行期日
+    title:
+      ja: 最近における大規模な改造_試行期日
+      en: 'Recent large-scale modification: trial date'
   - name: recent_major_modifications_person_testing
-    title: 最近における大規模な改造_試行者
+    title:
+      ja: 最近における大規模な改造_試行者
+      en: 'Recent large-scale modification: trial performer'
   - name: distance_driven_since_installing_the_part
-    title: 当該部品を取り付けてから事故発生までの走行キロ
+    title:
+      ja: 当該部品を取り付けてから事故発生までの走行キロ
+      en: Kilometers traveled from installation of the part until the accident
   - name: part_equipment_maintenance_modification_1_date
-    title: 当該部品を含む装置の整備及び改造の状況1_年月日
+    title:
+      ja: 当該部品を含む装置の整備及び改造の状況1_年月日
+      en: 'Maintenance and modification of the device containing the part 1: date'
   - name: part_equipment_maintenance_modification_1_inspection
-    title: 当該部品を含む装置の整備及び改造の状況1_点検
+    title:
+      ja: 当該部品を含む装置の整備及び改造の状況1_点検
+      en: 'Maintenance and modification of the device containing the part 1: inspection'
   - name: part_equipment_maintenance_modification_2_date
-    title: 当該部品を含む装置の整備及び改造の状況2_年月日
+    title:
+      ja: 当該部品を含む装置の整備及び改造の状況2_年月日
+      en: 'Maintenance and modification of the device containing the part 2: date'
   - name: part_equipment_maintenance_modification_2_inspection
-    title: 当該部品を含む装置の整備及び改造の状況2_点検
+    title:
+      ja: 当該部品を含む装置の整備及び改造の状況2_点検
+      en: 'Maintenance and modification of the device containing the part 2: inspection'
   - name: part_equipment_maintenance_modification_3_date
-    title: 当該部品を含む装置の整備及び改造の状況3_年月日
+    title:
+      ja: 当該部品を含む装置の整備及び改造の状況3_年月日
+      en: 'Maintenance and modification of the device containing the part 3: date'
   - name: part_equipment_maintenance_modification_3_inspection
-    title: 当該部品を含む装置の整備及び改造の状況3_点検
+    title:
+      ja: 当該部品を含む装置の整備及び改造の状況3_点検
+      en: 'Maintenance and modification of the device containing the part 3: inspection'
   - name: part_damage_or_detachment_status
-    title: 破損又は脱落の状況
+    title:
+      ja: 破損又は脱落の状況
+      en: State of damage or detachment
   - name: failure_or_sudden_damage_type
-    title: 疲労又は急進破損の別
+    title:
+      ja: 疲労又は急進破損の別
+      en: Fatigue or sudden progressive failure
   - name: administrative_area_code
-    title: 行政区域コード
+    title:
+      ja: 行政区域コード
+      en: Administrative area code
   - name: prefecture
-    title: 都道府県名
+    title:
+      ja: 都道府県名
+      en: Prefecture name
   - name: subprefecture_or_promotion_bureau_name
-    title: 支庁・振興局名
+    title:
+      ja: 支庁・振興局名
+      en: Branch or subprefectural bureau name
   - name: county_or_designated_city_and_county
-    title: 郡・政令都市名
+    title:
+      ja: 郡・政令都市名
+      en: County or designated city name
   - name: city_and_county
-    title: 市区町村名
+    title:
+      ja: 市区町村名
+      en: Municipality name
   - name: airbag_equipped_party_a
-    title: エアバッグの装備(当事者A)
-    description: '値: 0 = 装備あり 作動、1 = その他、2 = 対象外当事者'
+    title:
+      ja: エアバッグの装備(当事者A)
+      en: Airbag equipment (Party A)
+    description:
+      ja: '値: 0 = 装備あり 作動、1 = その他、2 = 対象外当事者'
+      en: 'Values: 0 = equipped and activated, 1 = other, 2 = party not covered'
   - name: airbag_equipped_party_b
-    title: エアバッグの装備(当事者B)
-    description: '値: 0 = 装備あり 作動、1 = その他、2 = 対象外当事者'
+    title:
+      ja: エアバッグの装備(当事者B)
+      en: Airbag equipment (Party B)
+    description:
+      ja: '値: 0 = 装備あり 作動、1 = その他、2 = 対象外当事者'
+      en: 'Values: 0 = equipped and activated, 1 = other, 2 = party not covered'
   - name: side_airbag_equipped_party_a
-    title: サイドエアバッグの装備(当事者A)
-    description: '値: 0 = 装備あり 作動、1 = その他、2 = 対象外当事者'
+    title:
+      ja: サイドエアバッグの装備(当事者A)
+      en: Side airbag equipment (Party A)
+    description:
+      ja: '値: 0 = 装備あり 作動、1 = その他、2 = 対象外当事者'
+      en: 'Values: 0 = equipped and activated, 1 = other, 2 = party not covered'
   - name: side_airbag_equipped_party_b
-    title: サイドエアバッグの装備(当事者B)
-    description: '値: 0 = 装備あり 作動、1 = その他、2 = 対象外当事者'
+    title:
+      ja: サイドエアバッグの装備(当事者B)
+      en: Side airbag equipment (Party B)
+    description:
+      ja: '値: 0 = 装備あり 作動、1 = その他、2 = 対象外当事者'
+      en: 'Values: 0 = equipped and activated, 1 = other, 2 = party not covered'
   - name: days_since_cognitive_test_party_a
-    title: 認知機能検査経過日数(当事者A)
-    description: '事故発生日-検査日とする。認知機能検査の受検がない場合又は2555日超の場合は「9999」。値: 0-9999 = 事故発生日-検査日とする。認知機能検査の受検がない場合又は2555日超の場合は「9999」'
+    title:
+      ja: 認知機能検査経過日数(当事者A)
+      en: Days elapsed since cognitive function test (party A)
+    description:
+      ja: '事故発生日-検査日とする。認知機能検査の受検がない場合又は2555日超の場合は「9999」。値: 0-9999 = 事故発生日-検査日とする。認知機能検査の受検がない場合又は2555日超の場合は「9999」'
+      en: 'Accident date minus test date. "9999" if no cognitive function test was taken or if over 2555 days. Values: 0-9999 = accident date minus test date. "9999" if no cognitive function test was taken or if over 2555 days'
   - name: days_since_cognitive_test_party_b
-    title: 認知機能検査経過日数(当事者B)
-    description: '事故発生日-検査日とする。認知機能検査の受検がない場合又は2555日超の場合は「9999」。値: 0-9999 = 事故発生日-検査日とする。認知機能検査の受検がない場合又は2555日超の場合は「9999」'
+    title:
+      ja: 認知機能検査経過日数(当事者B)
+      en: Days elapsed since cognitive function test (party B)
+    description:
+      ja: '事故発生日-検査日とする。認知機能検査の受検がない場合又は2555日超の場合は「9999」。値: 0-9999 = 事故発生日-検査日とする。認知機能検査の受検がない場合又は2555日超の場合は「9999」'
+      en: 'Accident date minus test date. "9999" if no cognitive function test was taken or if over 2555 days. Values: 0-9999 = accident date minus test date. "9999" if no cognitive function test was taken or if over 2555 days'
   - name: driving_practice_method_party_a
-    title: 運転練習の方法(当事者A)
-    description: '値: 1 = 一般(指定自動車教習所)、2 = 一般(届出自動車教習所)、3 = 一般(その他の自動車教習所)、4 = 外国免許による試験の一部免除、5,6 = その他、9 = 不明'
+    title:
+      ja: 運転練習の方法(当事者A)
+      en: Method of driving practice (party A)
+    description:
+      ja: '値: 1 = 一般(指定自動車教習所)、2 = 一般(届出自動車教習所)、3 = 一般(その他の自動車教習所)、4 = 外国免許による試験の一部免除、5,6 = その他、9 = 不明'
+      en: 'Values: 1 = general (designated driving school), 2 = general (notified driving school), 3 = general (other driving school), 4 = partial exemption from the test with a foreign license, 5,6 = other, 9 = unknown'
   - name: driving_practice_method_party_b
-    title: 運転練習の方法(当事者B)
-    description: '値: 1 = 一般(指定自動車教習所)、2 = 一般(届出自動車教習所)、3 = 一般(その他の自動車教習所)、4 = 外国免許による試験の一部免除、5,6 = その他、9 = 不明'
+    title:
+      ja: 運転練習の方法(当事者B)
+      en: Method of driving practice (party B)
+    description:
+      ja: '値: 1 = 一般(指定自動車教習所)、2 = 一般(届出自動車教習所)、3 = 一般(その他の自動車教習所)、4 = 外国免許による試験の一部免除、5,6 = その他、9 = 不明'
+      en: 'Values: 1 = general (designated driving school), 2 = general (notified driving school), 3 = general (other driving school), 4 = partial exemption from the test with a foreign license, 5,6 = other, 9 = unknown'
   - name: geometry
     title: geometry
-    description: 事故発生場所の座標情報または交通事故統計情報データの座標情報をもとに作成
+    description:
+      ja: 事故発生場所の座標情報または交通事故統計情報データの座標情報をもとに作成
+      en: Created based on the coordinate information of the accident location or the coordinate information of the traffic accident statistics data
   - name: prefecture_code
-    title: 都道府県コード
-    description: accident_location の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+    title:
+      ja: 都道府県コード
+      en: Prefecture code
+    description:
+      ja: accident_location の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+      en: Code assigned from the prefecture name at the start of accident_location. NULL for rows not starting with a prefecture name
     entity: prefecture
   - name: geometry_1
-    title: 地点
-    description: 緯度・経度の列から作った点。日本の範囲（北緯 20〜46 度・東経 122〜154 度）から外れる値は NULL
+    title:
+      ja: 地点
+      en: Point
+    description:
+      ja: 緯度・経度の列から作った点。日本の範囲（北緯 20〜46 度・東経 122〜154 度）から外れる値は NULL
+      en: Point created from the latitude and longitude columns. Values outside the range of Japan (latitude 20-46 degrees north, longitude 122-154 degrees east) are NULL
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files

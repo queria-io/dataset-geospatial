@@ -18,205 +18,459 @@ description:
 sources: [links-ippanryokyaku-2025]
 columns:
   - name: year
-    title: 調査年度
+    title:
+      ja: 調査年度
+      en: Survey fiscal year
   - name: reportperiod_from
-    title: 報告期間_自(年月日)
+    title:
+      ja: 報告期間_自(年月日)
+      en: Reporting period_from (date)
   - name: reportperiod_to
-    title: 報告期間_至(年月日)
+    title:
+      ja: 報告期間_至(年月日)
+      en: Reporting period_to (date)
   - name: operatorinfo_operatorid
-    title: 事業者基本情報_事業者番号
-    description: '秘匿化: 秘匿化あり。新規IDを附番'
+    title:
+      ja: 事業者基本情報_事業者番号
+      en: 'Operator basic information: operator number'
+    description:
+      ja: '秘匿化: 秘匿化あり。新規IDを附番'
+      en: 'Anonymization: anonymized. A new ID is assigned'
   - name: reportedbusinesstype_taxi_or_for_hire
-    title: 報告事業種別_乗合
-    description: 0が未記載、1が乗合を指す
+    title:
+      ja: 報告事業種別_乗合
+      en: Reported business type_shared ride
+    description:
+      ja: 0が未記載、1が乗合を指す
+      en: 0 means not stated, 1 means shared-ride service
   - name: reportedbusinesstype_charter
-    title: 報告事業種別_貸切
-    description: 0が未記載、1が貸切を指す
+    title:
+      ja: 報告事業種別_貸切
+      en: Reported business type_chartered
+    description:
+      ja: 0が未記載、1が貸切を指す
+      en: 0 means not stated, 1 means chartered service
   - name: reportedbusinesstype_scheduled
-    title: 報告事業種別_乗用
-    description: 0が未記載、1が乗用を指す
+    title:
+      ja: 報告事業種別_乗用
+      en: Reported business type_taxi
+    description:
+      ja: 0が未記載、1が乗用を指す
+      en: 0 means not stated, 1 means private-hire passenger service (taxi)
   - name: address
-    title: 住所
-    description: '秘匿化: 秘匿化あり。市区町村単位に秘匿化'
+    title:
+      ja: 住所
+      en: Address
+    description:
+      ja: '秘匿化: 秘匿化あり。市区町村単位に秘匿化'
+      en: 'Anonymization: anonymized to the municipality level'
   - name: address_geometry
-    title: 住所_geometry
-    description: '秘匿化: 秘匿化あり。市区町村単位に秘匿化'
+    title:
+      ja: 住所_geometry
+      en: Address_geometry
+    description:
+      ja: '秘匿化: 秘匿化あり。市区町村単位に秘匿化'
+      en: 'Anonymization: anonymized to the municipality level'
   - name: managementandcapital_businesstype
-    title: 経営形態及び資本金_1_経営形態
+    title:
+      ja: 経営形態及び資本金_1_経営形態
+      en: Management form and capital 1, management form
     dimension: categorical
   - name: managementandcapital_capitalamount_rank
-    title: 経営形態及び資本金_1_資本金(基金)の額_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 経営形態及び資本金_1_資本金(基金)の額_ランク
+      en: Management form and capital 1, amount of capital (fund), rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: managementandcapital_issuedshares_rank
-    title: 経営形態及び資本金_1_発行済株式数_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 経営形態及び資本金_1_発行済株式数_ランク
+      en: Management form and capital 1, number of issued shares, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: managedbusiness_1_businessname
-    title: 経営している事業_1_事業の名称
+    title:
+      ja: 経営している事業_1_事業の名称
+      en: Business operated 1, business name
     dimension: categorical
   - name: managedbusiness_1_employees_rank
-    title: 経営している事業_1_従業員数_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 経営している事業_1_従業員数_ランク
+      en: Business operated 1, number of employees, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: managedbusiness_1_revenueshare_rank
-    title: 経営している事業_1_営業収入(売上高)構成比率%_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 経営している事業_1_営業収入(売上高)構成比率%_ランク
+      en: Business operated 1, share of operating revenue (sales) %, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: managedbusiness_2_businessname
-    title: 経営している事業_2_事業の名称
+    title:
+      ja: 経営している事業_2_事業の名称
+      en: Business operated 2, business name
     dimension: categorical
   - name: managedbusiness_2_employees_rank
-    title: 経営している事業_2_従業員数_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 経営している事業_2_従業員数_ランク
+      en: Business operated 2, number of employees, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: managedbusiness_2_revenueshare_rank
-    title: 経営している事業_2_営業収入(売上高)構成比率%_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 経営している事業_2_営業収入(売上高)構成比率%_ランク
+      en: Business operated 2, share of operating revenue (sales) %, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: managedbusiness_3_businessname
-    title: 経営している事業_3_事業の名称
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 経営している事業_3_事業の名称
+      en: Business operated 3, business name
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
     dimension: categorical
   - name: managedbusiness_3_employees_rank
-    title: 経営している事業_3_従業員数_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 経営している事業_3_従業員数_ランク
+      en: Business operated 3, number of employees, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: managedbusiness_3_revenueshare_rank
-    title: 経営している事業_3_営業収入(売上高)構成比率%_ランク
-    description: '秘匿化: 秘匿化あり'
+    title:
+      ja: 経営している事業_3_営業収入(売上高)構成比率%_ランク
+      en: Business operated 3, share of operating revenue (sales) %, rank
+    description:
+      ja: '秘匿化: 秘匿化あり'
+      en: 'Anonymization: anonymized'
   - name: managedbusiness_4_businessname
-    title: 経営している事業_4_事業の名称
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 経営している事業_4_事業の名称
+      en: Business operated 4, business name
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
     dimension: categorical
   - name: managedbusiness_4_employees_rank
-    title: 経営している事業_4_従業員数_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 経営している事業_4_従業員数_ランク
+      en: Business operated 4, number of employees, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: managedbusiness_4_revenueshare_rank
-    title: 経営している事業_4_営業収入(売上高)構成比率%_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 経営している事業_4_営業収入(売上高)構成比率%_ランク
+      en: Business operated 4, share of operating revenue (sales) %, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: managedbusiness_5_businessname
-    title: 経営している事業_5_事業の名称
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 経営している事業_5_事業の名称
+      en: Business operated 5, business name
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
     dimension: categorical
   - name: managedbusiness_5_employees_rank
-    title: 経営している事業_5_従業員数_ランク
-    description: '秘匿化: 秘匿化あり'
+    title:
+      ja: 経営している事業_5_従業員数_ランク
+      en: Business operated 5, number of employees, rank
+    description:
+      ja: '秘匿化: 秘匿化あり'
+      en: 'Anonymization: anonymized'
   - name: managedbusiness_5_revenueshare_rank
-    title: 経営している事業_5_営業収入(売上高)構成比率%_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 経営している事業_5_営業収入(売上高)構成比率%_ランク
+      en: Business operated 5, share of operating revenue (sales) %, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: managedbusiness_6_businessname
-    title: 経営している事業_6_事業の名称
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 経営している事業_6_事業の名称
+      en: Business operated 6, business name
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
     dimension: categorical
   - name: managedbusiness_6_employees_rank
-    title: 経営している事業_6_従業員数_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 経営している事業_6_従業員数_ランク
+      en: Business operated 6, number of employees, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: managedbusiness_6_revenueshare_rank
-    title: 経営している事業_6_営業収入(売上高)構成比率%_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 経営している事業_6_営業収入(売上高)構成比率%_ランク
+      en: Business operated 6, share of operating revenue (sales) %, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: managedbusiness_7_businessname
-    title: 経営している事業_7_事業の名称
+    title:
+      ja: 経営している事業_7_事業の名称
+      en: Business operated 7, business name
     dimension: categorical
   - name: managedbusiness_7_employees_rank
-    title: 経営している事業_7_従業員数_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 経営している事業_7_従業員数_ランク
+      en: Business operated 7, number of employees, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: managedbusiness_7_revenueshare_rank
-    title: 経営している事業_7_営業収入(売上高)構成比率%_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 経営している事業_7_営業収入(売上高)構成比率%_ランク
+      en: Business operated 7, share of operating revenue (sales) %, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: managedbusiness_8_businessname
-    title: 経営している事業_8_事業の名称
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 経営している事業_8_事業の名称
+      en: Business operated 8, business name
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: managedbusiness_8_employees_rank
-    title: 経営している事業_8_従業員数_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 経営している事業_8_従業員数_ランク
+      en: Business operated 8, number of employees, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: managedbusiness_8_revenueshare_rank
-    title: 経営している事業_8_営業収入(売上高)構成比率%_ランク
-    description: '秘匿化: 秘匿化あり'
+    title:
+      ja: 経営している事業_8_営業収入(売上高)構成比率%_ランク
+      en: Business operated 8, share of operating revenue (sales) %, rank
+    description:
+      ja: '秘匿化: 秘匿化あり'
+      en: 'Anonymization: anonymized'
   - name: operatingrevenue_rank
-    title: 営業収益_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 営業収益_ランク
+      en: 'Operating revenue: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: operatingexpense_rank
-    title: 営業費用_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 営業費用_ランク
+      en: 'Operating expenses: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: operatingprofitorloss_rank
-    title: 営業損益_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 営業損益_ランク
+      en: 'Operating profit and loss: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: nonoperatingincome_rank
-    title: 営業外収益_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 営業外収益_ランク
+      en: 'Non-operating income: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: nonoperatingexpense_rank
-    title: 営業外費用_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 営業外費用_ランク
+      en: 'Non-operating expenses: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: ofwhich_financialexpense_rank
-    title: うち金融費用_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: うち金融費用_ランク
+      en: Of which, financial expenses_rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: nonoperatingprofitorloss_rank
-    title: 営業外損益_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 営業外損益_ランク
+      en: 'Non-operating profit and loss: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: ordinaryprofitorloss_rank
-    title: 経常損益_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 経常損益_ランク
+      en: Ordinary profit or loss, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: extraordinarygainorloss_rank
-    title: 特別損益_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 特別損益_ランク
+      en: Extraordinary income and losses, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: profitbeforetax_rank
-    title: 税引前当期純利益(税引前当期損失)_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 税引前当期純利益(税引前当期損失)_ランク
+      en: Income (loss) before income taxes, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: corporatetax_rank
-    title: 法人税等_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 法人税等_ランク
+      en: 'Income taxes: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: corporatetaxadjustment_rank
-    title: 法人税等調整額_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 法人税等調整額_ランク
+      en: 'Income taxes deferred: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: netprofitorloss_rank
-    title: 当期純利益(当期純損失)_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 当期純利益(当期純損失)_ランク
+      en: 'Net income (net loss): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: totalcurrentassets_rank
-    title: 流動資産合計_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 流動資産合計_ランク
+      en: 'Total current assets: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: cashanddeposits_rank
-    title: 現金預金_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 現金預金_ランク
+      en: Cash and deposits, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: uncollectedfare_rank
-    title: 未収運賃_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 未収運賃_ランク
+      en: 'Uncollected fares: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: accountsreceivable_rank
-    title: 未収入金_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 未収入金_ランク
+      en: 'Accounts receivable (other): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: totalfixedassets_rank
-    title: 固定資産合計_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 固定資産合計_ランク
+      en: 'Total non-current assets: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: tangiblefixedassets_rank
-    title: 有形固定資産_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 有形固定資産_ランク
+      en: 'Property, plant and equipment: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: ofwhich_constructioninprogress_rank
-    title: うち建設仮勘定_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: うち建設仮勘定_ランク
+      en: Of which, construction in progress_rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: intangiblefixedassets_rank
-    title: 無形固定資産_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 無形固定資産_ランク
+      en: Intangible fixed assets, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: investmentsandotherassets_rank
-    title: 投資その他の資産_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 投資その他の資産_ランク
+      en: 'Investments and other assets: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: deferredassets_rank
-    title: 繰延資産合計_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 繰延資産合計_ランク
+      en: Total deferred assets, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: totalassets_rank
-    title: 資産の部合計_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 資産の部合計_ランク
+      en: 'Total assets section: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: totalcurrentliabilities_rank
-    title: 流動負債合計_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 流動負債合計_ランク
+      en: 'Total current liabilities: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: fixedliabilities_rank
-    title: 固定負債合計_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 固定負債合計_ランク
+      en: 'Total non-current liabilities: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: totalliabilities_rank
-    title: 負債の部合計_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 負債の部合計_ランク
+      en: Total liabilities, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: capitalstock_rank
-    title: 資本金_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 資本金_ランク
+      en: 'Share capital: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: totalshareholdersequity_rank
-    title: 株主資本合計_ランク
-    description: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 株主資本合計_ランク
+      en: 'Total shareholders'' equity: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: anonymized. ※stratified so that the number of data in each tier is about 10% of all data'
   - name: prefecture_code
-    title: 都道府県コード
-    description: address の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+    title:
+      ja: 都道府県コード
+      en: Prefecture code
+    description:
+      ja: address の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+      en: Code assigned from the prefecture name at the start of address. NULL for rows not starting with a prefecture name
     entity: prefecture
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files

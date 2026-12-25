@@ -20,74 +20,160 @@ licenses:
   - JP-MOJ-CHIZU
 columns:
   - name: city_code
-    title: 市区町村コード（5 桁）
-    description: 原典の市区町村コード（検査数字なし）
+    title:
+      ja: 市区町村コード（5 桁）
+      en: Municipality code (5 digits)
+    description:
+      ja: 原典の市区町村コード（検査数字なし）
+      en: Municipality code in the source (without check digit)
     entity: city
   - name: local_government_code
-    title: 全国地方公共団体コード
-    description: city_code に検査数字を付けた 6 桁
+    title:
+      ja: 全国地方公共団体コード
+      en: Local government code
+    description:
+      ja: city_code に検査数字を付けた 6 桁
+      en: '6 digits: city_code with a check digit appended'
     entity: city
   - name: city_and_county
-    title: 市区町村名
-    description: 原典の市区町村名。合併前の名前のことがあります
+    title:
+      ja: 市区町村名
+      en: Municipality name
+    description:
+      ja: 原典の市区町村名。合併前の名前のことがあります
+      en: Municipality name in the source. It may be the name before a merger
   - name: larger_section_town_code
-    title: 大字コード
-    description: 法務局が付けた、市区町村の中で大字を表すコード
+    title:
+      ja: 大字コード
+      en: Oaza code
+    description:
+      ja: 法務局が付けた、市区町村の中で大字を表すコード
+      en: Code assigned by the Legal Affairs Bureau representing an "大字" (oaza, large section) within a municipality
   - name: chome_code
-    title: 丁目コード
+    title:
+      ja: 丁目コード
+      en: Chome code
   - name: small_administrative_unit_code
-    title: 小字コード
+    title:
+      ja: 小字コード
+      en: Koaza code
   - name: spare_code
-    title: 予備コード
+    title:
+      ja: 予備コード
+      en: Spare code
   - name: larger_section_town
-    title: 大字名
+    title:
+      ja: 大字名
+      en: Oaza name
   - name: chome
-    title: 丁目名
-    description: 原典のまま全角数字（「３丁目」）
+    title:
+      ja: 丁目名
+      en: Chome name
+    description:
+      ja: 原典のまま全角数字（「３丁目」）
+      en: Full-width digits as in the source ("３丁目" (3-chome))
   - name: small_administrative_unit
-    title: 小字名
+    title:
+      ja: 小字名
+      en: Koaza name
   - name: spare
-    title: 予備名
+    title:
+      ja: 予備名
+      en: Spare name
   - name: land_number
-    title: 地番
-    description: 原典のまま（「147-2」「道-10」「筆界未定地-24」「地区外」など）
+    title:
+      ja: 地番
+      en: Lot number
+    description:
+      ja: 原典のまま（「147-2」「道-10」「筆界未定地-24」「地区外」など）
+      en: As in the source ("147-2", "道-10", "筆界未定地-24", "地区外", etc.)
   - name: coordinate_system
-    title: 座標系
-    description: 任意座標系、または公共座標1系〜19系
+    title:
+      ja: 座標系
+      en: Coordinate system
+    description:
+      ja: 任意座標系、または公共座標1系〜19系
+      en: Arbitrary coordinate system, or public coordinate systems 1 to 19
   - name: datum
-    title: 測地系判別
-    description: 公共座標の図面の測地系。原典のまま
+    title:
+      ja: 測地系判別
+      en: Geodetic datum determination
+    description:
+      ja: 公共座標の図面の測地系。原典のまま
+      en: Geodetic datum of drawings in public coordinates. As in the source
   - name: accuracy
-    title: 精度区分
-    description: 甲一・甲二・乙一など。甲に近く数字が小さいほど高精度
+    title:
+      ja: 精度区分
+      en: Accuracy category
+    description:
+      ja: 甲一・甲二・乙一など。甲に近く数字が小さいほど高精度
+      en: '"甲一", "甲二", "乙一", etc. Precision is higher the closer to "甲" and the smaller the number'
   - name: coordinate_type
-    title: 座標値種別
-    description: 測量成果か図上測量か
+    title:
+      ja: 座標値種別
+      en: Coordinate value type
+    description:
+      ja: 測量成果か図上測量か
+      en: Whether it is a survey result or a map-based measurement
   - name: undetermined_members
-    title: 筆界未定の構成筆
-    description: 筆界未定地のとき、もとの筆の一覧。それ以外は NULL
+    title:
+      ja: 筆界未定の構成筆
+      en: Constituent parcels with undetermined boundaries
+    description:
+      ja: 筆界未定地のとき、もとの筆の一覧。それ以外は NULL
+      en: For land with undetermined parcel boundaries, the list of original parcels. NULL otherwise
   - name: geometry
-    title: ジオメトリ
-    description: 筆の形（経緯度 JGD2011）。任意座標系の筆は NULL
+    title:
+      ja: ジオメトリ
+      en: Geometry
+    description:
+      ja: 筆の形（経緯度 JGD2011）。任意座標系の筆は NULL
+      en: Geometry of the parcel (longitude/latitude, JGD2011). NULL for parcels in an arbitrary coordinate system
   - name: longitude
-    title: 経度
-    description: 代表点（筆の内側に取った点）。任意座標系の筆は NULL
+    title:
+      ja: 経度
+      en: Longitude
+    description:
+      ja: 代表点（筆の内側に取った点）。任意座標系の筆は NULL
+      en: Representative point (a point taken inside the parcel). NULL for parcels in an arbitrary coordinate system
   - name: latitude
-    title: 緯度
-    description: 代表点（筆の内側に取った点）。任意座標系の筆は NULL
+    title:
+      ja: 緯度
+      en: Latitude
+    description:
+      ja: 代表点（筆の内側に取った点）。任意座標系の筆は NULL
+      en: Representative point (a point taken inside the parcel). NULL for parcels in an arbitrary coordinate system
   - name: local_geometry
-    title: 図面の座標のジオメトリ
+    title:
+      ja: 図面の座標のジオメトリ
+      en: Geometry in drawing coordinates
     description: |-
       任意座標系の筆の形。図面の上の座標（x が原典の Y、y が原典の X、単位はメートル）のままで、経緯度ではありません。原点は図面（file・map_name）ごとに違うので、同じ図面の筆どうしの面積・隣接の計算に使います。公共座標の筆は NULL
   - name: map_name
-    title: 地図名
-    description: 原典の図面の名前
+    title:
+      ja: 地図名
+      en: Map name
+    description:
+      ja: 原典の図面の名前
+      en: Name of the drawing in the source
   - name: file
-    title: ファイル名
-    description: 筆が載っている地図 XML のファイル名
+    title:
+      ja: ファイル名
+      en: File name
+    description:
+      ja: 筆が載っている地図 XML のファイル名
+      en: File name of the map XML that contains the parcel
   - name: parcel_id
-    title: 筆 ID
-    description: 地図 XML の中の筆の ID。ファイルの中だけで一意
+    title:
+      ja: 筆 ID
+      en: Parcel ID
+    description:
+      ja: 地図 XML の中の筆の ID。ファイルの中だけで一意
+      en: ID of the parcel in the map XML. Unique only within the file
   - name: source_sha256
-    title: 元のファイル
-    description: 筆が載っていた zip の sha256。cadastral_maps.source_files の sha256 を指す
+    title:
+      ja: 元のファイル
+      en: Source file
+    description:
+      ja: 筆が載っていた zip の sha256。cadastral_maps.source_files の sha256 を指す
+      en: sha256 of the zip that contained the parcel. Refers to sha256 in cadastral_maps.source_files

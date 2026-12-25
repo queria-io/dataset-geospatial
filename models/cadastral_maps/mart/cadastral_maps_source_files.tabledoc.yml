@@ -20,39 +20,75 @@ licenses:
   - JP-MOJ-CHIZU
 columns:
   - name: source_url
-    title: zip の URL
+    title:
+      ja: zip の URL
+      en: zip URL
   - name: page_url
-    title: ページ URL
-    description: G空間情報センターのデータセットのページ。出典に書く URL
+    title:
+      ja: ページ URL
+      en: Page URL
+    description:
+      ja: G空間情報センターのデータセットのページ。出典に書く URL
+      en: Dataset page at the G-Spatial Information Center. URL to write as the source
   - name: sha256
-    title: zip の sha256
+    title:
+      ja: zip の sha256
+      en: zip sha256
   - name: bytes
-    title: バイト数
+    title:
+      ja: バイト数
+      en: Number of bytes
   - name: media_type
-    title: メディアタイプ
+    title:
+      ja: メディアタイプ
+      en: Media type
   - name: retrieved_at
-    title: 取得した日時
+    title:
+      ja: 取得した日時
+      en: Retrieval date and time
     description: UTC
   - name: etag
     title: ETag
-    description: 取得したときの応答の ETag ヘッダー。無ければ NULL
+    description:
+      ja: 取得したときの応答の ETag ヘッダー。無ければ NULL
+      en: ETag header of the response at retrieval. NULL if none
   - name: last_modified
     title: Last-Modified
-    description: 取得したときの応答の Last-Modified ヘッダー。無ければ NULL
+    description:
+      ja: 取得したときの応答の Last-Modified ヘッダー。無ければ NULL
+      en: Last-Modified header of the response at retrieval. NULL if none
   - name: file
-    title: ファイル名
-    description: 市区町村コード-登記所コード-年.zip
+    title:
+      ja: ファイル名
+      en: File name
+    description:
+      ja: 市区町村コード-登記所コード-年.zip
+      en: Municipality code-registry office code-year.zip
   - name: city_code
-    title: 市区町村コード（5 桁）
+    title:
+      ja: 市区町村コード（5 桁）
+      en: Municipality code (5 digits)
     entity: city
   - name: local_government_code
-    title: 全国地方公共団体コード
+    title:
+      ja: 全国地方公共団体コード
+      en: Local government code
     entity: city
   - name: registry_code
-    title: 登記所コード
+    title:
+      ja: 登記所コード
+      en: Registry office code
   - name: year
-    title: 年
-    description: データの年（ファイル名の末尾）
+    title:
+      ja: 年
+      en: Year
+    description:
+      ja: データの年（ファイル名の末尾）
+      en: Year of the data (end of the file name)
   - name: title
-    title: データセット名
-    description: G空間情報センターのデータセットの名前
+    title:
+      ja: データセット名
+      en: Dataset name
+    description:
+      ja: G空間情報センターのデータセットの名前
+      en: Name of the dataset at the G-Spatial Information Center

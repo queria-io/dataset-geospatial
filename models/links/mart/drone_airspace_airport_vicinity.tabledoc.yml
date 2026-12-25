@@ -16,8 +16,14 @@ sources:
     url: https://www.geospatial.jp/ckan/dataset/links-mujinkoukuukihikoukeikaku-2024
 columns:
   - name: name
-    title: 空域名称
+    title:
+      ja: 空域名称
+      en: Airspace name
   - name: geometry
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files

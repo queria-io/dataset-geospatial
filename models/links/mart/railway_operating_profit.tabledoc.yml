@@ -18,285 +18,659 @@ description:
 sources: [links-tetsudoujigyou-2025]
 columns:
   - name: year
-    title: 年度
-    description: '単位: 年度'
+    title:
+      ja: 年度
+      en: Fiscal year
+    description:
+      ja: '単位: 年度'
+      en: 'Unit: fiscal year'
   - name: corporation_name
-    title: 事業者名
+    title:
+      ja: 事業者名
+      en: Operator name
   - name: jurisdiction
-    title: 管轄
+    title:
+      ja: 管轄
+      en: Jurisdiction
   - name: category
-    title: 区分
+    title:
+      ja: 区分
+      en: Category
     dimension: categorical
   - name: railway_operating_revenue_passenger_income_noncommuter_fare_thousand_yen
-    title: 鉄軌道業営業収益_旅客収入_定期外運賃_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業収益_旅客収入_定期外運賃_千円
+      en: 'Railway and tramway business operating revenue: passenger revenue, non-pass fares, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_revenue_passenger_income_commuter_pass_thousand_yen
-    title: 鉄軌道業営業収益_旅客収入_定期運賃_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業収益_旅客収入_定期運賃_千円
+      en: 'Railway and tramway business operating revenue: passenger revenue, commuter pass fares, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_revenue_passenger_income_hand_baggage_etc_thousand_yen
-    title: 鉄軌道業営業収益_旅客収入_手小荷物等_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業収益_旅客収入_手小荷物等_千円
+      en: 'Railway and tramway business operating revenue: passenger revenue, baggage, etc., thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_revenue_passenger_income_total_thousand_yen
-    title: 鉄軌道業営業収益_旅客収入_計_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業収益_旅客収入_計_千円
+      en: 'Railway and tramway business operating revenue: passenger revenue, total, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_revenue_passenger_income_total_percent
-    title: 鉄軌道業営業収益_旅客収入_計_%
-    description: '単位: %'
+    title:
+      ja: 鉄軌道業営業収益_旅客収入_計_%
+      en: 'Railway and tramway business operating revenue: passenger revenue, total, %'
+    description:
+      ja: '単位: %'
+      en: 'Unit: %'
   - name: railway_operating_revenue_freight_income_thousand_yen
-    title: 鉄軌道業営業収益_貨物収入_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業収益_貨物収入_千円
+      en: 'Railway and tramway business operating revenue: freight revenue, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_revenue_freight_income_percent
-    title: 鉄軌道業営業収益_貨物収入_%
-    description: '単位: %'
+    title:
+      ja: 鉄軌道業営業収益_貨物収入_%
+      en: 'Railway and tramway business operating revenue: freight revenue, %'
+    description:
+      ja: '単位: %'
+      en: 'Unit: %'
   - name: railway_operating_revenue_track_income_total_thousand_yen
-    title: 鉄軌道業営業収益_鉄道線路収入_計_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業収益_鉄道線路収入_計_千円
+      en: 'Railway and tramway business operating revenue: railway track usage revenue, total, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_revenue_track_income_total_percent
-    title: 鉄軌道業営業収益_鉄道線路収入_計_%
-    description: '単位: %'
+    title:
+      ja: 鉄軌道業営業収益_鉄道線路収入_計_%
+      en: 'Railway and tramway business operating revenue: railway track usage revenue, total, %'
+    description:
+      ja: '単位: %'
+      en: 'Unit: %'
   - name: railway_operating_revenue_misc_transport_revenue_total_thousand_yen
-    title: 鉄軌道業営業収益_運輸雑収_計_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業収益_運輸雑収_計_千円
+      en: 'Railway and tramway business operating revenue: miscellaneous transport revenue, total, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_revenue_misc_transport_revenue_total_percent
-    title: 鉄軌道業営業収益_運輸雑収_計_%
-    description: '単位: %'
+    title:
+      ja: 鉄軌道業営業収益_運輸雑収_計_%
+      en: 'Railway and tramway business operating revenue: miscellaneous transport revenue, total, %'
+    description:
+      ja: '単位: %'
+      en: 'Unit: %'
   - name: railway_operating_revenue_total_total_thousand_yen
-    title: 鉄軌道業営業収益_合計_計_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業収益_合計_計_千円
+      en: 'Railway and tramway business operating revenue: total, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_revenue_total_total_percent
-    title: 鉄軌道業営業収益_合計_計_%
-    description: '単位: %'
+    title:
+      ja: 鉄軌道業営業収益_合計_計_%
+      en: 'Railway and tramway business operating revenue: total, %'
+    description:
+      ja: '単位: %'
+      en: 'Unit: %'
   - name: railway_operating_expense_track_maintenance_personnel_thousand_yen
-    title: 鉄軌道業営業費_線路保存費_人件費_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_線路保存費_人件費_千円
+      en: 'Railway and tramway business operating expenses: track maintenance expenses, personnel costs, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_track_maintenance_expense_thousand_yen
-    title: 鉄軌道業営業費_線路保存費_経費_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_線路保存費_経費_千円
+      en: 'Railway and tramway business operating expenses: track maintenance expenses, other expenses, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_track_maintenance_repair_thousand_yen
-    title: 鉄軌道業営業費_線路保存費_(内修繕費)_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_線路保存費_(内修繕費)_千円
+      en: 'Railway and tramway business operating expenses: track maintenance expenses, of which repair costs, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_track_maintenance_total_thousand_yen
-    title: 鉄軌道業営業費線路保存費_計_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費線路保存費_計_千円
+      en: 'Railway and tramway business operating expenses: track maintenance expenses, total, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_electric_line_maintenance_personnel_thousand_yen
-    title: 鉄軌道業営業費_電路保存費_人件費_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_電路保存費_人件費_千円
+      en: 'Railway and tramway business operating expenses: electric line maintenance expenses, personnel costs, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_electric_line_maintenance_expense_thousand_yen
-    title: 鉄軌道業営業費_電路保存費_経費_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_電路保存費_経費_千円
+      en: 'Railway and tramway business operating expenses: electric line maintenance expenses, other expenses, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_electric_line_maintenance_repair_thousand_yen
-    title: 鉄軌道業営業費_電路保存費_(内修繕費)_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_電路保存費_(内修繕費)_千円
+      en: 'Railway and tramway business operating expenses: electric line maintenance expenses, of which repair costs, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_electric_line_maintenance_total_thousand_yen
-    title: 鉄軌道業営業費電路保存費_計_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費電路保存費_計_千円
+      en: 'Railway and tramway business operating expenses: electric line maintenance expenses, total, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_vehicle_maintenance_personnel_thousand_yen
-    title: 鉄軌道業営業費_車両保存費_人件費_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_車両保存費_人件費_千円
+      en: 'Railway and tramway business operating expenses: rolling stock maintenance expenses, personnel costs, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_vehicle_maintenance_expense_thousand_yen
-    title: 鉄軌道業営業費_車両保存費_経費_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_車両保存費_経費_千円
+      en: 'Railway and tramway business operating expenses: rolling stock maintenance expenses, other expenses, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_vehicle_maintenance_repair_thousand_yen
-    title: 鉄軌道業営業費_車両保存費_(内修繕費)_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_車両保存費_(内修繕費)_千円
+      en: 'Railway and tramway business operating expenses: rolling stock maintenance expenses, of which repair costs, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_vehicle_maintenance_power_thousand_yen
-    title: 鉄軌道業営業費_車両保存費_(内動力費)_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_車両保存費_(内動力費)_千円
+      en: 'Railway and tramway business operating expenses: rolling stock maintenance expenses, of which motive power costs, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_vehicle_maintenance_total_thousand_yen
-    title: 鉄軌道業営業費_車両保存費_計_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_車両保存費_計_千円
+      en: 'Railway and tramway business operating expenses: rolling stock maintenance expenses, total, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_operation_personnel_thousand_yen
-    title: 鉄軌道業営業費_運転費_人件費_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_運転費_人件費_千円
+      en: 'Railway and tramway business operating expenses: train operation expenses, personnel costs, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_operation_expense_thousand_yen
-    title: 鉄軌道業営業費_運転費_経費_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_運転費_経費_千円
+      en: 'Railway and tramway business operating expenses: train operation expenses, other expenses, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_operation_power_thousand_yen
-    title: 鉄軌道業営業費_運転費_(内動力費)_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_運転費_(内動力費)_千円
+      en: 'Railway and tramway business operating expenses: train operation expenses, of which motive power costs, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_operation_total_thousand_yen
-    title: 鉄軌道業営業費_運転費_計_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_運転費_計_千円
+      en: 'Railway and tramway business operating expenses: train operation expenses, total, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_transport_personnel_thousand_yen
-    title: 鉄軌道業営業費_運輸費_人件費_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_運輸費_人件費_千円
+      en: 'Railway and tramway business operating expenses: transportation expenses, personnel costs, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_transport_expense_thousand_yen
-    title: 鉄軌道業営業費_運輸費_経費_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_運輸費_経費_千円
+      en: 'Railway and tramway business operating expenses: transportation expenses, other expenses, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_transport_repair_thousand_yen
-    title: 鉄軌道業営業費_運輸費_(内修繕費)_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_運輸費_(内修繕費)_千円
+      en: 'Railway and tramway business operating expenses: transportation expenses, of which repair costs, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_transport_total_thousand_yen
-    title: 鉄軌道業営業費_運輸費_計_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_運輸費_計_千円
+      en: 'Railway and tramway business operating expenses: transportation expenses, total, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_maintenance_management_personnel_thousand_yen
-    title: 鉄軌道業営業費_保守管理費_人件費_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_保守管理費_人件費_千円
+      en: 'Railway and tramway business operating expenses: maintenance management expenses, personnel costs, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_maintenance_management_expense_thousand_yen
-    title: 鉄軌道業営業費_保守管理費_経費_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_保守管理費_経費_千円
+      en: 'Railway and tramway business operating expenses: maintenance management expenses, other expenses, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_maintenance_management_total_thousand_yen
-    title: 鉄軌道業営業費_保守管理費_計_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_保守管理費_計_千円
+      en: 'Railway and tramway business operating expenses: maintenance management expenses, total, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_transport_management_personnel_thousand_yen
-    title: 鉄軌道業営業費_輸送管理費_人件費_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_輸送管理費_人件費_千円
+      en: 'Railway and tramway business operating expenses: transport management expenses, personnel costs, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_transport_management_expense_thousand_yen
-    title: 鉄軌道業営業費_輸送管理費_経費_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_輸送管理費_経費_千円
+      en: 'Railway and tramway business operating expenses: transport management expenses, other expenses, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_transport_management_total_thousand_yen
-    title: 鉄軌道業営業費_輸送管理費_計_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_輸送管理費_計_千円
+      en: 'Railway and tramway business operating expenses: transport management expenses, total, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_total_transport_cost_personnel_thousand_yen
-    title: 鉄軌道業営業費_運送費計_人件費_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_運送費計_人件費_千円
+      en: 'Railway and tramway business operating expenses: total transport expenses, personnel costs, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_total_transport_cost_expense_thousand_yen
-    title: 鉄軌道業営業費_運送費計_経費_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_運送費計_経費_千円
+      en: 'Railway and tramway business operating expenses: total transport expenses, other expenses, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_total_transport_cost_repair_thousand_yen
-    title: 鉄軌道業営業費_運送費計_(内修繕費)_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_運送費計_(内修繕費)_千円
+      en: 'Railway and tramway business operating expenses: total transport expenses, of which repair costs, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_total_transport_cost_total_thousand_yen
-    title: 鉄軌道業営業費_運送費計_計_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_運送費計_計_千円
+      en: 'Railway and tramway business operating expenses: total transport expenses, total, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_advertising_personnel_thousand_yen
-    title: 鉄軌道業営業費_案内宣伝費_人件費_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_案内宣伝費_人件費_千円
+      en: 'Railway and tramway business operating expenses: information and advertising expenses, personnel costs, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_advertising_expense_thousand_yen
-    title: 鉄軌道業営業費_案内宣伝費_経費_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_案内宣伝費_経費_千円
+      en: 'Railway and tramway business operating expenses: information and advertising expenses, other expenses, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_advertising_repair_thousand_yen
-    title: 鉄軌道業営業費_案内宣伝費_(内修繕費)_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_案内宣伝費_(内修繕費)_千円
+      en: 'Railway and tramway business operating expenses: information and advertising expenses, of which repair costs, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_advertising_total_thousand_yen
-    title: 鉄軌道業営業費_案内宣伝費_計_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_案内宣伝費_計_千円
+      en: 'Railway and tramway business operating expenses: information and advertising expenses, total, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_welfare_facility_personnel_thousand_yen
-    title: 鉄軌道業営業費_厚生福利施設費_人件費_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_厚生福利施設費_人件費_千円
+      en: 'Railway and tramway business operating expenses: welfare facility expenses, personnel costs, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_welfare_facility_expense_thousand_yen
-    title: 鉄軌道業営業費_厚生福利施設費_経費_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_厚生福利施設費_経費_千円
+      en: 'Railway and tramway business operating expenses: welfare facility expenses, other expenses, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_welfare_facility_repair_thousand_yen
-    title: 鉄軌道業営業費_厚生福利施設費_(内修繕費)_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_厚生福利施設費_(内修繕費)_千円
+      en: 'Railway and tramway business operating expenses: welfare facility expenses, of which repair costs, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_welfare_facility_total_thousand_yen
-    title: 鉄軌道業営業費_厚生福利施設費_計_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_厚生福利施設費_計_千円
+      en: 'Railway and tramway business operating expenses: welfare facility expenses, total, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_general_admin_personnel_thousand_yen
-    title: 鉄軌道業営業費_一般管理費_人件費_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_一般管理費_人件費_千円
+      en: 'Railway and tramway business operating expenses: general and administrative expenses, personnel costs, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_general_admin_expense_thousand_yen
-    title: 鉄軌道業営業費_一般管理費_経費_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_一般管理費_経費_千円
+      en: 'Railway and tramway business operating expenses: general and administrative expenses, other expenses, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_general_admin_repair_thousand_yen
-    title: 鉄軌道業営業費_一般管理費_(内修繕費)_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_一般管理費_(内修繕費)_千円
+      en: 'Railway and tramway business operating expenses: general and administrative expenses, of which repair costs, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_general_admin_total_thousand_yen
-    title: 鉄軌道業営業費_一般管理費_計_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_一般管理費_計_千円
+      en: 'Railway and tramway business operating expenses: general and administrative expenses, total, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_total_excl_tax_depr_personnel_thousand_yen
-    title: 鉄軌道業営業費_営業費合計(諸税・減価償却費を除く)_人件費_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_営業費合計(諸税・減価償却費を除く)_人件費_千円
+      en: 'Railway and tramway business operating expenses: total operating expenses (excluding taxes and depreciation), personnel costs, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_total_excl_tax_depr_personnel_percent
-    title: 鉄軌道業営業費_営業費合計(諸税・減価償却費を除く)_人件費_%
-    description: '単位: %'
+    title:
+      ja: 鉄軌道業営業費_営業費合計(諸税・減価償却費を除く)_人件費_%
+      en: 'Railway and tramway business operating expenses: total operating expenses (excluding taxes and depreciation), personnel costs, %'
+    description:
+      ja: '単位: %'
+      en: 'Unit: %'
   - name: railway_operating_expense_total_excl_tax_depr_expense_thousand_yen
-    title: 鉄軌道業営業費_営業費合計(諸税・減価償却費を除く)_経費_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_営業費合計(諸税・減価償却費を除く)_経費_千円
+      en: 'Railway and tramway business operating expenses: total operating expenses (excluding taxes and depreciation), other expenses, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_total_excl_tax_depr_expense_percent
-    title: 鉄軌道業営業費_営業費合計(諸税・減価償却費を除く)_経費_%
-    description: '単位: %'
+    title:
+      ja: 鉄軌道業営業費_営業費合計(諸税・減価償却費を除く)_経費_%
+      en: 'Railway and tramway business operating expenses: total operating expenses (excluding taxes and depreciation), other expenses, %'
+    description:
+      ja: '単位: %'
+      en: 'Unit: %'
   - name: railway_operating_expense_total_excl_tax_depr_repair_thousand_yen
-    title: 鉄軌道業営業費_営業費合計(諸税・減価償却費を除く)_(内修繕費)_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_営業費合計(諸税・減価償却費を除く)_(内修繕費)_千円
+      en: 'Railway and tramway business operating expenses: total operating expenses (excluding taxes and depreciation), of which repair costs, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_total_excl_tax_depr_repair_percent
-    title: 鉄軌道業営業費_営業費合計(諸税・減価償却費を除く)_(内修繕費)_%
-    description: '単位: %'
+    title:
+      ja: 鉄軌道業営業費_営業費合計(諸税・減価償却費を除く)_(内修繕費)_%
+      en: 'Railway and tramway business operating expenses: total operating expenses (excluding taxes and depreciation), of which repair costs, %'
+    description:
+      ja: '単位: %'
+      en: 'Unit: %'
   - name: railway_operating_expense_total_excl_tax_depr_power_thousand_yen
-    title: 鉄軌道業営業費_営業費合計(諸税・減価償却費を除く)_(内動力費)_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_営業費合計(諸税・減価償却費を除く)_(内動力費)_千円
+      en: 'Railway and tramway business operating expenses: total operating expenses (excluding taxes and depreciation), of which motive power costs, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_total_excl_tax_depr_power_percent
-    title: 鉄軌道業営業費_営業費合計(諸税・減価償却費を除く)_(内動力費)_%
-    description: '単位: %'
+    title:
+      ja: 鉄軌道業営業費_営業費合計(諸税・減価償却費を除く)_(内動力費)_%
+      en: 'Railway and tramway business operating expenses: total operating expenses (excluding taxes and depreciation), of which motive power costs, %'
+    description:
+      ja: '単位: %'
+      en: 'Unit: %'
   - name: railway_operating_expense_total_excl_tax_depr_total_thousand_yen
-    title: 鉄軌道業営業費_営業費合計(諸税・減価償却費を除く)_計_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_営業費合計(諸税・減価償却費を除く)_計_千円
+      en: 'Railway and tramway business operating expenses: total operating expenses (excluding taxes and depreciation), total, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_total_excl_tax_depr_total_percent
-    title: 鉄軌道業営業費_営業費合計(諸税・減価償却費を除く)_計_%
-    description: '単位: %'
+    title:
+      ja: 鉄軌道業営業費_営業費合計(諸税・減価償却費を除く)_計_%
+      en: 'Railway and tramway business operating expenses: total operating expenses (excluding taxes and depreciation), total, %'
+    description:
+      ja: '単位: %'
+      en: 'Unit: %'
   - name: railway_operating_expense_tax_national_thousand_yen
-    title: 鉄軌道業営業費_諸税_国税_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_諸税_国税_千円
+      en: 'Railway and tramway business operating expenses: taxes, national taxes, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_tax_local_thousand_yen
-    title: 鉄軌道業営業費_諸税_地方税_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_諸税_地方税_千円
+      en: 'Railway and tramway business operating expenses: taxes, local taxes, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_tax_other_thousand_yen
-    title: 鉄軌道業営業費_諸税_その他の諸公課_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_諸税_その他の諸公課_千円
+      en: 'Railway and tramway business operating expenses: taxes, other public charges, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_tax_total_thousand_yen
-    title: 鉄軌道業営業費_諸税_計_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_諸税_計_千円
+      en: 'Railway and tramway business operating expenses: taxes, total, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_depreciation_tangible_assets_thousand_yen
-    title: 鉄軌道業営業費_減価償却費_有形固定資産_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_減価償却費_有形固定資産_千円
+      en: 'Railway and tramway business operating expenses: depreciation, tangible fixed assets, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_depreciation_intangible_assets_thousand_yen
-    title: 鉄軌道業営業費_減価償却費_無形固定資産_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_減価償却費_無形固定資産_千円
+      en: 'Railway and tramway business operating expenses: depreciation, intangible fixed assets, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_depreciation_total_thousand_yen
-    title: 鉄軌道業営業費_減価償却費_計_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_減価償却費_計_千円
+      en: 'Railway and tramway business operating expenses: depreciation, total, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_pre_welfare_income_personnel_thousand_yen
-    title: 鉄軌道業営業費_厚生福利施設収入控除前営業費_人件費_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_厚生福利施設収入控除前営業費_人件費_千円
+      en: 'Railway and tramway business operating expenses: operating expenses before deducting welfare facility revenue, personnel costs, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_pre_welfare_income_personnel_percent
-    title: 鉄軌道業営業費_厚生福利施設収入控除前営業費_人件費_%
-    description: '単位: %'
+    title:
+      ja: 鉄軌道業営業費_厚生福利施設収入控除前営業費_人件費_%
+      en: 'Railway and tramway business operating expenses: operating expenses before deducting welfare facility revenue, personnel costs, %'
+    description:
+      ja: '単位: %'
+      en: 'Unit: %'
   - name: railway_operating_expense_pre_welfare_income_expense_thousand_yen
-    title: 鉄軌道業営業費_厚生福利施設収入控除前営業費_経費_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_厚生福利施設収入控除前営業費_経費_千円
+      en: 'Railway and tramway business operating expenses: operating expenses before deducting welfare facility revenue, other expenses, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_pre_welfare_income_expense_percent
-    title: 鉄軌道業営業費_厚生福利施設収入控除前営業費_経費_%
-    description: '単位: %'
+    title:
+      ja: 鉄軌道業営業費_厚生福利施設収入控除前営業費_経費_%
+      en: 'Railway and tramway business operating expenses: operating expenses before deducting welfare facility revenue, other expenses, %'
+    description:
+      ja: '単位: %'
+      en: 'Unit: %'
   - name: railway_operating_expense_pre_welfare_income_total_thousand_yen
-    title: 鉄軌道業営業費_厚生福利施設収入控除前営業費_計_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_厚生福利施設収入控除前営業費_計_千円
+      en: 'Railway and tramway business operating expenses: operating expenses before deducting welfare facility revenue, total, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_pre_welfare_income_total_percent
-    title: 鉄軌道業営業費_厚生福利施設収入控除前営業費_計_%
-    description: '単位: %'
+    title:
+      ja: 鉄軌道業営業費_厚生福利施設収入控除前営業費_計_%
+      en: 'Railway and tramway business operating expenses: operating expenses before deducting welfare facility revenue, total, %'
+    description:
+      ja: '単位: %'
+      en: 'Unit: %'
   - name: railway_operating_expense_welfare_income_total_thousand_yen
-    title: 鉄軌道業営業費_厚生福利施設収入_計_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_厚生福利施設収入_計_千円
+      en: 'Railway and tramway business operating expenses: welfare facility revenue, total, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expense_net_operating_expense_total_thousand_yen
-    title: 鉄軌道業営業費_差引営業費合計_計_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業営業費_差引営業費合計_計_千円
+      en: 'Railway and tramway business operating expenses: net total operating expenses, total, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_profit_loss_thousand_yen
-    title: 鉄道業営業損益_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄道業営業損益_千円
+      en: 'Railway business operating profit or loss: thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: operating_ratio_pre_depr_percent
-    title: 営業係数_償却前_%
-    description: '単位: %'
+    title:
+      ja: 営業係数_償却前_%
+      en: Operating ratio_before depreciation_%
+    description:
+      ja: '単位: %'
+      en: 'Unit: %'
   - name: operating_ratio_post_depr_percent
-    title: 営業係数_償却後_%
-    description: '単位: %'
+    title:
+      ja: 営業係数_償却後_%
+      en: Operating ratio_after depreciation_%
+    description:
+      ja: '単位: %'
+      en: 'Unit: %'
   - name: railway_fixed_assets_operating_profit_ratio_percent
-    title: 鉄軌道業固定資産営業利益率_%
-    description: '単位: %'
+    title:
+      ja: 鉄軌道業固定資産営業利益率_%
+      en: 'Railway and tramway business: operating profit ratio on fixed assets, %'
+    description:
+      ja: '単位: %'
+      en: 'Unit: %'
   - name: current_depreciation_range_thousand_yen
-    title: 当期減価償却範囲額_千円
-    description: '単位: 千円'
+    title:
+      ja: 当期減価償却範囲額_千円
+      en: Depreciation limit for the period (thousand yen)
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: depreciation_implementation_ratio_percent
-    title: 減価償却実施率_%
-    description: '単位: %'
+    title:
+      ja: 減価償却実施率_%
+      en: Depreciation implementation rate_%
+    description:
+      ja: '単位: %'
+      en: 'Unit: %'
   - name: total_car_km_km
-    title: 延日キロ_キロ
-    description: '単位: キロ'
+    title:
+      ja: 延日キロ_キロ
+      en: 'Total day-kilometers: kilometers'
+    description:
+      ja: '単位: キロ'
+      en: 'Unit: kg'
   - name: operating_revenue_per_car_km_yen
-    title: 1日1キロ営業収益_円/km
-    description: '単位: 円/km'
+    title:
+      ja: 1日1キロ営業収益_円/km
+      en: Operating revenue per km per day_yen/km
+    description:
+      ja: '単位: 円/km'
+      en: 'Unit: yen/km'
   - name: operating_expense_per_car_km_yen
-    title: 1日1キロ営業費_円/km
-    description: '単位: 円/km'
+    title:
+      ja: 1日1キロ営業費_円/km
+      en: Operating expenses per km per day_yen/km
+    description:
+      ja: '単位: 円/km'
+      en: 'Unit: yen/km'
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files

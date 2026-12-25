@@ -20,652 +20,1516 @@ sources:
     url: https://www.geospatial.jp/ckan/dataset/links-soukogyou-2025
 columns:
   - name: fiscal_year
-    title: 年度
+    title:
+      ja: 年度
+      en: Fiscal year
   - name: company_id
-    title: 事業者ID
-    description: '秘匿化: 秘匿化あり。事業者名をもとにID付与'
+    title:
+      ja: 事業者ID
+      en: Operator ID
+    description:
+      ja: '秘匿化: 秘匿化あり。事業者名をもとにID付与'
+      en: 'Anonymization: anonymized. ID assigned based on the business operator name'
   - name: location
-    title: 所在地
-    description: '秘匿化: 秘匿化あり。市町村で秘匿化'
+    title:
+      ja: 所在地
+      en: Location
+    description:
+      ja: '秘匿化: 秘匿化あり。市町村で秘匿化'
+      en: 'Anonymization: anonymized by municipality'
   - name: executive_rank
-    title: 役員_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 役員_ランク
+      en: 'Officers: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: employee_rank
-    title: 従業員_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 従業員_ランク
+      en: 'Employees: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: total_employee_count_rank
-    title: 全体従業員数_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 全体従業員数_ランク
+      en: 'Total number of employees: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: owned_warehouse_buildings_count_rank
-    title: 倉庫保有棟数_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 倉庫保有棟数_ランク
+      en: 'Number of warehouse buildings owned: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: leased_warehouse_buildings_count_rank
-    title: うち、賃借棟数_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: うち、賃借棟数_ランク
+      en: Of which, number of leased buildings_rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: newest_building_age_rank
-    title: 最も新しい築年数_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 最も新しい築年数_ランク
+      en: 'Newest building age: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: oldest_building_age_rank
-    title: 最も古い築年数_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 最も古い築年数_ランク
+      en: 'Oldest building age: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: floor_area_or_capacity_rank
-    title: 面(容)積_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 面(容)積_ランク
+      en: Area (volume)_Rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: rented_storage_capacity_rank
-    title: 左のうち、借庫_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 左のうち、借庫_ランク
+      en: 'Of the left, rented warehouses: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: inbound_volume_rank
-    title: 入庫高_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 入庫高_ランク
+      en: 'Inbound volume: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: outbound_volume_rank
-    title: 出庫高_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 出庫高_ランク
+      en: 'Outbound volume: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: storage_balance_rank
-    title: 保管残高_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 保管残高_ランク
+      en: 'Storage balance: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: utilized_storage_volume_rank
-    title: 使用容積_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 使用容積_ランク
+      en: 'Volume used: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: fulltime_executive_count_rank
-    title: 常勤役員_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 常勤役員_ランク
+      en: 'Full-time officers: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: regular_employee_count_rank
-    title: 常用従業員_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 常用従業員_ランク
+      en: 'Regular employees: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: temporary_employee_count_rank
-    title: 臨時従業員_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 臨時従業員_ランク
+      en: Temporary employees, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: contract_employee_count_rank
-    title: 請負従業員_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 請負従業員_ランク
+      en: Contract workers, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: dispatched_employee_count_rank
-    title: 派遣従業員_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 派遣従業員_ランク
+      en: 'Dispatched employees: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: average_wage_rank
-    title: 平均賃金_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 平均賃金_ランク
+      en: 'Average wage: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: average_age_rank
-    title: 年齢_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 年齢_ランク
+      en: 'Age: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: executive_compensation_thousands_rank
-    title: 役員報酬(単位:千円)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 役員報酬(単位:千円)_ランク
+      en: 'Officer remuneration (unit: thousand yen): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: current_assets_rank
-    title: 流動資産_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 流動資産_ランク
+      en: 'Current assets: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: buildings_assets_rank
-    title: 建物_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 建物_ランク
+      en: 'Buildings: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: structures_assets_rank
-    title: 構築物_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 構築物_ランク
+      en: 'Structures: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: machinery_equipment_assets_rank
-    title: 機械・装置_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 機械・装置_ランク
+      en: 'Machinery and equipment: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: vehicles_transport_equipment_assets_rank
-    title: 車両・運搬具_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 車両・運搬具_ランク
+      en: 'Vehicles and transport equipment: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: tools_fixtures_assets_rank
-    title: 器具・備品_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 器具・備品_ランク
+      en: 'Tools and fixtures: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: land_assets_rank
-    title: 土地_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 土地_ランク
+      en: 'Land: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: construction_in_progress_assets_rank
-    title: 建設仮勘定_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 建設仮勘定_ランク
+      en: 'Construction in progress: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: other_tangible_fixed_assets_rank
-    title: その他有形固定資産_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: その他有形固定資産_ランク
+      en: Other property, plant and equipment_rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: total_tangible_fixed_assets_rank
-    title: 有形固定資産計_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 有形固定資産計_ランク
+      en: 'Total property, plant and equipment: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: total_intangible_assets_rank
-    title: 無形固定資産計_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 無形固定資産計_ランク
+      en: Total intangible fixed assets, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: investments_and_others_rank
-    title: 投資等_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 投資等_ランク
+      en: 'Investments, etc.: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: total_fixed_assets_rank
-    title: 固定資産計_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 固定資産計_ランク
+      en: 'Non-current assets total: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: deferred_assets_rank
-    title: 繰延資産_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 繰延資産_ランク
+      en: Deferred assets, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: total_assets_section_rank
-    title: 資産の部計_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 資産の部計_ランク
+      en: 'Assets section total: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: short_term_loans_rank
-    title: 短期借入金_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 短期借入金_ランク
+      en: Short-term borrowings, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: liability_provisions_rank
-    title: 負債性引当金_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 負債性引当金_ランク
+      en: Liability reserves, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: other_current_liabilities_rank
-    title: その他流動負債_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: その他流動負債_ランク
+      en: Other current liabilities_rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: total_current_liabilities_rank
-    title: 流動負債計_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 流動負債計_ランク
+      en: 'Total current liabilities: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: long_term_loans_rank
-    title: 長期借入金_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 長期借入金_ランク
+      en: 'Long-term borrowings: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: other_noncurrent_liabilities_rank
-    title: その他固定負債_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: その他固定負債_ランク
+      en: Other non-current liabilities_rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: total_noncurrent_liabilities_rank
-    title: 固定負債計_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 固定負債計_ランク
+      en: 'Non-current liabilities total: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: total_liabilities_section_rank
-    title: 負債の部計_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 負債の部計_ランク
+      en: Total liabilities, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: capital_stock_rank
-    title: 資本金_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 資本金_ランク
+      en: 'Share capital: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: company_name
-    title: 企業
+    title:
+      ja: 企業
+      en: Company
     dimension: categorical
   - name: capital_reserve_rank
-    title: 資本準備金_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 資本準備金_ランク
+      en: 'Capital reserve: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: other_capital_surplus_rank
-    title: その他資本剰余金_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: その他資本剰余金_ランク
+      en: Other capital surplus_rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: total_capital_surplus_rank
-    title: 資本剰余金計_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 資本剰余金計_ランク
+      en: 'Total capital surplus: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: earned_surplus_reserve_rank
-    title: 利益準備金_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 利益準備金_ランク
+      en: 'Legal reserve: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: voluntary_reserves_rank
-    title: 任意積立金_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 任意積立金_ランク
+      en: 'Voluntary reserve: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: retained_earnings_rank
-    title: 繰越利益剰余金_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 繰越利益剰余金_ランク
+      en: Retained earnings carried forward, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: total_retained_earnings_rank
-    title: 利益剰余金計_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 利益剰余金計_ランク
+      en: 'Total retained earnings: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: land_revaluation_reserve_rank
-    title: 土地再評価差額金_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 土地再評価差額金_ランク
+      en: 'Land revaluation difference: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: other_securities_revaluation_reserve_rank
-    title: その他有価証券評価差額金_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: その他有価証券評価差額金_ランク
+      en: Valuation difference on available-for-sale securities_rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: treasury_stock_deposit_rank
-    title: 自己株式払込金申込証拠金_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 自己株式払込金申込証拠金_ランク
+      en: Deposits for subscriptions to treasury shares, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: treasury_stock_rank
-    title: 自己株式_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 自己株式_ランク
+      en: Treasury shares, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: share_subscription_rights_rank
-    title: 新株予約権_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 新株予約権_ランク
+      en: 'Share acquisition rights: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: total_net_assets_section_rank
-    title: 純資産の部計_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 純資産の部計_ランク
+      en: Total net assets, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: total_liabilities_and_net_assets_rank
-    title: 負債・純資産の部計_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 負債・純資産の部計_ランク
+      en: Total liabilities and net assets, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: warehousing_revenue_rank
-    title: 倉庫業収益_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 倉庫業収益_ランク
+      en: 'Warehousing revenue: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: other_warehousing_revenue_rank
-    title: その他倉庫業収益_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: その他倉庫業収益_ランク
+      en: Other warehousing revenue_rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: total_warehousing_revenue_rank
-    title: 倉庫業収益計_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 倉庫業収益計_ランク
+      en: 'Total warehousing revenue: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: warehousing_expenses_rank
-    title: 倉庫業費用_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 倉庫業費用_ランク
+      en: 'Warehousing expenses: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: other_warehousing_expenses_rank
-    title: その他倉庫業費用_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: その他倉庫業費用_ランク
+      en: Other warehousing expenses_rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: total_warehousing_expenses_rank
-    title: 倉庫業費用計_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 倉庫業費用計_ランク
+      en: 'Total warehousing expenses: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: warehousing_profit_loss_rank
-    title: 倉庫業損益_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 倉庫業損益_ランク
+      en: 'Warehousing profit and loss: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: port_transport_business_revenue_rank
-    title: 港湾運送事業_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 港湾運送事業_ランク
+      en: Port transport business, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: motor_transport_business_revenue_rank
-    title: 自動車運送業_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 自動車運送業_ランク
+      en: Motor transport business, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: forwarding_business_revenue_rank
-    title: 利用運送事業_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 利用運送事業_ランク
+      en: 'Consigned transport business: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: real_estate_rental_revenue_rank
-    title: 不動産賃貸業収益_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 不動産賃貸業収益_ランク
+      en: Real estate leasing revenue_rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: warehouse_rental_revenue_rank
-    title: 左のうち、倉庫賃貸事業収益_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 左のうち、倉庫賃貸事業収益_ランク
+      en: 'Of the left, warehousing rental business revenue: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: other_business_revenue_rank
-    title: その他事業収益_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: その他事業収益_ランク
+      en: Other business revenue_rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: total_auxiliary_business_revenue_rank
-    title: 兼営事業収益計_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 兼営事業収益計_ランク
+      en: 'Total revenue from concurrent businesses: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: auxiliary_business_expenses_rank
-    title: 兼営事業費用_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 兼営事業費用_ランク
+      en: 'Expenses of concurrent businesses: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: auxiliary_rent_expenses_rank
-    title: 左のうち、賃借料_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 左のうち、賃借料_ランク
+      en: 'Of the left, rent: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: auxiliary_business_profit_loss_rank
-    title: 兼営事業損益_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 兼営事業損益_ランク
+      en: 'Profit and loss from concurrent businesses: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: operating_revenue_rank
-    title: 営業収益_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 営業収益_ランク
+      en: 'Operating revenue: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: operating_expenses_rank
-    title: 営業費用_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 営業費用_ランク
+      en: 'Operating expenses: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: operating_profit_rank
-    title: 営業利益_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 営業利益_ランク
+      en: 'Operating profit: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: non_operating_revenue_rank
-    title: 営業外収益_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 営業外収益_ランク
+      en: 'Non-operating income: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: interest_income_rank
-    title: 左のうち、受取利息_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 左のうち、受取利息_ランク
+      en: 'Of the left, interest received: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: non_operating_expenses_rank
-    title: 営業外費用_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 営業外費用_ランク
+      en: 'Non-operating expenses: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: financial_expenses_rank
-    title: 左のうち、金融費用_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 左のうち、金融費用_ランク
+      en: 'Of the left, financial expenses: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: ordinary_profit_loss_rank
-    title: 経常損益_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 経常損益_ランク
+      en: Ordinary profit or loss, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: extraordinary_gain_rank
-    title: 特別利益_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 特別利益_ランク
+      en: Extraordinary income, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: extraordinary_loss_rank
-    title: 特別損失_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 特別損失_ランク
+      en: Extraordinary losses, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: profit_before_income_taxes_rank
-    title: 税引前当期損益_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 税引前当期損益_ランク
+      en: Profit or loss before tax, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: corporate_and_other_taxes_rank
-    title: 法人税、住民税及び事業税_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 法人税、住民税及び事業税_ランク
+      en: 'Corporate, inhabitant and enterprise taxes: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: income_tax_adjustments_rank
-    title: 法人税等調整額_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 法人税等調整額_ランク
+      en: 'Income taxes deferred: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: profit_after_taxes_rank
-    title: 税引後当期損益_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 税引後当期損益_ランク
+      en: Profit or loss after tax, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: storage_operating_revenue_rank
-    title: 営業収益(保管)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 営業収益(保管)_ランク
+      en: 'Operating revenue (storage): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: storage_redelivery_revenue_rank
-    title: 保管収益のうち、再寄託収益_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 保管収益のうち、再寄託収益_ランク
+      en: 'Storage revenue, of which redeposit revenue: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: storage_distribution_processing_revenue_rank
-    title: 保管収益のうち、流通加工収益_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 保管収益のうち、流通加工収益_ランク
+      en: 'Storage revenue, of which distribution processing revenue: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: storage_trunk_room_revenue_rank
-    title: 保管収益のうち、トランクルーム収益_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 保管収益のうち、トランクルーム収益_ランク
+      en: 'Storage revenue, of which trunk room revenue: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: storage_non_operating_revenue_rank
-    title: 営業外収益(保管)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 営業外収益(保管)_ランク
+      en: 'Non-operating income (storage): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: storage_ordinary_revenue_rank
-    title: 経常収益(保管)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 経常収益(保管)_ランク
+      en: Ordinary revenue (storage), rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: storage_labor_expenses_rank
-    title: 人件費(保管)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 人件費(保管)_ランク
+      en: 'Personnel expenses (storage): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: storage_contract_expenses_rank
-    title: 請負費用(保管)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 請負費用(保管)_ランク
+      en: Subcontracting expenses (storage), rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: storage_dispatch_expenses_rank
-    title: 派遣費用(保管)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 派遣費用(保管)_ランク
+      en: 'Dispatch costs (storage): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: storage_power_expenses_rank
-    title: 動力費(保管)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 動力費(保管)_ランク
+      en: 'Power costs (storage): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: storage_material_expenses_rank
-    title: 材料費(保管)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 材料費(保管)_ランク
+      en: 'Material costs (storage): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: storage_depreciation_expenses_rank
-    title: 減価償却費(保管)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 減価償却費(保管)_ランク
+      en: Depreciation expense (storage), rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: storage_repair_expenses_rank
-    title: 修繕費(保管)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 修繕費(保管)_ランク
+      en: 'Repair costs (storage): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: storage_building_insurance_expenses_rank
-    title: 建物保険料(保管)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 建物保険料(保管)_ランク
+      en: 'Building insurance premiums (storage): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: storage_cargo_insurance_expenses_rank
-    title: 貨物保険料(保管)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 貨物保険料(保管)_ランク
+      en: Cargo insurance premiums (storage), rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: storage_rent_expenses_rank
-    title: 賃借料(保管)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 賃借料(保管)_ランク
+      en: 'Rent (storage): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: storage_rented_warehouse_fee_rank
-    title: 左のうち、借庫料(保管)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 左のうち、借庫料(保管)_ランク
+      en: 'Of the left, rented warehouse fees (storage): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: storage_redelivery_expenses_rank
-    title: 再寄託費用(保管)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 再寄託費用(保管)_ランク
+      en: 'Redeposit expenses (storage): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: storage_taxes_and_dues_rank
-    title: 租税公課(保管)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 租税公課(保管)_ランク
+      en: Taxes and dues (storage), rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: storage_other_expenses_rank
-    title: その他経費(保管)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: その他経費(保管)_ランク
+      en: Other costs (storage)_rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: storage_total_cost_rank
-    title: 計(保管)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 計(保管)_ランク
+      en: Total (storage), rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: storage_distribution_processing_cost_rank
-    title: 保管業務計のうち、流通加工費_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 保管業務計のうち、流通加工費_ランク
+      en: 'Total storage operations, of which distribution processing expenses: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: general_storage_labor_expenses_rank
-    title: 人件費(一般保管)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 人件費(一般保管)_ランク
+      en: 'Personnel expenses (general storage): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: general_storage_depreciation_expenses_rank
-    title: 減価償却費(一般保管)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 減価償却費(一般保管)_ランク
+      en: Depreciation expense (general storage), rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: general_storage_repair_expenses_rank
-    title: 修繕費(一般保管)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 修繕費(一般保管)_ランク
+      en: 'Repair costs (general storage): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: general_storage_rent_expenses_rank
-    title: 賃借料(一般保管)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 賃借料(一般保管)_ランク
+      en: 'Rent (general storage): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: general_storage_taxes_and_dues_rank
-    title: 租税公課(一般保管)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 租税公課(一般保管)_ランク
+      en: Taxes and dues (general storage), rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: general_storage_other_expenses_rank
-    title: その他経費(一般保管)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: その他経費(一般保管)_ランク
+      en: Other costs (general storage)_rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: storage_operating_expenses_rank
-    title: 営業費用(保管)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 営業費用(保管)_ランク
+      en: 'Operating expenses (storage): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: storage_non_operating_expenses_rank
-    title: 営業外費用(保管)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 営業外費用(保管)_ランク
+      en: 'Non-operating expenses (storage): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: storage_financial_expenses_rank
-    title: 左のうち、金融費用(保管)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 左のうち、金融費用(保管)_ランク
+      en: 'Of the left, financial expenses (storage): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: storage_ordinary_expenses_rank
-    title: 経常費用(保管)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 経常費用(保管)_ランク
+      en: Ordinary expenses (storage), rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: operating_profit_loss_rank
-    title: 営業損益_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 営業損益_ランク
+      en: 'Operating profit and loss: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: operating_balance_ratio_rank
-    title: 営業収支率_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 営業収支率_ランク
+      en: 'Operating income-expense ratio: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: storage_ordinary_profit_loss_rank
-    title: 経常損益(保管)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 経常損益(保管)_ランク
+      en: Ordinary profit or loss (storage), rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: ordinary_balance_ratio_rank
-    title: 経常収支率_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 経常収支率_ランク
+      en: Ordinary income to expenditure ratio, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: handling_operating_revenue_rank
-    title: 営業収益(荷役)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 営業収益(荷役)_ランク
+      en: 'Operating revenue (cargo handling): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: handling_redelivery_revenue_rank
-    title: 荷役収益中、再寄託収益_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 荷役収益中、再寄託収益_ランク
+      en: Redeposit revenue within cargo handling revenue, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: handling_distribution_processing_revenue_rank
-    title: 荷役収益中、流通加工収益_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 荷役収益中、流通加工収益_ランク
+      en: Distribution processing revenue within cargo handling revenue, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: handling_trunk_room_revenue_rank
-    title: 荷役収益中、トランクルーム収益_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 荷役収益中、トランクルーム収益_ランク
+      en: Trunk room revenue within cargo handling revenue, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: handling_non_operating_revenue_rank
-    title: 営業外収益(荷役)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 営業外収益(荷役)_ランク
+      en: 'Non-operating income (cargo handling): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: handling_ordinary_revenue_rank
-    title: 経常収益(荷役)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 経常収益(荷役)_ランク
+      en: Ordinary revenue (cargo handling), rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: handling_labor_expenses_rank
-    title: 人件費(荷役)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 人件費(荷役)_ランク
+      en: 'Personnel expenses (cargo handling): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: handling_contract_expenses_rank
-    title: 請負費用(荷役)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 請負費用(荷役)_ランク
+      en: Subcontracting expenses (cargo handling), rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: handling_dispatch_expenses_rank
-    title: 派遣費用(荷役)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 派遣費用(荷役)_ランク
+      en: 'Dispatch costs (cargo handling): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: handling_power_expenses_rank
-    title: 動力費(荷役)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 動力費(荷役)_ランク
+      en: 'Power costs (cargo handling): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: handling_material_expenses_rank
-    title: 材料費(荷役)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 材料費(荷役)_ランク
+      en: 'Material costs (cargo handling): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: handling_depreciation_expenses_rank
-    title: 減価償却費(荷役)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 減価償却費(荷役)_ランク
+      en: Depreciation expense (cargo handling), rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: handling_repair_expenses_rank
-    title: 修繕費(荷役)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 修繕費(荷役)_ランク
+      en: 'Repair costs (cargo handling): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: handling_building_insurance_expenses_rank
-    title: 建物保険料(荷役)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 建物保険料(荷役)_ランク
+      en: 'Building insurance premiums (cargo handling): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: handling_rent_expenses_rank
-    title: 賃借料(荷役)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 賃借料(荷役)_ランク
+      en: 'Rent (cargo handling): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: handling_redelivery_expenses_rank
-    title: 再寄託費用(荷役)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 再寄託費用(荷役)_ランク
+      en: 'Redeposit expenses (cargo handling): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: handling_taxes_and_dues_rank
-    title: 租税公課(荷役)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 租税公課(荷役)_ランク
+      en: Taxes and dues (cargo handling), rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: handling_other_expenses_rank
-    title: その他経費(荷役)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: その他経費(荷役)_ランク
+      en: Other costs (cargo handling)_rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: handling_total_cost_rank
-    title: 計(荷役)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 計(荷役)_ランク
+      en: Total (cargo handling), rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: handling_distribution_processing_cost_rank
-    title: 荷役業務計のうち、流通加工費_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 荷役業務計のうち、流通加工費_ランク
+      en: Distribution processing expenses within total cargo handling operations, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: general_handling_labor_expenses_rank
-    title: 人件費(一般・荷役)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 人件費(一般・荷役)_ランク
+      en: 'Personnel expenses (general and cargo handling): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: general_handling_depreciation_expenses_rank
-    title: 減価償却費(一般・荷役)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 減価償却費(一般・荷役)_ランク
+      en: Depreciation expense (general, cargo handling), rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: general_handling_repair_expenses_rank
-    title: 修繕費(一般・荷役)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 修繕費(一般・荷役)_ランク
+      en: 'Repair costs (general and cargo handling): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: general_handling_rent_expenses_rank
-    title: 賃借料(一般・荷役)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 賃借料(一般・荷役)_ランク
+      en: 'Rent (general, cargo handling): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: general_handling_taxes_and_dues_rank
-    title: 租税公課(一般・荷役)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 租税公課(一般・荷役)_ランク
+      en: Taxes and dues (general, cargo handling), rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: general_handling_other_expenses_rank
-    title: その他経費(一般・荷役)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: その他経費(一般・荷役)_ランク
+      en: Other costs (general and cargo handling)_rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: general_total_cost_rank
-    title: 計(一般)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 計(一般)_ランク
+      en: Total (general), rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: handling_operating_expenses_rank
-    title: 営業費用(荷役)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 営業費用(荷役)_ランク
+      en: 'Operating expenses (cargo handling): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: handling_non_operating_expenses_rank
-    title: 営業外費用(荷役)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 営業外費用(荷役)_ランク
+      en: 'Non-operating expenses (cargo handling): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: handling_financial_expenses_rank
-    title: 左のうち、金融費用(荷役)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 左のうち、金融費用(荷役)_ランク
+      en: 'Of the left, financial expenses (cargo handling): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: handling_ordinary_expenses_rank
-    title: 経常費用(荷役)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 経常費用(荷役)_ランク
+      en: Ordinary expenses (cargo handling), rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: handling_ordinary_profit_loss_rank
-    title: 経常損益(荷役)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 経常損益(荷役)_ランク
+      en: Ordinary profit or loss (cargo handling), rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: processing_operating_revenue_rank
-    title: 営業収益(流通加工)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 営業収益(流通加工)_ランク
+      en: 'Operating revenue (distribution processing): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: processing_revenue_rank
-    title: 左のうち、流通加工収益_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 左のうち、流通加工収益_ランク
+      en: 'Of the left, distribution processing revenue: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: processing_operating_expenses_rank
-    title: 営業費用(流通加工)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 営業費用(流通加工)_ランク
+      en: 'Operating expenses (distribution processing): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: processing_cost_rank
-    title: 左のうち、流通加工費_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 左のうち、流通加工費_ランク
+      en: 'Of the left, distribution processing costs: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: overall_total_rank
-    title: 計_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 計_ランク
+      en: Total, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: breakdown_subtotal_rank
-    title: 内訳計_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 内訳計_ランク
+      en: 'Breakdown total: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: total_operating_revenue_rank
-    title: 全営業収益_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 全営業収益_ランク
+      en: 'Total operating revenue: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: total_processing_revenue_rank
-    title: 全流通加工収益_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 全流通加工収益_ランク
+      en: 'Total distribution processing revenue: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: total_operating_expenses_rank
-    title: 全営業費用_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 全営業費用_ランク
+      en: 'Total operating expenses: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: total_processing_cost_rank
-    title: 全流通加工費_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 全流通加工費_ランク
+      en: 'Total distribution processing expenses: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: total_processing_total_rank
-    title: 全流通加工計_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 全流通加工計_ランク
+      en: 'Total distribution processing: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: tangible_buildings_rank
-    title: 建物(有形)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 建物(有形)_ランク
+      en: 'Buildings (tangible): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: tangible_structures_rank
-    title: 構築物(有形)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 構築物(有形)_ランク
+      en: 'Structures (tangible): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: tangible_machinery_equipment_rank
-    title: 機械・装置(有形)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 機械・装置(有形)_ランク
+      en: 'Machinery and equipment (tangible): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: tangible_vehicles_transport_equipment_rank
-    title: 車両・運搬具(有形)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 車両・運搬具(有形)_ランク
+      en: 'Vehicles and transport equipment (tangible): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: tangible_tools_fixtures_rank
-    title: 器具・備品(有形)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 器具・備品(有形)_ランク
+      en: 'Tools and fixtures (tangible): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: tangible_land_rank
-    title: 土地(有形)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 土地(有形)_ランク
+      en: 'Land (tangible): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: other_misc_rank
-    title: その他_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: その他_ランク
+      en: Other_rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: warehousing_tangible_fixed_assets_rank
-    title: 倉庫業有形固定資産_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 倉庫業有形固定資産_ランク
+      en: 'Warehousing property, plant and equipment: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: dividend_payout_ratio_rank
-    title: 配当率_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 配当率_ランク
+      en: 'Dividend rate: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: warehousing_tangible_assets_share_rank
-    title: 有形固定資産に占める倉庫業有形固定資産の割合_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 有形固定資産に占める倉庫業有形固定資産の割合_ランク
+      en: 'Share of warehousing business property, plant and equipment in property, plant and equipment: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: equity_ratio_rank
-    title: 自己資本比率_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 自己資本比率_ランク
+      en: Equity ratio, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: current_ratio_rank
-    title: 流動比率_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 流動比率_ランク
+      en: 'Current ratio: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: debt_ratio_rank
-    title: 負債比率_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 負債比率_ランク
+      en: Debt ratio, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: current_liabilities_ratio_rank
-    title: 流動負債比率_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 流動負債比率_ランク
+      en: 'Current liabilities ratio: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: fixed_asset_ratio_rank
-    title: 固定比率_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 固定比率_ランク
+      en: 'Fixed ratio: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: fixed_long_term_matching_ratio_rank
-    title: 固定長期適合率_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 固定長期適合率_ランク
+      en: 'Fixed long-term conformity ratio: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: sales_operating_profit_margin_rank
-    title: 売上高営業利益率_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 売上高営業利益率_ランク
+      en: 'Operating margin on sales: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: sales_ordinary_profit_margin_rank
-    title: 売上高経常利益率_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 売上高経常利益率_ランク
+      en: 'Ordinary profit margin on sales: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: sales_net_profit_margin_rank
-    title: 売上高純利益率_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 売上高純利益率_ランク
+      en: 'Net profit margin: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: return_on_total_assets_ordinary_rank
-    title: 総資本経常利益率_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 総資本経常利益率_ランク
+      en: Ordinary profit to total capital ratio, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: return_on_equity_ordinary_rank
-    title: 自己資本経常利益率_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 自己資本経常利益率_ランク
+      en: Ordinary profit to equity ratio, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: return_on_paid_in_capital_rank
-    title: 支払資本経常利益率_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 支払資本経常利益率_ランク
+      en: 'Ordinary profit ratio to paid-in capital: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: total_asset_turnover_rank
-    title: 総資本回転率_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 総資本回転率_ランク
+      en: Total capital turnover, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: equity_turnover_rank
-    title: 自己資本回転率_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 自己資本回転率_ランク
+      en: Equity turnover, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: paid_in_capital_turnover_rank
-    title: 払込資本回転率_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 払込資本回転率_ランク
+      en: 'Paid-in capital turnover: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: working_capital_turnover_rank
-    title: 流動資本回転率_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 流動資本回転率_ランク
+      en: 'Current capital turnover: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: fixed_capital_turnover_rank
-    title: 固定資本回転率_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 固定資本回転率_ランク
+      en: 'Fixed capital turnover: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: tangible_fixed_asset_turnover_rank
-    title: 有形固定資産回転率_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 有形固定資産回転率_ランク
+      en: 'Property, plant and equipment turnover: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: warehousing_tangible_asset_turnover_rank
-    title: 倉庫業有形固定資産回転率_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 倉庫業有形固定資産回転率_ランク
+      en: 'Warehousing property, plant and equipment turnover: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: warehousing_sales_operating_profit_margin_rank
-    title: 倉庫業売上高営業利益率_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 倉庫業売上高営業利益率_ランク
+      en: 'Warehousing operating margin on sales: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: labor_cost_to_warehousing_sales_ratio_rank
-    title: 人件費対倉庫業売上高比率_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 人件費対倉庫業売上高比率_ランク
+      en: 'Ratio of personnel expenses to warehousing sales: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: depreciation_to_warehousing_sales_ratio_rank
-    title: 減価償却費対倉庫業売上高比率_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 減価償却費対倉庫業売上高比率_ランク
+      en: Ratio of depreciation expense to warehousing sales, rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: taxes_and_dues_to_warehousing_sales_ratio_rank
-    title: 公租公課対倉庫業売上高比率_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 公租公課対倉庫業売上高比率_ランク
+      en: 'Ratio of taxes and public dues to warehousing sales: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: financial_cost_to_warehousing_sales_ratio_rank
-    title: 金融費用対倉庫業売上高比率_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 金融費用対倉庫業売上高比率_ランク
+      en: 'Ratio of financial expenses to warehousing sales: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: added_value_amount_rank
-    title: 付加価値額_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 付加価値額_ランク
+      en: 'Value added amount: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: added_value_ratio_rank
-    title: 付加価値率_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 付加価値率_ランク
+      en: 'Value-added ratio: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: warehousing_revenue_per_employee_rank
-    title: 従業員1人当り倉庫業収益_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 従業員1人当り倉庫業収益_ランク
+      en: 'Warehousing business revenue per 1 employee: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: warehousing_expenses_per_employee_rank
-    title: 従業員1人当り倉庫業費用_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 従業員1人当り倉庫業費用_ランク
+      en: 'Warehousing business expenses per 1 employee: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: labor_cost_per_employee_incl_subcontract_rank
-    title: 従業員1人当り人件費 (下請含む)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 従業員1人当り人件費 (下請含む)_ランク
+      en: 'Personnel cost per 1 employee (including subcontracting): rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: labor_productivity_rank
-    title: 労働生産性_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 労働生産性_ランク
+      en: 'Labor productivity: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: capital_equipment_per_employee_rank
-    title: 労働装備額_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 労働装備額_ランク
+      en: 'Capital equipment per worker: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: capital_productivity_rank
-    title: 設備投資効率(資本生産性)_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 設備投資効率(資本生産性)_ランク
+      en: Capital investment efficiency (capital productivity), rank
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: labor_distribution_ratio_rank
-    title: 労働分配率_ランク
-    description: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+    title:
+      ja: 労働分配率_ランク
+      en: 'Labor share: rank'
+    description:
+      ja: '秘匿化: 秘匿化あり。※ランク化(10段階の階層化)による秘匿化 (各階層のデータ数が全データ数に対して約10%となるように階層化)'
+      en: 'Anonymization: anonymized. ※anonymized by ranking (10-level stratification) (stratified so that the number of data in each tier is about 10% of all data)'
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files

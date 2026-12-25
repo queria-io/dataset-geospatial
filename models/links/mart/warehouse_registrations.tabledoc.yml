@@ -18,215 +18,459 @@ description:
 sources: [links-soukogyou-2024]
 columns:
   - name: business_operator_id
-    title: 事業者ID
+    title:
+      ja: 事業者ID
+      en: Operator ID
   - name: office_id
-    title: 営業所ID
+    title:
+      ja: 営業所ID
+      en: Business office ID
   - name: warehouse_id
-    title: 倉庫ID
+    title:
+      ja: 倉庫ID
+      en: Warehouse ID
   - name: latitude
-    title: 倉庫所在地_緯度
-    description: '単位: 度。秘匿化: 市区町村名とあわせて市区町村の代表地点の緯度経度を付与'
+    title:
+      ja: 倉庫所在地_緯度
+      en: 'Warehouse location: latitude'
+    description:
+      ja: '単位: 度。秘匿化: 市区町村名とあわせて市区町村の代表地点の緯度経度を付与'
+      en: 'Unit: degrees. Suppression: latitude and longitude of the municipality''s representative point are assigned together with the municipality name'
   - name: longitude
-    title: 倉庫所在地_経度
-    description: '単位: 度。秘匿化: 市区町村名とあわせて市区町村の代表地点の緯度経度を付与'
+    title:
+      ja: 倉庫所在地_経度
+      en: 'Warehouse location: longitude'
+    description:
+      ja: '単位: 度。秘匿化: 市区町村名とあわせて市区町村の代表地点の緯度経度を付与'
+      en: 'Unit: degrees. Suppression: latitude and longitude of the municipality''s representative point are assigned together with the municipality name'
   - name: warehouse_type
-    title: 倉庫の種類
+    title:
+      ja: 倉庫の種類
+      en: Warehouse type
   - name: type_of_stored_goods
-    title: 保管物品の種類
+    title:
+      ja: 保管物品の種類
+      en: Type of goods stored
     dimension: categorical
   - name: main_structure
-    title: 主要構造
+    title:
+      ja: 主要構造
+      en: Main structure
   - name: construction_date_or_planned_completion_date
-    title: 建築年月日又は建築完了予定年月日
+    title:
+      ja: 建築年月日又は建築完了予定年月日
+      en: Construction date or scheduled completion date
   - name: building_completion_date_bracket
-    title: 建築年月日又は建築完了予定年月日の年_区分
+    title:
+      ja: 建築年月日又は建築完了予定年月日の年_区分
+      en: Category of year of construction date or scheduled completion date
   - name: land_and_warehouse_usage_rights_land
-    title: 土地の権利(所有又は貸借)
+    title:
+      ja: 土地の権利(所有又は貸借)
+      en: Land rights (owned or leased)
   - name: land_and_warehouse_usage_rights_building
-    title: 建物の権利(所有又は貸借)
+    title:
+      ja: 建物の権利(所有又は貸借)
+      en: Building rights (owned or leased)
   - name: floor1_scale_area
-    title: 1階の規模_面積
-    description: '単位: m2'
+    title:
+      ja: 1階の規模_面積
+      en: Size of 1st floor_area
+    description:
+      ja: '単位: m2'
+      en: 'Unit: m2'
   - name: floor1_scale_eaves_height_floor_height_or_ceiling_height
-    title: 1階の規模_軒高、階高又は天井高
-    description: '単位: m'
+    title:
+      ja: 1階の規模_軒高、階高又は天井高
+      en: Size of 1st floor_eaves height, floor height or ceiling height
+    description:
+      ja: '単位: m'
+      en: 'Unit: m'
   - name: floor1_scale_volume
-    title: 1階の規模_容積
-    description: '単位: m3'
+    title:
+      ja: 1階の規模_容積
+      en: Size of 1st floor_volume
+    description:
+      ja: '単位: m3'
+      en: 'Unit: m3'
   - name: floor2_scale_area
-    title: 2階の規模_面積
-    description: '単位: m2'
+    title:
+      ja: 2階の規模_面積
+      en: Size of 2nd floor_area
+    description:
+      ja: '単位: m2'
+      en: 'Unit: m2'
   - name: floor2_scale_eaves_height_floor_height_or_ceiling_height
-    title: 2階の規模_軒高、階高又は天井高
-    description: '単位: m'
+    title:
+      ja: 2階の規模_軒高、階高又は天井高
+      en: Size of 2nd floor_eaves height, floor height or ceiling height
+    description:
+      ja: '単位: m'
+      en: 'Unit: m'
   - name: floor2_scale_volume
-    title: 2階の規模_容積
-    description: '単位: m3'
+    title:
+      ja: 2階の規模_容積
+      en: Size of 2nd floor_volume
+    description:
+      ja: '単位: m3'
+      en: 'Unit: m3'
   - name: floor3_scale_area
-    title: 3階の規模_面積
-    description: '単位: m2'
+    title:
+      ja: 3階の規模_面積
+      en: Size of 3rd floor_area
+    description:
+      ja: '単位: m2'
+      en: 'Unit: m2'
   - name: floor3_scale_eaves_height_floor_height_or_ceiling_height
-    title: 3階の規模_軒高、階高又は天井高
-    description: '単位: m'
+    title:
+      ja: 3階の規模_軒高、階高又は天井高
+      en: Size of 3rd floor_eaves height, floor height or ceiling height
+    description:
+      ja: '単位: m'
+      en: 'Unit: m'
   - name: floor3_scale_volume
-    title: 3階の規模_容積
-    description: '単位: m3'
+    title:
+      ja: 3階の規模_容積
+      en: Size of 3rd floor_volume
+    description:
+      ja: '単位: m3'
+      en: 'Unit: m3'
   - name: floor4_scale_area
-    title: 4階の規模_面積
-    description: '単位: m2'
+    title:
+      ja: 4階の規模_面積
+      en: Size of 4th floor_area
+    description:
+      ja: '単位: m2'
+      en: 'Unit: m2'
   - name: floor4_scale_eaves_height_floor_height_or_ceiling_height
-    title: 4階の規模_軒高、階高又は天井高
-    description: '単位: m'
+    title:
+      ja: 4階の規模_軒高、階高又は天井高
+      en: Size of 4th floor_eaves height, floor height or ceiling height
+    description:
+      ja: '単位: m'
+      en: 'Unit: m'
   - name: floor4_scale_volume
-    title: 4階の規模_容積
-    description: '単位: m3'
+    title:
+      ja: 4階の規模_容積
+      en: Size of 4th floor_volume
+    description:
+      ja: '単位: m3'
+      en: 'Unit: m3'
   - name: floor5_scale_area
-    title: 5階の規模_面積
-    description: '単位: m2'
+    title:
+      ja: 5階の規模_面積
+      en: Size of 5th floor_area
+    description:
+      ja: '単位: m2'
+      en: 'Unit: m2'
   - name: floor5_scale_eaves_height_floor_height_or_ceiling_height
-    title: 5階の規模_軒高、階高又は天井高
-    description: '単位: m'
+    title:
+      ja: 5階の規模_軒高、階高又は天井高
+      en: Size of 5th floor_eaves height, floor height or ceiling height
+    description:
+      ja: '単位: m'
+      en: 'Unit: m'
   - name: floor5_scale_volume
-    title: 5階の規模_容積
-    description: '単位: m3'
+    title:
+      ja: 5階の規模_容積
+      en: Size of 5th floor_volume
+    description:
+      ja: '単位: m3'
+      en: 'Unit: m3'
   - name: floor6_scale_area
-    title: 6階の規模_面積
-    description: '単位: m2'
+    title:
+      ja: 6階の規模_面積
+      en: Size of 6th floor_area
+    description:
+      ja: '単位: m2'
+      en: 'Unit: m2'
   - name: floor6_scale_eaves_height_floor_height_or_ceiling_height
-    title: 6階の規模_軒高、階高又は天井高
-    description: '単位: m'
+    title:
+      ja: 6階の規模_軒高、階高又は天井高
+      en: Size of 6th floor_eaves height, floor height or ceiling height
+    description:
+      ja: '単位: m'
+      en: 'Unit: m'
   - name: floor6_scale_volume
-    title: 6階の規模_容積
-    description: '単位: m3'
+    title:
+      ja: 6階の規模_容積
+      en: Size of 6th floor_volume
+    description:
+      ja: '単位: m3'
+      en: 'Unit: m3'
   - name: total_area
-    title: 合計_面積
-    description: '単位: m2'
+    title:
+      ja: 合計_面積
+      en: 'Total: area'
+    description:
+      ja: '単位: m2'
+      en: 'Unit: m2'
   - name: structure_details_frame_post
-    title: 構造の詳細_骨組み_軸組み
+    title:
+      ja: 構造の詳細_骨組み_軸組み
+      en: 'Structure details: framework: wall framing'
   - name: structure_details_frame_floor_frame
-    title: 構造の詳細_骨組み_床組み
+    title:
+      ja: 構造の詳細_骨組み_床組み
+      en: 'Structure details: framework: floor framing'
   - name: structure_details_wall_external_wall
-    title: 構造の詳細_壁_外壁
+    title:
+      ja: 構造の詳細_壁_外壁
+      en: 'Structure details: walls: exterior walls'
   - name: structure_details_wall_partition_wall
-    title: 構造の詳細_壁_間仕切り壁
+    title:
+      ja: 構造の詳細_壁_間仕切り壁
+      en: 'Structure details: walls: partition walls'
   - name: structure_details_wall_firewall
-    title: 構造の詳細_壁_防火壁
+    title:
+      ja: 構造の詳細_壁_防火壁
+      en: 'Structure details: walls: fire walls'
   - name: structure_details_roof
-    title: 構造の詳細_屋根
+    title:
+      ja: 構造の詳細_屋根
+      en: 'Structure details: roof'
   - name: structure_details_ceiling
-    title: 構造の詳細_天井
+    title:
+      ja: 構造の詳細_天井
+      en: 'Structure details: ceiling'
   - name: structure_details_floor
-    title: 構造の詳細_床
+    title:
+      ja: 構造の詳細_床
+      en: 'Structure details: floor'
   - name: structure_details_window_side_window
-    title: 構造の詳細_窓_側窓
+    title:
+      ja: 構造の詳細_窓_側窓
+      en: 'Structure details: windows: side windows'
   - name: structure_details_window_skylight
-    title: 構造の詳細_窓_天窓
+    title:
+      ja: 構造の詳細_窓_天窓
+      en: 'Structure details: windows: skylights'
   - name: structure_details_entrance_entrance_in_external_wall
-    title: 構造の詳細_出入口_外壁にある出入口
+    title:
+      ja: 構造の詳細_出入口_外壁にある出入口
+      en: 'Structure details: entrances: entrances in exterior walls'
   - name: structure_details_entrance_entrance_in_partition_wall
-    title: 構造の詳細_出入口_間仕切り壁にある出入口
+    title:
+      ja: 構造の詳細_出入口_間仕切り壁にある出入口
+      en: 'Structure details: entrances: entrances in partition walls'
   - name: structure_details_entrance_entrance_in_firewall
-    title: 構造の詳細_出入口_防火壁にある出入口
+    title:
+      ja: 構造の詳細_出入口_防火壁にある出入口
+      en: 'Structure details: entrances: entrances in fire walls'
   - name: ancillary_equipment_rat_proof_equipment
-    title: 附属設備_防そ設備
+    title:
+      ja: 附属設備_防そ設備
+      en: 'Ancillary equipment: rodent-proofing equipment'
   - name: ancillary_equipment_heat_shield_device
-    title: 附属設備_遮熱装置
+    title:
+      ja: 附属設備_遮熱装置
+      en: 'Ancillary equipment: heat shielding device'
   - name: ancillary_equipment_other_equipment
-    title: 附属設備_その他の設備
+    title:
+      ja: 附属設備_その他の設備
+      en: 'Ancillary equipment: other equipment'
   - name: other
-    title: その他
+    title:
+      ja: その他
+      en: Other
   - name: cooling_method
-    title: 冷却方式
+    title:
+      ja: 冷却方式
+      en: Cooling method
   - name: evaporation_method
-    title: 蒸発方式
+    title:
+      ja: 蒸発方式
+      en: Vaporization method
   - name: refrigeration_capacity_kw
-    title: 冷凍能力(KW)
-    description: '単位: KW'
+    title:
+      ja: 冷凍能力(KW)
+      en: Refrigeration capacity (KW)
+    description:
+      ja: '単位: KW'
+      en: 'Unit: KW'
   - name: type_of_refrigerant_used
-    title: 使用する冷媒の種類
+    title:
+      ja: 使用する冷媒の種類
+      en: Type of refrigerant used
   - name: compressor_type
-    title: 圧縮機_型式
+    title:
+      ja: 圧縮機_型式
+      en: Compressor_model
   - name: compressor_motor_kw
-    title: 圧縮機_電動機(キロワット)
-    description: '単位: KW'
+    title:
+      ja: 圧縮機_電動機(キロワット)
+      en: Compressor_electric motor (kilowatts)
+    description:
+      ja: '単位: KW'
+      en: 'Unit: KW'
   - name: compressor_motor_kw_1
   - name: refrigeration_room_scale_area_m2
-    title: 冷蔵室の規模_面積(m^2)
-    description: '単位: m^2'
+    title:
+      ja: 冷蔵室の規模_面積(m^2)
+      en: 'Refrigerated room size: area (m^2)'
+    description:
+      ja: '単位: m^2'
+      en: 'Unit: m^2'
   - name: refrigeration_room_scale_height_m
-    title: 冷蔵室の規模_高さ(m)
-    description: '単位: m'
+    title:
+      ja: 冷蔵室の規模_高さ(m)
+      en: 'Refrigerated room size: height (m)'
+    description:
+      ja: '単位: m'
+      en: 'Unit: m'
   - name: refrigeration_room_scale_volume_m3
-    title: 冷蔵室の規模_容積(m^3)
-    description: '単位: m^3'
+    title:
+      ja: 冷蔵室の規模_容積(m^3)
+      en: 'Refrigerated room size: volume (m^3)'
+    description:
+      ja: '単位: m^3'
+      en: 'Unit: m^3'
   - name: storage_capacity_tons
-    title: 収容能力(トン)
-    description: '単位: t'
+    title:
+      ja: 収容能力(トン)
+      en: Capacity (tons)
+    description:
+      ja: '単位: t'
+      en: 'Unit: t'
   - name: storage_temperature_c
-    title: 保管温度(°C)
-    description: '単位: °C'
+    title:
+      ja: 保管温度(°C)
+      en: Storage temperature (°C)
+    description:
+      ja: '単位: °C'
+      en: 'Unit: °C'
   - name: total_heat_loss_w
-    title: 総熱損失(W)
-    description: '単位: W'
+    title:
+      ja: 総熱損失(W)
+      en: Total heat loss (W)
+    description:
+      ja: '単位: W'
+      en: 'Unit: W'
   - name: cooling_pipe_surface_area_m2_ceiling
-    title: 配管の冷却面積(m^2)_天井
-    description: '単位: m^2'
+    title:
+      ja: 配管の冷却面積(m^2)_天井
+      en: 'Cooled area of piping (m^2): ceiling'
+    description:
+      ja: '単位: m^2'
+      en: 'Unit: m^2'
   - name: cooling_pipe_surface_area_m2_wall
-    title: 配管の冷却面積(m^2)_壁
-    description: '単位: m^2'
+    title:
+      ja: 配管の冷却面積(m^2)_壁
+      en: 'Cooled area of piping (m^2): walls'
+    description:
+      ja: '単位: m^2'
+      en: 'Unit: m^2'
   - name: heat_insulation_material_type_thermal_conductivity_and_thickness_ceiling
-    title: 防熱装置の材料の種類、熱伝導率及び厚さ_天井
+    title:
+      ja: 防熱装置の材料の種類、熱伝導率及び厚さ_天井
+      en: 'Type, thermal conductivity and thickness of insulation material: ceiling'
   - name: heat_insulation_material_type_thermal_conductivity_and_thickness_floor
-    title: 防熱装置の材料の種類、熱伝導率及び厚さ_床
+    title:
+      ja: 防熱装置の材料の種類、熱伝導率及び厚さ_床
+      en: 'Type, thermal conductivity and thickness of insulation material: floor'
   - name: heat_insulation_material_type_thermal_conductivity_and_thickness_external_wall
-    title: 防熱装置の材料の種類、熱伝導率及び厚さ_外壁
+    title:
+      ja: 防熱装置の材料の種類、熱伝導率及び厚さ_外壁
+      en: 'Type, thermal conductivity and thickness of insulation material: exterior walls'
   - name: heat_insulation_material_type_thermal_conductivity_and_thickness_partition_wall
-    title: 防熱装置の材料の種類、熱伝導率及び厚さ_間仕切り壁
+    title:
+      ja: 防熱装置の材料の種類、熱伝導率及び厚さ_間仕切り壁
+      en: 'Type, thermal conductivity and thickness of insulation material: partition walls'
   - name: lighting_kw
-    title: 電灯(KW)
-    description: '単位: KW'
+    title:
+      ja: 電灯(KW)
+      en: Lighting (KW)
+    description:
+      ja: '単位: KW'
+      en: 'Unit: KW'
   - name: electric_fan_kw
-    title: 電動送風機(KW)
-    description: '単位: KW'
+    title:
+      ja: 電動送風機(KW)
+      en: Electric blowers (KW)
+    description:
+      ja: '単位: KW'
+      en: 'Unit: KW'
   - name: main_structure_frame
-    title: 主要構造_骨組
+    title:
+      ja: 主要構造_骨組
+      en: Main structure_frame
     dimension: categorical
   - name: main_structure_fire_resistant
-    title: 主要構造_耐火性の有無
+    title:
+      ja: 主要構造_耐火性の有無
+      en: Main structure_fire resistance
     dimension: categorical
   - name: business_location_administrative_area_code
-    title: 事業者所在地_行政区域コード
+    title:
+      ja: 事業者所在地_行政区域コード
+      en: 'Operator address: administrative area code'
   - name: business_location_prefecture
-    title: 事業者所在地_都道府県名
+    title:
+      ja: 事業者所在地_都道府県名
+      en: 'Operator address: prefecture name'
   - name: business_location_subprefecture_name
-    title: 事業者所在地_支庁・振興局名
+    title:
+      ja: 事業者所在地_支庁・振興局名
+      en: 'Operator address: subprefectural bureau name'
   - name: business_location_county_or_designated_city_and_county
-    title: 事業者所在地_郡・政令都市名
+    title:
+      ja: 事業者所在地_郡・政令都市名
+      en: 'Operator address: district or designated city name'
   - name: business_location_city_and_county
-    title: 事業者所在地_市区町村名
+    title:
+      ja: 事業者所在地_市区町村名
+      en: 'Operator address: municipality name'
   - name: office_location_administrative_area_code
-    title: 営業所所在地_行政区域コード
+    title:
+      ja: 営業所所在地_行政区域コード
+      en: 'Business office location: administrative area code'
   - name: office_location_prefecture
-    title: 営業所所在地_都道府県名
+    title:
+      ja: 営業所所在地_都道府県名
+      en: 'Business office location: prefecture name'
   - name: office_location_subprefecture_name
-    title: 営業所所在地_支庁・振興局名
+    title:
+      ja: 営業所所在地_支庁・振興局名
+      en: 'Business office location: subprefectural bureau name'
   - name: office_location_county_or_designated_city_and_county
-    title: 営業所所在地_郡・政令都市名
+    title:
+      ja: 営業所所在地_郡・政令都市名
+      en: 'Business office location: district or designated city name'
   - name: office_location_city_and_county
-    title: 営業所所在地_市区町村名
+    title:
+      ja: 営業所所在地_市区町村名
+      en: 'Business office location: municipality name'
   - name: warehouse_location_administrative_area_code
-    title: 倉庫所在地_行政区域コード
+    title:
+      ja: 倉庫所在地_行政区域コード
+      en: 'Warehouse location: administrative area code'
   - name: warehouse_location_prefecture
-    title: 倉庫所在地_都道府県名
+    title:
+      ja: 倉庫所在地_都道府県名
+      en: 'Warehouse location: prefecture name'
   - name: warehouse_location_subprefecture_name
-    title: 倉庫所在地_支庁・振興局名
+    title:
+      ja: 倉庫所在地_支庁・振興局名
+      en: 'Warehouse location: subprefectural bureau name'
   - name: warehouse_location_county_or_designated_city_and_county
-    title: 倉庫所在地_郡・政令都市名
+    title:
+      ja: 倉庫所在地_郡・政令都市名
+      en: 'Warehouse location: district or designated city name'
   - name: warehouse_location_city_and_county
-    title: 倉庫所在地_市区町村名
+    title:
+      ja: 倉庫所在地_市区町村名
+      en: 'Warehouse location: municipality name'
   - name: geometry
-    title: 地点
-    description: 緯度・経度の列から作った点。日本の範囲（北緯 20〜46 度・東経 122〜154 度）から外れる値は NULL
+    title:
+      ja: 地点
+      en: Point
+    description:
+      ja: 緯度・経度の列から作った点。日本の範囲（北緯 20〜46 度・東経 122〜154 度）から外れる値は NULL
+      en: Point created from the latitude and longitude columns. Values outside the range of Japan (latitude 20-46 degrees north, longitude 122-154 degrees east) are NULL
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files
