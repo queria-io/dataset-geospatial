@@ -29,7 +29,6 @@ columns:
     entity: prefecture
   - name: prefecture
     title: 都道府県
-    entity: prefecture
   - name: city_code
     title: 市区町村コード（5 桁）
     description: 政令指定都市は区
