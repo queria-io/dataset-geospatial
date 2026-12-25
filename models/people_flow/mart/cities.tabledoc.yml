@@ -35,7 +35,6 @@ columns:
     title:
       ja: 都道府県
       en: Prefecture
-    entity: prefecture
   - name: city_code
     title:
       ja: 市区町村コード（5 桁）
