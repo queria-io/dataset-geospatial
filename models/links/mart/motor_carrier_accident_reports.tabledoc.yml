@@ -20,178 +20,400 @@ sources:
     url: https://www.geospatial.jp/ckan/dataset/links-jidousyaunsoujigyoujiko-2024
 columns:
   - name: occurrence_date_and_time
-    title: 発生日時
+    title:
+      ja: 発生日時
+      en: Date and time of occurrence
   - name: weather
-    title: 天候
+    title:
+      ja: 天候
+      en: Weather
     dimension: categorical
   - name: location
-    title: 発生場所
-    description: 発生場所を番地まで記入
+    title:
+      ja: 発生場所
+      en: Place of occurrence
+    description:
+      ja: 発生場所を番地まで記入
+      en: Enter the location of occurrence down to the block number
   - name: latitude
-    title: 緯度
-    description: '単位: 度。発生場所住所代表地点の緯度を付与'
+    title:
+      ja: 緯度
+      en: Latitude
+    description:
+      ja: '単位: 度。発生場所住所代表地点の緯度を付与'
+      en: 'Unit: degrees. Latitude of the representative point of the address of the place of occurrence is assigned'
   - name: longitude
-    title: 経度
-    description: '単位: 度。発生場所住所代表地点の緯度を付与'
+    title:
+      ja: 経度
+      en: Longitude
+    description:
+      ja: '単位: 度。発生場所住所代表地点の緯度を付与'
+      en: 'Unit: degrees. Latitude of the representative point of the address of the place of occurrence is assigned'
   - name: vehicle_id
-    title: 自動車車両ID
+    title:
+      ja: 自動車車両ID
+      en: Vehicle ID
   - name: accident_type_category
-    title: 事故の種類(区分)
-    description: 衝突・転覆等の事象を複数選択
+    title:
+      ja: 事故の種類(区分)
+      en: Accident type (category)
+    description:
+      ja: 衝突・転覆等の事象を複数選択
+      en: Select multiple events such as collision and capsizing
   - name: order_of_accident_occurrence
-    title: 事故発生順序
-    description: 衝突・転覆等の事象を起こった順に記入
+    title:
+      ja: 事故発生順序
+      en: Accident occurrence order
+    description:
+      ja: 衝突・転覆等の事象を起こった順に記入
+      en: Enter events such as collision and capsizing in the order they occurred
   - name: fall_height
-    title: 落差
-    description: '単位: m。転落時の落差(路面から落下地点までの垂直距離)を記入'
+    title:
+      ja: 落差
+      en: Head (drop)
+    description:
+      ja: '単位: m。転落時の落差(路面から落下地点までの垂直距離)を記入'
+      en: 'Unit: m. Enter the fall height at the time of the fall (vertical distance from the road surface to the landing point)'
   - name: water_depth
-    title: 水深
-    description: '単位: m。転落時の水深(水中に転落した場合、路面から水面までの垂直距離)を記入'
+    title:
+      ja: 水深
+      en: Water depth
+    description:
+      ja: '単位: m。転落時の水深(水中に転落した場合、路面から水面までの垂直距離)を記入'
+      en: 'Unit: m. Enter the water depth at the time of the fall (if fallen into water, the vertical distance from the road surface to the water surface)'
   - name: collision_condition
-    title: 衝突時の状態
-    description: 衝突の種類を選択
+    title:
+      ja: 衝突時の状態
+      en: Condition at time of collision
+    description:
+      ja: 衝突の種類を選択
+      en: Select the type of collision
     dimension: categorical
   - name: vehicle_1_model_name
-    title: 車両1:車名
-    description: 車体のメーカー名を記入
+    title:
+      ja: 車両1:車名
+      en: 'Vehicle 1: vehicle name'
+    description:
+      ja: 車体のメーカー名を記入
+      en: Enter the manufacturer name of the vehicle body
   - name: vehicle_1_model_type
-    title: 車両1:型式
-    description: 車体の型式を記入
+    title:
+      ja: 車両1:型式
+      en: 'Vehicle 1: model'
+    description:
+      ja: 車体の型式を記入
+      en: Enter the model of the vehicle body
   - name: vehicle_1_body_type
-    title: 車両1:車体形状
-    description: 車体の形状を記入
+    title:
+      ja: 車両1:車体形状
+      en: 'Vehicle 1: body shape'
+    description:
+      ja: 車体の形状を記入
+      en: Enter the shape of the vehicle body
   - name: vehicle_1_year_of_initial_registration_inspection
-    title: 車両1:初度登録年/検査年
-    description: 車体の初度登録年を記入
+    title:
+      ja: 車両1:初度登録年/検査年
+      en: 'Vehicle 1: first registration year/inspection year'
+    description:
+      ja: 車体の初度登録年を記入
+      en: Enter the year of first registration of the vehicle body
   - name: vehicle_1_seating_capacity
-    title: 車両1:乗車定員
-    description: 乗車定員を記入
+    title:
+      ja: 車両1:乗車定員
+      en: 'Vehicle 1: passenger capacity'
+    description:
+      ja: 乗車定員を記入
+      en: Enter the seating capacity
   - name: vehicle_1_load_at_the_time
-    title: 車両1:当時の積載量
-    description: '単位: kg。事故当時の積載量を記入'
+    title:
+      ja: 車両1:当時の積載量
+      en: 'Vehicle 1: load at the time'
+    description:
+      ja: '単位: kg。事故当時の積載量を記入'
+      en: 'Unit: kg. Enter the load at the time of the accident'
   - name: vehicle_1_maximum_load_capacity
-    title: 車両1:最大積載量
-    description: '単位: kg。最大積載量を記入'
+    title:
+      ja: 車両1:最大積載量
+      en: 'Vehicle 1: maximum load capacity'
+    description:
+      ja: '単位: kg。最大積載量を記入'
+      en: 'Unit: kg. Enter the maximum load capacity'
   - name: cargo_contents
-    title: 貨物の内容
-    description: 貨物自動車の場合、運搬していた貨物の内容を選択
+    title:
+      ja: 貨物の内容
+      en: Cargo contents
+    description:
+      ja: 貨物自動車の場合、運搬していた貨物の内容を選択
+      en: For trucks, select the contents of the cargo being carried
     dimension: categorical
   - name: transport_of_hazardous_material
-    title: 危険物の運搬の有無
-    description: 危険物等の運搬の有無を選択
+    title:
+      ja: 危険物の運搬の有無
+      en: Whether hazardous materials were transported
+    description:
+      ja: 危険物等の運搬の有無を選択
+      en: Select whether dangerous goods etc. are transported
   - name: type_of_hazardous_material
-    title: 危険物の種類
-    description: 危険物等の種類を選択
+    title:
+      ja: 危険物の種類
+      en: Type of hazardous material
+    description:
+      ja: 危険物等の種類を選択
+      en: Select the type of dangerous goods etc.
     dimension: categorical
   - name: road_type
-    title: 種類
-    description: 事故発生箇所が道路上か否かなどを選択
+    title:
+      ja: 種類
+      en: Kind
+    description:
+      ja: 事故発生箇所が道路上か否かなどを選択
+      en: Select whether the accident location was on a road or not, etc.
   - name: road_surface_condition
-    title: 路面の状態
-    description: 事故発生箇所の路面の状態を選択
+    title:
+      ja: 路面の状態
+      en: Road surface state
+    description:
+      ja: 事故発生箇所の路面の状態を選択
+      en: Select the road surface condition at the accident location
   - name: warning_signs_installed
-    title: 警戒標識の設置
-    description: 事故発生箇所の警戒標識の設置有無を選択
+    title:
+      ja: 警戒標識の設置
+      en: Installation of warning signs
+    description:
+      ja: 事故発生箇所の警戒標識の設置有無を選択
+      en: Select whether warning signs are installed at the accident location
   - name: speed_limit_on_road
-    title: 当該道路の制限速度
-    description: 事故発生箇所の制限速度を記入
+    title:
+      ja: 当該道路の制限速度
+      en: Speed limit of the road
+    description:
+      ja: 事故発生箇所の制限速度を記入
+      en: Enter the speed limit at the accident location
   - name: railway_crossing_condition
-    title: 踏切の状態
-    description: 事故発生箇所の踏切の状態を選択
+    title:
+      ja: 踏切の状態
+      en: Level crossing condition
+    description:
+      ja: 事故発生箇所の踏切の状態を選択
+      en: Select the condition of the railroad crossing at the accident location
   - name: speed_at_risk_recognition
-    title: 危険認知時の速度
-    description: 危険認知時の速度を記入
+    title:
+      ja: 危険認知時の速度
+      en: Speed at time of danger recognition
+    description:
+      ja: 危険認知時の速度を記入
+      en: Enter the speed at the time of recognizing the danger
   - name: distance_at_risk_recognition
-    title: 危険認知時の距離
-    description: 危険認知時の距離を記入
+    title:
+      ja: 危険認知時の距離
+      en: Distance at time of danger recognition
+    description:
+      ja: 危険認知時の距離を記入
+      en: Enter the distance at the time of recognizing the danger
   - name: slip_distance
-    title: スリップ距離
-    description: スリップ距離を記入
+    title:
+      ja: スリップ距離
+      en: Slip distance
+    description:
+      ja: スリップ距離を記入
+      en: Enter the slip distance
   - name: vehicle_behavior_at_accident
-    title: 事故時の走行等の態様
-    description: 自動車の右折・左折・直進等の状況を選択
+    title:
+      ja: 事故時の走行等の態様
+      en: Driving or other behavior at the time of the accident
+    description:
+      ja: 自動車の右折・左折・直進等の状況を選択
+      en: Select the automobile's situation such as right turn, left turn or going straight
   - name: accident_location
-    title: 事故発生の地点
-    description: 事故発生箇所が車道・歩道など道路上のどの位置か選択
+    title:
+      ja: 事故発生の地点
+      en: Accident location
+    description:
+      ja: 事故発生箇所が車道・歩道など道路上のどの位置か選択
+      en: Select the position on the road where the accident occurred, such as roadway or sidewalk
   - name: condition_of_injured_or_deceased
-    title: 死傷者の状態
-    description: 事故発生時に死傷者が歩道通行など何をしていたか選択
+    title:
+      ja: 死傷者の状態
+      en: Condition of casualties
+    description:
+      ja: 事故発生時に死傷者が歩道通行など何をしていたか選択
+      en: Select what the casualty was doing at the time of the accident, such as walking on the sidewalk
   - name: fault_location
-    title: 故障箇所
-    description: 事故発生時の車両の故障箇所を選択
+    title:
+      ja: 故障箇所
+      en: Failed part
+    description:
+      ja: 事故発生時の車両の故障箇所を選択
+      en: Select the failed part of the vehicle at the time of the accident
   - name: permanent_temporary
-    title: 本務/臨時の別
-    description: 本務・臨時の別を選択
+    title:
+      ja: 本務/臨時の別
+      en: Regular or temporary category
+    description:
+      ja: 本務・臨時の別を選択
+      en: Select regular or temporary
   - name: days_off_in_the_past_month_before_accident
-    title: 事故日以前1ヶ月間に出勤しなかった日数
-    description: 事故発生以前1ヶ月の休日数を記入
+    title:
+      ja: 事故日以前1ヶ月間に出勤しなかった日数
+      en: Number of days not at work in the month before the accident date
+    description:
+      ja: 事故発生以前1ヶ月の休日数を記入
+      en: Enter the number of days off in the 1 month before the accident
   - name: working_hours_until_accident
-    title: 事故発生までの乗務時間
-    description: 事故発生時の乗務時間を記入
+    title:
+      ja: 事故発生までの乗務時間
+      en: Duty time until the accident
+    description:
+      ja: 事故発生時の乗務時間を記入
+      en: Enter the duty hours at the time of the accident
   - name: distance_driven_until_accident
-    title: 事故発生までの乗務距離
-    description: 事故発生時の乗務距離を記入
+    title:
+      ja: 事故発生までの乗務距離
+      en: Driving distance until the accident
+    description:
+      ja: 事故発生時の乗務距離を記入
+      en: Enter the duty distance at the time of the accident
   - name: days_worked_since_last_day_off
-    title: 最近出勤しなかった日から事故日までの勤務日数
-    description: 連続勤務日数を記入
+    title:
+      ja: 最近出勤しなかった日から事故日までの勤務日数
+      en: Number of working days from the last day off to the accident date
+    description:
+      ja: 連続勤務日数を記入
+      en: Enter the number of consecutive working days
   - name: total_distance_driven_since_last_day_off
-    title: 最近出勤しなかった日から事故日までの乗務距離合計
-    description: 連続勤務による乗務距離を記入
+    title:
+      ja: 最近出勤しなかった日から事故日までの乗務距離合計
+      en: Total driving distance from the last day off to the accident date
+    description:
+      ja: 連続勤務による乗務距離を記入
+      en: Enter the driving distance over consecutive duty
   - name: damage_level
-    title: 損害の程度
-    description: 運転者の受けた損害の程度を選択
+    title:
+      ja: 損害の程度
+      en: Extent of damage
+    description:
+      ja: 運転者の受けた損害の程度を選択
+      en: Select the degree of harm suffered by the driver
     dimension: categorical
   - name: seatbelt_usage
-    title: シートベルトの着用状況
-    description: シートベルトの着用状況を選択
+    title:
+      ja: シートベルトの着用状況
+      en: Seat belt use
+    description:
+      ja: シートベルトの着用状況を選択
+      en: Select the seat belt usage status
   - name: number_of_accidents
-    title: 事故件数
-    description: '秘匿化: ランク(階層化)による秘匿化。運転者の過去3年間の事故件数を記入 1 : 0件(未記載も含む) 2 : 1,2件 3: 3件以上'
+    title:
+      ja: 事故件数
+      en: Number of accidents
+    description:
+      ja: '秘匿化: ランク(階層化)による秘匿化。運転者の過去3年間の事故件数を記入 1 : 0件(未記載も含む) 2 : 1,2件 3: 3件以上'
+      en: 'Anonymization: anonymized by rank (stratification). Enter the number of accidents of the driver in the past 3 years 1: 0 cases (including not stated) 2: 1 or 2 cases 3: 3 or more cases'
   - name: number_of_violations
-    title: 違反件数
-    description: '秘匿化: ランク(階層化)による秘匿化。運転者の過去3年間の道路交通法違反件数を記入 1 : 0件(未記載も含む) 2 : 1,2件 3: 3件以上'
+    title:
+      ja: 違反件数
+      en: Number of violations
+    description:
+      ja: '秘匿化: ランク(階層化)による秘匿化。運転者の過去3年間の道路交通法違反件数を記入 1 : 0件(未記載も含む) 2 : 1,2件 3: 3件以上'
+      en: 'Anonymization: anonymized by rank (stratification). Enter the number of Road Traffic Act violations of the driver in the past 3 years 1: 0 cases (including not stated) 2: 1 or 2 cases 3: 3 or more cases'
   - name: number_of_deaths
-    title: 死亡人数
+    title:
+      ja: 死亡人数
+      en: Number of deaths
   - name: number_of_deaths_passengers
-    title: 死亡人数(乗客)
+    title:
+      ja: 死亡人数(乗客)
+      en: Number of deaths (passengers)
   - name: number_of_serious_injuries
-    title: 重傷人数
+    title:
+      ja: 重傷人数
+      en: Persons with serious injuries
   - name: number_of_serious_injuries_passengers
-    title: 重傷人数(乗客)
+    title:
+      ja: 重傷人数(乗客)
+      en: Persons with serious injuries (passengers)
   - name: number_of_minor_injuries
-    title: 軽傷人数
+    title:
+      ja: 軽傷人数
+      en: Persons with minor injuries
   - name: number_of_minor_injuries_passengers
-    title: 軽傷人数(乗客)
+    title:
+      ja: 軽傷人数(乗客)
+      en: Persons with minor injuries (passengers)
   - name: total_driven_distance
-    title: 総走行距離
-    description: '単位: km。総走行距離を記入'
+    title:
+      ja: 総走行距離
+      en: Total distance traveled
+    description:
+      ja: '単位: km。総走行距離を記入'
+      en: 'Unit: km. Enter the total distance traveled'
   - name: modification_contents
-    title: 改造の内容
-    description: 大規模な改造の内容を記入
+    title:
+      ja: 改造の内容
+      en: Details of modification
+    description:
+      ja: 大規模な改造の内容を記入
+      en: Enter the details of the large-scale modification
   - name: date_of_modification
-    title: 改造の施行日
-    description: 大規模な改造の施行期日を記入
+    title:
+      ja: 改造の施行日
+      en: Implementation date of modification
+    description:
+      ja: 大規模な改造の施行期日を記入
+      en: Enter the enforcement date of the large-scale modification
   - name: broken_or_detached_part_name
-    title: 破損または脱落部品名
-    description: 破損又は脱落した部品の名前を記入
+    title:
+      ja: 破損または脱落部品名
+      en: Name of damaged or detached part
+    description:
+      ja: 破損又は脱落した部品の名前を記入
+      en: Enter the name of the damaged or detached part
   - name: driven_distance_since_installation
-    title: 取付後走行距離
-    description: '単位: km。破損又は脱落した部品を取り付けてから事故発生までの走行キロを記入'
+    title:
+      ja: 取付後走行距離
+      en: Distance traveled since installation
+    description:
+      ja: '単位: km。破損又は脱落した部品を取り付けてから事故発生までの走行キロを記入'
+      en: 'Unit: km. Enter the distance traveled from installation of the damaged or detached part to the accident'
   - name: modification_date_1
-    title: 当該部品改造日1
-    description: 破損又は脱落した部品を含む整備及び改造の状況を記入
+    title:
+      ja: 当該部品改造日1
+      en: Part modification date 1
+    description:
+      ja: 破損又は脱落した部品を含む整備及び改造の状況を記入
+      en: Enter the maintenance and modification status, including the damaged or detached part
   - name: modification_date_2
-    title: 当該部品改造日2
-    description: 破損又は脱落した部品を含む整備及び改造の状況を記入
+    title:
+      ja: 当該部品改造日2
+      en: Part modification date 2
+    description:
+      ja: 破損又は脱落した部品を含む整備及び改造の状況を記入
+      en: Enter the maintenance and modification status, including the damaged or detached part
   - name: modification_date_3
-    title: 当該部品改造日3
-    description: 破損又は脱落した部品を含む整備及び改造の状況を記入
+    title:
+      ja: 当該部品改造日3
+      en: Part modification date 3
+    description:
+      ja: 破損又は脱落した部品を含む整備及び改造の状況を記入
+      en: Enter the maintenance and modification status, including the damaged or detached part
   - name: fatigue_or_sudden_breakage_type
-    title: 疲労又は急進破損の別
-    description: 疲労か急進破壊かを記入
+    title:
+      ja: 疲労又は急進破損の別
+      en: Fatigue or sudden progressive failure
+    description:
+      ja: 疲労か急進破壊かを記入
+      en: Entry of fatigue or sudden failure
   - name: geometry
-    title: 地点
-    description: 緯度・経度の列から作った点。日本の範囲（北緯 20〜46 度・東経 122〜154 度）から外れる値は NULL
+    title:
+      ja: 地点
+      en: Point
+    description:
+      ja: 緯度・経度の列から作った点。日本の範囲（北緯 20〜46 度・東経 122〜154 度）から外れる値は NULL
+      en: Point created from the latitude and longitude columns. Values outside the range of Japan (latitude 20-46 degrees north, longitude 122-154 degrees east) are NULL
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files

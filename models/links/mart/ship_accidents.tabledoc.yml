@@ -18,35 +18,65 @@ description:
 sources: [links-ippanryokyakuteikikourojigyou-2024]
 columns:
   - name: 'no'
-    title: 報告書番号(事故等番号)
+    title:
+      ja: 報告書番号(事故等番号)
+      en: Report number (accident, etc. number)
   - name: accident_type
-    title: 事故種類
+    title:
+      ja: 事故種類
+      en: Accident type
     dimension: categorical
   - name: date_and_time_of_occurrence
-    title: 発生日時
+    title:
+      ja: 発生日時
+      en: Date and time of occurrence
   - name: location_of_occurrence
-    title: 発生場所
+    title:
+      ja: 発生場所
+      en: Place of occurrence
   - name: accident_latitude
-    title: 事故発生緯度
-    description: '単位: 度'
+    title:
+      ja: 事故発生緯度
+      en: Accident latitude
+    description:
+      ja: '単位: 度'
+      en: 'Unit: degrees'
   - name: accident_longitude
-    title: 事故発生経度
-    description: '単位: 度'
+    title:
+      ja: 事故発生経度
+      en: Accident longitude
+    description:
+      ja: '単位: 度'
+      en: 'Unit: degrees'
   - name: accident_overview
-    title: 事故の概要
+    title:
+      ja: 事故の概要
+      en: Accident summary
   - name: investigation_progress
-    title: 事故調査の経過
+    title:
+      ja: 事故調査の経過
+      en: Progress of the accident investigation
   - name: ship_type
-    title: 船種
+    title:
+      ja: 船種
+      en: Vessel type
     dimension: categorical
   - name: ship_name_1
-    title: 船名
+    title:
+      ja: 船名
+      en: Vessel name
   - name: gross_tonnage_1
-    title: 総トン数
+    title:
+      ja: 総トン数
+      en: Gross tonnage
   - name: ship_number_1
-    title: 船舶番号
+    title:
+      ja: 船舶番号
+      en: Vessel number
   - name: ship_owner_etc_1
-    title: 船舶所有者等
+    title:
+      ja: 船舶所有者等
+      en: Vessel owner etc.
   - name: l
     title: L
   - name: b
@@ -54,42 +84,78 @@ columns:
   - name: d
     title: D
   - name: ship_material
-    title: 船質
+    title:
+      ja: 船質
+      en: Hull material
   - name: engine
-    title: 機関
+    title:
+      ja: 機関
+      en: Organization
   - name: output_launch
-    title: 出力
+    title:
+      ja: 出力
+      en: Output
   - name: crew_information
-    title: 乗組員等に関する情報
+    title:
+      ja: 乗組員等に関する情報
+      en: Information on crew members and others
   - name: casualties
-    title: 死傷者等
+    title:
+      ja: 死傷者等
+      en: Casualties, etc.
   - name: damage
-    title: 損傷
+    title:
+      ja: 損傷
+      en: Damage
   - name: weather_and_sea_conditions
-    title: 気象・海象
+    title:
+      ja: 気象・海象
+      en: Weather and sea conditions
   - name: accident_progress
-    title: 事故の経過
+    title:
+      ja: 事故の経過
+      en: Course of the accident
   - name: other_matters
-    title: その他の事項
+    title:
+      ja: その他の事項
+      en: Other matters
   - name: analysis
-    title: 分析
+    title:
+      ja: 分析
+      en: Analysis
   - name: cause
-    title: 原因
+    title:
+      ja: 原因
+      en: Cause
   - name: recurrence_prevention_measures
-    title: 再発防止策
+    title:
+      ja: 再発防止策
+      en: Recurrence prevention measures
   - name: reference
-    title: 参考
+    title:
+      ja: 参考
+      en: Reference
   - name: ship_type_2
-    title: 船種_2
+    title:
+      ja: 船種_2
+      en: Vessel type 2
     dimension: categorical
   - name: ship_name_2
-    title: 船名_2
+    title:
+      ja: 船名_2
+      en: Vessel name 2
   - name: gross_tonnage_2
-    title: 総トン数_2
+    title:
+      ja: 総トン数_2
+      en: Gross tonnage 2
   - name: ship_number_2
-    title: 船舶番号_2
+    title:
+      ja: 船舶番号_2
+      en: Vessel number 2
   - name: ship_owner_etc_2
-    title: 船舶所有者等_2
+    title:
+      ja: 船舶所有者等_2
+      en: Vessel owner etc. 2
   - name: l_2
     title: L_2
   - name: b_2
@@ -97,22 +163,38 @@ columns:
   - name: d_2
     title: D_2
   - name: ship_material_2
-    title: 船質_2
+    title:
+      ja: 船質_2
+      en: Hull material 2
   - name: engine_2
-    title: 機関_2
+    title:
+      ja: 機関_2
+      en: Organization_2
   - name: output_launch_2
-    title: 出力_2
+    title:
+      ja: 出力_2
+      en: Output_2
   - name: ship_type_3
-    title: 船種_3
+    title:
+      ja: 船種_3
+      en: Vessel type 3
     dimension: categorical
   - name: ship_name_3
-    title: 船名_3
+    title:
+      ja: 船名_3
+      en: Vessel name 3
   - name: gross_tonnage_3
-    title: 総トン数_3
+    title:
+      ja: 総トン数_3
+      en: Gross tonnage 3
   - name: ship_number_3
-    title: 船舶番号_3
+    title:
+      ja: 船舶番号_3
+      en: Vessel number 3
   - name: ship_owner_etc_3
-    title: 船舶所有者等_3
+    title:
+      ja: 船舶所有者等_3
+      en: Vessel owner etc. 3
   - name: l_3
     title: L_3
   - name: b_3
@@ -120,22 +202,38 @@ columns:
   - name: d_3
     title: D_3
   - name: ship_material_3
-    title: 船質_3
+    title:
+      ja: 船質_3
+      en: Hull material 3
   - name: engine_3
-    title: 機関_3
+    title:
+      ja: 機関_3
+      en: Organization_3
   - name: output_launch_3
-    title: 出力_3
+    title:
+      ja: 出力_3
+      en: Output_3
   - name: ship_type_4
-    title: 船種_4
+    title:
+      ja: 船種_4
+      en: Vessel type 4
     dimension: categorical
   - name: ship_name_4
-    title: 船名_4
+    title:
+      ja: 船名_4
+      en: Vessel name 4
   - name: gross_tonnage_4
-    title: 総トン数_4
+    title:
+      ja: 総トン数_4
+      en: Gross tonnage 4
   - name: ship_number_4
-    title: 船舶番号_4
+    title:
+      ja: 船舶番号_4
+      en: Vessel number 4
   - name: ship_owner_etc_4
-    title: 船舶所有者等_4
+    title:
+      ja: 船舶所有者等_4
+      en: Vessel owner etc. 4
   - name: l_4
     title: L_4
   - name: b_4
@@ -143,22 +241,38 @@ columns:
   - name: d_4
     title: D_4
   - name: ship_material_4
-    title: 船質_4
+    title:
+      ja: 船質_4
+      en: Hull material 4
   - name: engine_4
-    title: 機関_4
+    title:
+      ja: 機関_4
+      en: Organization_4
   - name: output_launch_4
-    title: 出力_4
+    title:
+      ja: 出力_4
+      en: Output_4
   - name: ship_type_5
-    title: 船種_5
+    title:
+      ja: 船種_5
+      en: Vessel type 5
     dimension: categorical
   - name: ship_name_5
-    title: 船名_5
+    title:
+      ja: 船名_5
+      en: Vessel name 5
   - name: gross_tonnage_5
-    title: 総トン数_5
+    title:
+      ja: 総トン数_5
+      en: Gross tonnage 5
   - name: ship_number_5
-    title: 船舶番号_5
+    title:
+      ja: 船舶番号_5
+      en: Vessel number 5
   - name: ship_owner_etc_5
-    title: 船舶所有者等_5
+    title:
+      ja: 船舶所有者等_5
+      en: Vessel owner etc. 5
   - name: l_5
     title: L_5
   - name: b_5
@@ -166,21 +280,37 @@ columns:
   - name: d_5
     title: D_5
   - name: ship_material_5
-    title: 船質_5
+    title:
+      ja: 船質_5
+      en: Hull material 5
   - name: engine_5
-    title: 機関_5
+    title:
+      ja: 機関_5
+      en: Organization_5
   - name: output_launch_5
-    title: 出力_5
+    title:
+      ja: 出力_5
+      en: Output_5
   - name: ship_type_6
-    title: 船種_6
+    title:
+      ja: 船種_6
+      en: Vessel type 6
   - name: ship_name_6
-    title: 船名_6
+    title:
+      ja: 船名_6
+      en: Vessel name 6
   - name: gross_tonnage_6
-    title: 総トン数_6
+    title:
+      ja: 総トン数_6
+      en: Gross tonnage 6
   - name: ship_number_6
-    title: 船舶番号_6
+    title:
+      ja: 船舶番号_6
+      en: Vessel number 6
   - name: ship_owner_etc_6
-    title: 船舶所有者等_6
+    title:
+      ja: 船舶所有者等_6
+      en: Vessel owner etc. 6
   - name: l_6
     title: L_6
   - name: b_6
@@ -188,30 +318,64 @@ columns:
   - name: d_6
     title: D_6
   - name: ship_material_6
-    title: 船質_6
+    title:
+      ja: 船質_6
+      en: Hull material 6
   - name: engine_6
-    title: 機関_6
+    title:
+      ja: 機関_6
+      en: Organization_6
   - name: output_launch_6
-    title: 出力_6
+    title:
+      ja: 出力_6
+      en: Output_6
   - name: marine_forecast_visibility
-    title: 霧による視程障害を考慮した「水平方向の見通し距離」
-    description: '単位: m。※記載の値は、事故の発生日時・発生場所に最も近い格子地点における6時間間隔の予報の値'
+    title:
+      ja: 霧による視程障害を考慮した「水平方向の見通し距離」
+      en: '"Horizontal line-of-sight distance" accounting for reduced visibility due to fog'
+    description:
+      ja: '単位: m。※記載の値は、事故の発生日時・発生場所に最も近い格子地点における6時間間隔の予報の値'
+      en: 'Unit: m. Note: the value shown is the 6-hour interval forecast value at the grid point closest to the date, time and place of the accident'
   - name: marine_forecast_wave_height
-    title: 波の高さ
-    description: '単位: m。同上'
+    title:
+      ja: 波の高さ
+      en: Wave height
+    description:
+      ja: '単位: m。同上'
+      en: 'Unit: m. Same as above'
   - name: marine_forecast_wind_direction
-    title: 事故発生日_予報風向
-    description: '単位: 度。同上'
+    title:
+      ja: 事故発生日_予報風向
+      en: Accident date_forecast wind direction
+    description:
+      ja: '単位: 度。同上'
+      en: 'Unit: degrees. Same as above'
   - name: marine_forecast_wind_speed
-    title: 事故発生日_予報風速
-    description: '単位: m/s。同上'
+    title:
+      ja: 事故発生日_予報風速
+      en: Accident date_forecast wind speed
+    description:
+      ja: '単位: m/s。同上'
+      en: 'Unit: m/s. Same as above'
   - name: prefecture_code
-    title: 都道府県コード
-    description: location_of_occurrence の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+    title:
+      ja: 都道府県コード
+      en: Prefecture code
+    description:
+      ja: location_of_occurrence の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+      en: Code assigned from the prefecture name at the start of location_of_occurrence. NULL for rows that do not start with a prefecture name
     entity: prefecture
   - name: geometry
-    title: 地点
-    description: 緯度・経度の列から作った点。日本の範囲（北緯 20〜46 度・東経 122〜154 度）から外れる値は NULL
+    title:
+      ja: 地点
+      en: Point
+    description:
+      ja: 緯度・経度の列から作った点。日本の範囲（北緯 20〜46 度・東経 122〜154 度）から外れる値は NULL
+      en: Point created from the latitude and longitude columns. Values outside the range of Japan (latitude 20-46 degrees north, longitude 122-154 degrees east) are NULL
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files

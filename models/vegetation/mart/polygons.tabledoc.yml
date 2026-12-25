@@ -23,55 +23,119 @@ licenses:
   - JP-PDL-1.0
 columns:
   - name: fid
-    title: ポリゴン ID
-    description: 原典で全国のポリゴンに付けた通し番号
+    title:
+      ja: ポリゴン ID
+      en: Polygon ID
+    description:
+      ja: 原典で全国のポリゴンに付けた通し番号
+      en: Serial number assigned in the source to polygons nationwide
   - name: vegetation_class_code
-    title: 植生区分コード
-    description: I〜X のローマ数字
+    title:
+      ja: 植生区分コード
+      en: Vegetation category code
+    description:
+      ja: I〜X のローマ数字
+      en: Roman numerals I to X
     dimension: categorical
   - name: vegetation_class
-    title: 植生区分
-    description: 植物群落を大きく 10 に分けた区分の名前（「ヤブツバキクラス域代償植生」「植林地・耕作地植生」など）
+    title:
+      ja: 植生区分
+      en: Vegetation category
+    description:
+      ja: 植物群落を大きく 10 に分けた区分の名前（「ヤブツバキクラス域代償植生」「植林地・耕作地植生」など）
+      en: Name of the category dividing plant communities broadly into 10 ("ヤブツバキクラス域代償植生" (substitute vegetation in the Camellia japonica class zone), "植林地・耕作地植生" (plantation and cultivated land vegetation), etc.)
     dimension: categorical
   - name: major_code
-    title: 大区分コード
-    description: 2 桁
+    title:
+      ja: 大区分コード
+      en: Major division code
+    description:
+      ja: 2 桁
+      en: 2 digits
   - name: middle_code
-    title: 中区分コード
-    description: 2 桁
+    title:
+      ja: 中区分コード
+      en: Middle division code
+    description:
+      ja: 2 桁
+      en: 2 digits
   - name: minor_code
-    title: 細区分コード
-    description: 2 桁
+    title:
+      ja: 細区分コード
+      en: Subcategory code
+    description:
+      ja: 2 桁
+      en: 2 digits
   - name: legend_code
-    title: 凡例コード
-    description: 大区分・中区分・細区分の各 2 桁をつなげた 6 桁
+    title:
+      ja: 凡例コード
+      en: Legend code
+    description:
+      ja: 大区分・中区分・細区分の各 2 桁をつなげた 6 桁
+      en: 6 digits joining the 2 digits each of the major, middle, and minor categories
   - name: legend_name
-    title: 凡例名
-    description: 群集または群落の名前（「スギ・ヒノキ・サワラ植林」「シイ・カシ二次林」など）
+    title:
+      ja: 凡例名
+      en: Legend name
+    description:
+      ja: 群集または群落の名前（「スギ・ヒノキ・サワラ植林」「シイ・カシ二次林」など）
+      en: Name of the plant association or community (e.g. "スギ・ヒノキ・サワラ植林" (cedar, cypress and Sawara cypress plantation), "シイ・カシ二次林" (chinquapin and oak secondary forest))
   - name: naturalness
-    title: 植生自然度
-    description: 1〜10。数字が大きいほど人の影響が小さい。自然裸地は 98、開放水域は 99
+    title:
+      ja: 植生自然度
+      en: Degree of vegetation naturalness
+    description:
+      ja: 1〜10。数字が大きいほど人の影響が小さい。自然裸地は 98、開放水域は 99
+      en: 1-10. The larger the number, the smaller the human impact. Natural bare land is 98, open water is 99
     dimension: categorical
   - name: naturalness_class
-    title: 植生自然度区分
-    description: 植生自然度の名前（「市街地等」「植林地」「自然林」など）
+    title:
+      ja: 植生自然度区分
+      en: Vegetation naturalness category
+    description:
+      ja: 植生自然度の名前（「市街地等」「植林地」「自然林」など）
+      en: Name of the vegetation naturalness level ("市街地等" (urban areas, etc.), "植林地" (plantation), "自然林" (natural forest), etc.)
     dimension: categorical
   - name: survey_year
-    title: 作成年度
-    description: その場所の植生図を作成した年度（西暦）
+    title:
+      ja: 作成年度
+      en: Fiscal year of preparation
+    description:
+      ja: その場所の植生図を作成した年度（西暦）
+      en: Fiscal year (Western calendar) in which the vegetation map of the location was created
   - name: region_block
-    title: 地域ブロック
-    description: 1 北海道・2 東北・3 関東・4 北陸・5 中部・6 近畿・7 中四国・8 九州沖縄
+    title:
+      ja: 地域ブロック
+      en: Regional block
+    description:
+      ja: 1 北海道・2 東北・3 関東・4 北陸・5 中部・6 近畿・7 中四国・8 九州沖縄
+      en: 1 Hokkaido, 2 Tohoku, 3 Kanto, 4 Hokuriku, 5 Chubu, 6 Kinki, 7 Chugoku-Shikoku, 8 Kyushu-Okinawa
     dimension: categorical
   - name: geometry
-    title: ジオメトリ
-    description: ポリゴンの形（経緯度 JGD2011）
+    title:
+      ja: ジオメトリ
+      en: Geometry
+    description:
+      ja: ポリゴンの形（経緯度 JGD2011）
+      en: Polygon shape (longitude and latitude, JGD2011)
   - name: longitude
-    title: 経度
-    description: 代表点（ポリゴンの内側に取った点）
+    title:
+      ja: 経度
+      en: Longitude
+    description:
+      ja: 代表点（ポリゴンの内側に取った点）
+      en: Representative point (a point taken inside the polygon)
   - name: latitude
-    title: 緯度
-    description: 代表点（ポリゴンの内側に取った点）
+    title:
+      ja: 緯度
+      en: Latitude
+    description:
+      ja: 代表点（ポリゴンの内側に取った点）
+      en: Representative point (a point taken inside the polygon)
   - name: source_sha256
-    title: 元のファイル
-    description: ポリゴンが載っていた GeoPackage の sha256。vegetation.source_files の sha256 を指す
+    title:
+      ja: 元のファイル
+      en: Source file
+    description:
+      ja: ポリゴンが載っていた GeoPackage の sha256。vegetation.source_files の sha256 を指す
+      en: sha256 of the GeoPackage that contained the polygon. Refers to sha256 in vegetation.source_files

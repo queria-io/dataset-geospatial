@@ -26,45 +26,89 @@ licenses:
     attribution_required: true
 columns:
   - name: mesh_code
-    title: 3 次メッシュコード
-    description: 8 桁（JIS X 0410）。people_flow.meshes_1km に形があります
+    title:
+      ja: 3 次メッシュコード
+      en: 3rd-level mesh code
+    description:
+      ja: 8 桁（JIS X 0410）。people_flow.meshes_1km に形があります
+      en: 8 digits (JIS X 0410). Shapes are in people_flow.meshes_1km
     entity: mesh
   - name: date
-    title: 年月
-    description: その月の 1 日
+    title:
+      ja: 年月
+      en: Year and month
+    description:
+      ja: その月の 1 日
+      en: The 1st day of the month
   - name: year
-    title: 年
+    title:
+      ja: 年
+      en: Year
   - name: month
-    title: 月
+    title:
+      ja: 月
+      en: Month
   - name: day_type
-    title: 平休日
-    description: 平日・休日（土曜・日曜・祝日）・全日。原典の dayflag 1・0・2
+    title:
+      ja: 平休日
+      en: Weekdays and holidays
+    description:
+      ja: 平日・休日（土曜・日曜・祝日）・全日。原典の dayflag 1・0・2
+      en: Weekday / holiday (Saturday, Sunday, national holidays) / all days. dayflag 1, 0, 2 in the source data
     dimension: categorical
   - name: time_of_day
-    title: 時間帯
-    description: 昼（11〜14 時台の平均）・深夜（1〜4 時台の平均）・終日（0〜23 時台の平均）。原典の timezone 0・1・2
+    title:
+      ja: 時間帯
+      en: Time of day
+    description:
+      ja: 昼（11〜14 時台の平均）・深夜（1〜4 時台の平均）・終日（0〜23 時台の平均）。原典の timezone 0・1・2
+      en: Daytime (average of the 11:00 to 14:00 hours), late night (average of the 1:00 to 4:00 hours) and all day (average of the 0:00 to 23:00 hours). timezone 0, 1, 2 in the source
     dimension: categorical
   - name: population
-    title: 滞在人口
-    description: 人。1 か月の 1 日あたりの平均。10 以上
+    title:
+      ja: 滞在人口
+      en: Staying population
+    description:
+      ja: 人。1 か月の 1 日あたりの平均。10 以上
+      en: persons. Daily average over one month. 10 or more
   - name: prefecture_code
-    title: 都道府県コード
-    description: 2 桁
+    title:
+      ja: 都道府県コード
+      en: Prefecture code
+    description:
+      ja: 2 桁
+      en: 2 digits
     entity: prefecture
   - name: city_code
-    title: 市区町村コード（5 桁）
-    description: メッシュが属する市区町村（政令指定都市は区）。2019 年の那珂川市は旧那珂川町の 40305
+    title:
+      ja: 市区町村コード（5 桁）
+      en: Municipality code (5 digits)
+    description:
+      ja: メッシュが属する市区町村（政令指定都市は区）。2019 年の那珂川市は旧那珂川町の 40305
+      en: Municipality to which the mesh belongs (ward for designated cities). Nakagawa City in 2019 is 40305 of the former Nakagawa Town
     entity: city
   - name: local_government_code
-    title: 全国地方公共団体コード
-    description: city_code に検査数字を付けた 6 桁
+    title:
+      ja: 全国地方公共団体コード
+      en: Local government code
+    description:
+      ja: city_code に検査数字を付けた 6 桁
+      en: '6 digits: city_code with a check digit appended'
     entity: city
   - name: longitude
-    title: メッシュの中心の経度
+    title:
+      ja: メッシュの中心の経度
+      en: Longitude of the mesh center
   - name: latitude
-    title: メッシュの中心の緯度
+    title:
+      ja: メッシュの中心の緯度
+      en: Latitude of the mesh center
   - name: source_sha256
-    title: 元のファイル
-    description: 行を読んだ配布物の zip の sha256。people_flow.source_files の sha256 を指す
+    title:
+      ja: 元のファイル
+      en: Source file
+    description:
+      ja: 行を読んだ配布物の zip の sha256。people_flow.source_files の sha256 を指す
+      en: sha256 of the distribution zip from which the row was read. Refers to sha256 in people_flow.source_files
 metrics:
   - {name: population, agg: sum, expr: population}

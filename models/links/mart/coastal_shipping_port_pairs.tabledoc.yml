@@ -20,135 +20,307 @@ sources:
     url: https://www.geospatial.jp/ckan/dataset/links-modalshift-2024
 columns:
   - name: year
-    title: 調査年
-    description: '単位: 年'
+    title:
+      ja: 調査年
+      en: Survey year
+    description:
+      ja: '単位: 年'
+      en: 'Unit: years'
   - name: loading_port_name
-    title: 積地_港名
+    title:
+      ja: 積地_港名
+      en: Loading place, port name
   - name: loading_port_prefecture
-    title: 積地_都道府県名
+    title:
+      ja: 積地_都道府県名
+      en: Loading place, prefecture name
   - name: unloading_port_name
-    title: 揚地_港名
+    title:
+      ja: 揚地_港名
+      en: 'Unloading place: port name'
   - name: unloading_port_prefecture
-    title: 揚地_都道府県名
+    title:
+      ja: 揚地_都道府県名
+      en: 'Unloading place: prefecture name'
   - name: sample_size
-    title: サンプル数
-    description: '単位: 隻'
+    title:
+      ja: サンプル数
+      en: Number of samples
+    description:
+      ja: '単位: 隻'
+      en: 'Unit: vessels'
   - name: average_gross_tonnage
-    title: 平均_総トン数
-    description: '単位: トン'
+    title:
+      ja: 平均_総トン数
+      en: 'Average: gross tonnage'
+    description:
+      ja: '単位: トン'
+      en: 'Unit: tons'
   - name: average_dead_weight_tonnage
-    title: 平均_載貨重量トン数
-    description: '単位: トン'
+    title:
+      ja: 平均_載貨重量トン数
+      en: 'Average: deadweight tonnage'
+    description:
+      ja: '単位: トン'
+      en: 'Unit: tons'
   - name: purpose_car_carrier_sample_size
-    title: 用途_自動車専用船_サンプル数
-    description: '単位: 隻'
+    title:
+      ja: 用途_自動車専用船_サンプル数
+      en: Use, car carriers, number of samples
+    description:
+      ja: '単位: 隻'
+      en: 'Unit: vessels'
   - name: purpose_car_carrier_gross_tonnage
-    title: 用途_自動車専用船_総トン数
-    description: '単位: トン'
+    title:
+      ja: 用途_自動車専用船_総トン数
+      en: Use, car carriers, gross tonnage
+    description:
+      ja: '単位: トン'
+      en: 'Unit: tons'
   - name: purpose_car_carrier_dead_weight_tonnage
-    title: 用途_自動車専用船_載貨重量トン数
-    description: '単位: トン'
+    title:
+      ja: 用途_自動車専用船_載貨重量トン数
+      en: Use, car carriers, deadweight tonnage
+    description:
+      ja: '単位: トン'
+      en: 'Unit: tons'
   - name: purpose_cement_carrier_sample_size
-    title: 用途_セメント専用船_サンプル数
-    description: '単位: 隻'
+    title:
+      ja: 用途_セメント専用船_サンプル数
+      en: Use, cement carriers, number of samples
+    description:
+      ja: '単位: 隻'
+      en: 'Unit: vessels'
   - name: purpose_cement_carrier_gross_tonnage
-    title: 用途_セメント専用船_総トン数
-    description: '単位: トン'
+    title:
+      ja: 用途_セメント専用船_総トン数
+      en: Use, cement carriers, gross tonnage
+    description:
+      ja: '単位: トン'
+      en: 'Unit: tons'
   - name: purpose_cement_carrier_dead_weight_tonnage
-    title: 用途_セメント専用船_載貨重量トン数
-    description: '単位: トン'
+    title:
+      ja: 用途_セメント専用船_載貨重量トン数
+      en: Use, cement carriers, deadweight tonnage
+    description:
+      ja: '単位: トン'
+      en: 'Unit: tons'
   - name: purpose_limestone_carrier_sample_size
-    title: 用途_石灰石専用船_サンプル数
-    description: '単位: 隻'
+    title:
+      ja: 用途_石灰石専用船_サンプル数
+      en: Use, limestone carriers, number of samples
+    description:
+      ja: '単位: 隻'
+      en: 'Unit: vessels'
   - name: purpose_limestone_carrier_gross_tonnage
-    title: 用途_石灰石専用船_総トン数
-    description: '単位: トン'
+    title:
+      ja: 用途_石灰石専用船_総トン数
+      en: Use, limestone carriers, gross tonnage
+    description:
+      ja: '単位: トン'
+      en: 'Unit: tons'
   - name: purpose_limestone_carrier_dead_weight_tonnage
-    title: 用途_石灰石専用船_載貨重量トン数
-    description: '単位: トン'
+    title:
+      ja: 用途_石灰石専用船_載貨重量トン数
+      en: Use, limestone carriers, deadweight tonnage
+    description:
+      ja: '単位: トン'
+      en: 'Unit: tons'
   - name: purpose_coal_carrier_sample_size
-    title: 用途_石炭石専用船_サンプル数
-    description: '単位: 隻'
+    title:
+      ja: 用途_石炭石専用船_サンプル数
+      en: Use, coal and stone carriers, number of samples
+    description:
+      ja: '単位: 隻'
+      en: 'Unit: vessels'
   - name: purpose_coal_carrier_gross_tonnage
-    title: 用途_石炭石専用船_総トン数
-    description: '単位: トン'
+    title:
+      ja: 用途_石炭石専用船_総トン数
+      en: Use, coal and stone carriers, gross tonnage
+    description:
+      ja: '単位: トン'
+      en: 'Unit: tons'
   - name: purpose_coal_carrier_dead_weight_tonnage
-    title: 用途_石炭石専用船_載貨重量トン数
-    description: '単位: トン'
+    title:
+      ja: 用途_石炭石専用船_載貨重量トン数
+      en: Use, coal and stone carriers, deadweight tonnage
+    description:
+      ja: '単位: トン'
+      en: 'Unit: tons'
   - name: purpose_container_ship_sample_size
-    title: 用途_コンテナ専用船_サンプル数
-    description: '単位: 隻'
+    title:
+      ja: 用途_コンテナ専用船_サンプル数
+      en: Use, container ships, number of samples
+    description:
+      ja: '単位: 隻'
+      en: 'Unit: vessels'
   - name: purpose_container_ship_gross_tonnage
-    title: 用途_コンテナ専用船_総トン数
-    description: '単位: トン'
+    title:
+      ja: 用途_コンテナ専用船_総トン数
+      en: Use, container ships, gross tonnage
+    description:
+      ja: '単位: トン'
+      en: 'Unit: tons'
   - name: purpose_container_ship_dead_weight_tonnage
-    title: 用途_コンテナ専用船_載貨重量トン数
-    description: '単位: トン'
+    title:
+      ja: 用途_コンテナ専用船_載貨重量トン数
+      en: Use, container ships, deadweight tonnage
+    description:
+      ja: '単位: トン'
+      en: 'Unit: tons'
   - name: purpose_roro_ship_sample_size
-    title: 用途_RORO船_サンプル数
-    description: '単位: 隻'
+    title:
+      ja: 用途_RORO船_サンプル数
+      en: Use, RO-RO ships, number of samples
+    description:
+      ja: '単位: 隻'
+      en: 'Unit: vessels'
   - name: purpose_roro_ship_gross_tonnage
-    title: 用途_RORO船_総トン数
-    description: '単位: トン'
+    title:
+      ja: 用途_RORO船_総トン数
+      en: Use, RO-RO ships, gross tonnage
+    description:
+      ja: '単位: トン'
+      en: 'Unit: tons'
   - name: purpose_roro_ship_dead_weight_tonnage
-    title: 用途_RORO船_載貨重量トン数
-    description: '単位: トン'
+    title:
+      ja: 用途_RORO船_載貨重量トン数
+      en: Use, RO-RO ships, deadweight tonnage
+    description:
+      ja: '単位: トン'
+      en: 'Unit: tons'
   - name: purpose_other_cargo_ship_sample_size
-    title: 用途_その他の貨物船_サンプル数
-    description: '単位: 隻'
+    title:
+      ja: 用途_その他の貨物船_サンプル数
+      en: Use, other cargo ships, number of samples
+    description:
+      ja: '単位: 隻'
+      en: 'Unit: vessels'
   - name: purpose_other_cargo_ship_gross_tonnage
-    title: 用途_その他の貨物船_総トン数
-    description: '単位: トン'
+    title:
+      ja: 用途_その他の貨物船_総トン数
+      en: Use, other cargo ships, gross tonnage
+    description:
+      ja: '単位: トン'
+      en: 'Unit: tons'
   - name: purpose_other_cargo_ship_dead_weight_tonnage
-    title: 用途_その他の貨物船_載貨重量トン数
-    description: '単位: トン'
+    title:
+      ja: 用途_その他の貨物船_載貨重量トン数
+      en: Use, other cargo ships, deadweight tonnage
+    description:
+      ja: '単位: トン'
+      en: 'Unit: tons'
   - name: purpose_oil_tanker_sample_size
-    title: 用途_油送船_サンプル数
-    description: '単位: 隻'
+    title:
+      ja: 用途_油送船_サンプル数
+      en: Use, tankers, number of samples
+    description:
+      ja: '単位: 隻'
+      en: 'Unit: vessels'
   - name: purpose_oil_tanker_gross_tonnage
-    title: 用途_油送船_総トン数
-    description: '単位: トン'
+    title:
+      ja: 用途_油送船_総トン数
+      en: Use, tankers, gross tonnage
+    description:
+      ja: '単位: トン'
+      en: 'Unit: tons'
   - name: purpose_oil_tanker_dead_weight_tonnage
-    title: 用途_油送船_載貨重量トン数
-    description: '単位: トン'
+    title:
+      ja: 用途_油送船_載貨重量トン数
+      en: Use, tankers, deadweight tonnage
+    description:
+      ja: '単位: トン'
+      en: 'Unit: tons'
   - name: purpose_pusher_barge_sample_size
-    title: 用途_プッシャーバージ又は台船_サンプル数
-    description: '単位: 隻'
+    title:
+      ja: 用途_プッシャーバージ又は台船_サンプル数
+      en: Use, pusher barges or flat barges, number of samples
+    description:
+      ja: '単位: 隻'
+      en: 'Unit: vessels'
   - name: purpose_pusher_barge_gross_tonnage
-    title: 用途_プッシャーバージ又は台船_総トン数
-    description: '単位: トン'
+    title:
+      ja: 用途_プッシャーバージ又は台船_総トン数
+      en: Use, pusher barges or flat barges, gross tonnage
+    description:
+      ja: '単位: トン'
+      en: 'Unit: tons'
   - name: purpose_pusher_barge_dead_weight_tonnage
-    title: 用途_プッシャーバージ又は台船_載貨重量トン数
-    description: '単位: トン'
+    title:
+      ja: 用途_プッシャーバージ又は台船_載貨重量トン数
+      en: Use, pusher barges or flat barges, deadweight tonnage
+    description:
+      ja: '単位: トン'
+      en: 'Unit: tons'
   - name: average_loading_ratio
-    title: 平均_積載率
-    description: '単位: %'
+    title:
+      ja: 平均_積載率
+      en: 'Average: load factor'
+    description:
+      ja: '単位: %'
+      en: 'Unit: %'
   - name: average_cargo_weight
-    title: 平均_貨物の重量
-    description: '単位: トン'
+    title:
+      ja: 平均_貨物の重量
+      en: 'Average: cargo weight'
+    description:
+      ja: '単位: トン'
+      en: 'Unit: tons'
   - name: average_transport_distance
-    title: 平均_輸送距離
-    description: '単位: カイリ'
+    title:
+      ja: 平均_輸送距離
+      en: 'Average: transport distance'
+    description:
+      ja: '単位: カイリ'
+      en: 'Unit: nautical miles'
   - name: loading_port_latitude
-    title: 積地 緯度
-    description: '単位: 度'
+    title:
+      ja: 積地 緯度
+      en: Loading place latitude
+    description:
+      ja: '単位: 度'
+      en: 'Unit: degrees'
   - name: loading_port_longitude
-    title: 積地 経度
-    description: '単位: 度'
+    title:
+      ja: 積地 経度
+      en: Loading place longitude
+    description:
+      ja: '単位: 度'
+      en: 'Unit: degrees'
   - name: discharge_port_latitude
-    title: 揚地 緯度
-    description: '単位: 度'
+    title:
+      ja: 揚地 緯度
+      en: Unloading place latitude
+    description:
+      ja: '単位: 度'
+      en: 'Unit: degrees'
   - name: discharge_port_longitude
-    title: 揚地 経度
-    description: '単位: 度'
+    title:
+      ja: 揚地 経度
+      en: Unloading place longitude
+    description:
+      ja: '単位: 度'
+      en: 'Unit: degrees'
   - name: loading_prefecture_code
-    title: 都道府県コード
-    description: loading_port_prefecture の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+    title:
+      ja: 都道府県コード
+      en: Prefecture code
+    description:
+      ja: loading_port_prefecture の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+      en: Code assigned from the prefecture name at the start of loading_port_prefecture. NULL for rows that do not start with a prefecture name
     entity: prefecture
   - name: unloading_prefecture_code
-    title: 都道府県コード
-    description: unloading_port_prefecture の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+    title:
+      ja: 都道府県コード
+      en: Prefecture code
+    description:
+      ja: unloading_port_prefecture の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+      en: Code assigned from the prefecture name at the beginning of unloading_port_prefecture. NULL in rows that do not begin with a prefecture name
     entity: prefecture
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files

@@ -18,105 +18,239 @@ description:
 sources: [links-tetsudoujigyou-2025]
 columns:
   - name: year
-    title: 年度
-    description: '単位: 年度'
+    title:
+      ja: 年度
+      en: Fiscal year
+    description:
+      ja: '単位: 年度'
+      en: 'Unit: fiscal year'
   - name: company_name
-    title: 事業者名
+    title:
+      ja: 事業者名
+      en: Operator name
   - name: supervisory_office
-    title: 管轄支局
+    title:
+      ja: 管轄支局
+      en: Jurisdictional branch bureau
   - name: company_size
-    title: 規模
+    title:
+      ja: 規模
+      en: Scale
     dimension: categorical
   - name: railway_operating_revenue_thousandjpy
-    title: 鉄軌道業_営業収益_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業_営業収益_千円
+      en: 'Railway and tramway business: operating revenue, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_expenses_thousandjpy
-    title: 鉄軌道業_営業費_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業_営業費_千円
+      en: 'Railway and tramway business: operating expenses, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: railway_operating_profitloss_thousandjpy
-    title: 鉄軌道業_営業損益_千円
-    description: '単位: 千円'
+    title:
+      ja: 鉄軌道業_営業損益_千円
+      en: 'Railway and tramway business: operating profit or loss, thousand yen'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: bus_operating_revenue_thousandjpy
-    title: 自動車業_営業収益_千円
-    description: '単位: 千円'
+    title:
+      ja: 自動車業_営業収益_千円
+      en: Motor vehicle business, operating revenue, thousand yen
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: bus_operating_expenses_thousandjpy
-    title: 自動車業_営業費_千円
-    description: '単位: 千円'
+    title:
+      ja: 自動車業_営業費_千円
+      en: Motor vehicle business, operating expenses, thousand yen
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: bus_operating_profitloss_thousandjpy
-    title: 自動車業_営業損益_千円
-    description: '単位: 千円'
+    title:
+      ja: 自動車業_営業損益_千円
+      en: Motor vehicle business, operating profit or loss, thousand yen
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: realestate_operating_revenue_thousandjpy
-    title: 不動産業_営業収益_千円
-    description: '単位: 千円'
+    title:
+      ja: 不動産業_営業収益_千円
+      en: Real estate business_operating revenue_thousand yen
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: realestate_operating_expenses_thousandjpy
-    title: 不動産業_営業費_千円
-    description: '単位: 千円'
+    title:
+      ja: 不動産業_営業費_千円
+      en: Real estate business_operating expenses_thousand yen
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: realestate_operating_profitloss_thousandjpy
-    title: 不動産業_営業損益_千円
-    description: '単位: 千円'
+    title:
+      ja: 不動産業_営業損益_千円
+      en: Real estate business_operating profit or loss_thousand yen
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: other_business_revenue_thousandjpy
-    title: その他の兼業_営業収益_千円
-    description: '単位: 千円'
+    title:
+      ja: その他の兼業_営業収益_千円
+      en: Other side businesses_operating revenue_thousand yen
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: other_business_expenses_thousandjpy
-    title: その他の兼業_営業費_千円
-    description: '単位: 千円'
+    title:
+      ja: その他の兼業_営業費_千円
+      en: Other side businesses_operating expenses_thousand yen
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: other_business_profitloss_thousandjpy
-    title: その他の兼業_営業損益_千円
-    description: '単位: 千円'
+    title:
+      ja: その他の兼業_営業損益_千円
+      en: Other side businesses_operating profit or loss_thousand yen
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: total_operating_revenue_thousandjpy
-    title: 営業損益計_営業収益_千円
-    description: '単位: 千円'
+    title:
+      ja: 営業損益計_営業収益_千円
+      en: 'Operating profit and loss total: operating revenue (thousand yen)'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: total_operating_expenses_thousandjpy
-    title: 営業損益計_営業費_千円
-    description: '単位: 千円'
+    title:
+      ja: 営業損益計_営業費_千円
+      en: 'Operating profit and loss total: operating expenses (thousand yen)'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: total_operating_profitloss_thousandjpy
-    title: 営業損益計_営業損益_千円
-    description: '単位: 千円'
+    title:
+      ja: 営業損益計_営業損益_千円
+      en: 'Operating profit and loss total: operating profit and loss (thousand yen)'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: nonoperating_income_thousandjpy
-    title: 営業外収益計_千円
-    description: '単位: 千円'
+    title:
+      ja: 営業外収益計_千円
+      en: Total non-operating income (thousand yen)
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: nonoperating_expenses_thousandjpy
-    title: 営業外費用計_千円
-    description: '単位: 千円'
+    title:
+      ja: 営業外費用計_千円
+      en: Total non-operating expenses (thousand yen)
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: ordinary_profitloss_thousandjpy
-    title: 全事業経常損益_千円
-    description: '単位: 千円'
+    title:
+      ja: 全事業経常損益_千円
+      en: All-business ordinary profit and loss (thousand yen)
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: extraordinary_income_fixedassetsales_thousandjpy
-    title: 特別利益_固定資産売却益_千円
-    description: '単位: 千円'
+    title:
+      ja: 特別利益_固定資産売却益_千円
+      en: Extraordinary income, gain on sale of fixed assets, thousand yen
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: extraordinary_income_other_thousandjpy
-    title: 特別利益_その他_千円
-    description: '単位: 千円'
+    title:
+      ja: 特別利益_その他_千円
+      en: Extraordinary income, other, thousand yen
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: extraordinary_income_total_thousandjpy
-    title: 特別利益_計_千円
-    description: '単位: 千円'
+    title:
+      ja: 特別利益_計_千円
+      en: Extraordinary income, total, thousand yen
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: extraordinary_loss_fixedassetsales_thousandjpy
-    title: 特別損失_固定資産売却損_千円
-    description: '単位: 千円'
+    title:
+      ja: 特別損失_固定資産売却損_千円
+      en: Extraordinary losses, loss on sale of fixed assets, thousand yen
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: extraordinary_loss_other_thousandjpy
-    title: 特別損失_その他_千円
-    description: '単位: 千円'
+    title:
+      ja: 特別損失_その他_千円
+      en: Extraordinary losses, other, thousand yen
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: extraordinary_loss_total_thousandjpy
-    title: 特別損失_計_千円
-    description: '単位: 千円'
+    title:
+      ja: 特別損失_計_千円
+      en: Extraordinary losses, total, thousand yen
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: profitloss_before_tax_thousandjpy
-    title: 税引前損益_千円
-    description: '単位: 千円'
+    title:
+      ja: 税引前損益_千円
+      en: Profit or loss before tax_thousand yen
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: corporate_tax_thousandjpy
-    title: 法人税等_千円
-    description: '単位: 千円'
+    title:
+      ja: 法人税等_千円
+      en: Income taxes (thousand yen)
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: corporate_tax_adjustment_thousandjpy
-    title: 法人税等調整額_千円
-    description: '単位: 千円'
+    title:
+      ja: 法人税等調整額_千円
+      en: Income taxes deferred (thousand yen)
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: net_profitloss_thousandjpy
-    title: 当期損益_千円
-    description: '単位: 千円'
+    title:
+      ja: 当期損益_千円
+      en: Current period profit or loss (thousand yen)
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: dividend_rate_firsthalf_percent
-    title: 配当率_上期_%
-    description: '単位: %'
+    title:
+      ja: 配当率_上期_%
+      en: 'Dividend rate: first half, %'
+    description:
+      ja: '単位: %'
+      en: 'Unit: %'
   - name: dividend_rate_secondhalf_percent
-    title: 配当率_下期_%
-    description: '単位: %'
+    title:
+      ja: 配当率_下期_%
+      en: 'Dividend rate: second half, %'
+    description:
+      ja: '単位: %'
+      en: 'Unit: %'
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files

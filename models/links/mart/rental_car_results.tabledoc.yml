@@ -18,207 +18,473 @@ description:
 sources: [links-rentacars-2025]
 columns:
   - name: director_of_transport_branch
-    title: 運輸支局長
+    title:
+      ja: 運輸支局長
+      en: Director of the district transport bureau branch office
   - name: fiscal_year
-    title: 年度
-    description: '単位: 年度'
+    title:
+      ja: 年度
+      en: Fiscal year
+    description:
+      ja: '単位: 年度'
+      en: 'Unit: fiscal year'
   - name: reporting_period
-    title: 報告期間
+    title:
+      ja: 報告期間
+      en: Reporting period
   - name: operator_id
-    title: 事業者名ID
-    description: '秘匿化: 秘匿化あり。事業者名をもとにID付与'
+    title:
+      ja: 事業者名ID
+      en: Operator name ID
+    description:
+      ja: '秘匿化: 秘匿化あり。事業者名をもとにID付与'
+      en: 'Anonymization: anonymized. ID assigned based on the business operator name'
   - name: address
-    title: 住所
-    description: '秘匿化: 秘匿化あり。市区町村単位で秘匿化'
+    title:
+      ja: 住所
+      en: Address
+    description:
+      ja: '秘匿化: 秘匿化あり。市区町村単位で秘匿化'
+      en: 'Anonymization: anonymized at the municipality level'
   - name: address_latitude
-    title: 住所_緯度
-    description: '秘匿化: 秘匿化あり。秘匿化後住所をもとに座標付与'
+    title:
+      ja: 住所_緯度
+      en: Address_latitude
+    description:
+      ja: '秘匿化: 秘匿化あり。秘匿化後住所をもとに座標付与'
+      en: 'Anonymization: anonymized. Coordinates assigned based on the address after anonymization'
   - name: address_longitude
-    title: 住所_経度
-    description: '秘匿化: 秘匿化あり。秘匿化後住所をもとに座標付与'
+    title:
+      ja: 住所_経度
+      en: Address_longitude
+    description:
+      ja: '秘匿化: 秘匿化あり。秘匿化後住所をもとに座標付与'
+      en: 'Anonymization: anonymized. Coordinates assigned based on the address after anonymization'
   - name: number_of_offices
-    title: 事務所数
+    title:
+      ja: 事務所数
+      en: Number of offices
   - name: passenger_car_vehicle_count
-    title: 乗用車_車両数
-    description: '単位: 両'
+    title:
+      ja: 乗用車_車両数
+      en: Passenger cars_number of vehicles
+    description:
+      ja: '単位: 両'
+      en: 'Unit: cars'
   - name: passenger_car_total_rental_times
-    title: 乗用車_延貸渡回数
-    description: '単位: 回'
+    title:
+      ja: 乗用車_延貸渡回数
+      en: Passenger cars_total rentals
+    description:
+      ja: '単位: 回'
+      en: 'Unit: times'
   - name: passenger_car_total_rental_days
-    title: 乗用車_延貸渡日車数
-    description: '単位: 日'
+    title:
+      ja: 乗用車_延貸渡日車数
+      en: Passenger cars_total rental vehicle-days
+    description:
+      ja: '単位: 日'
+      en: 'Unit: days'
   - name: passenger_car_total_distance
-    title: 乗用車_延走行キロ
-    description: '単位: km'
+    title:
+      ja: 乗用車_延走行キロ
+      en: Passenger cars_total distance traveled (km)
+    description:
+      ja: '単位: km'
+      en: 'Unit: km'
   - name: passenger_car_total_rental_fees
-    title: 乗用車_総貸渡料金
-    description: '単位: 円'
+    title:
+      ja: 乗用車_総貸渡料金
+      en: Passenger cars_total rental charges
+    description:
+      ja: '単位: 円'
+      en: 'Unit: yen'
   - name: passenger_car_light_vehicle_count
-    title: 乗用車(うち軽自動車)_車両数
-    description: '単位: 両'
+    title:
+      ja: 乗用車(うち軽自動車)_車両数
+      en: Passenger cars (of which light vehicles)_number of vehicles
+    description:
+      ja: '単位: 両'
+      en: 'Unit: cars'
   - name: passenger_car_light_total_rental_times
-    title: 乗用車(うち軽自動車)_延貸渡回数
-    description: '単位: 回'
+    title:
+      ja: 乗用車(うち軽自動車)_延貸渡回数
+      en: Passenger cars (of which light vehicles)_total rentals
+    description:
+      ja: '単位: 回'
+      en: 'Unit: times'
   - name: passenger_car_light_total_rental_days
-    title: 乗用車(うち軽自動車)_延貸渡日車数
-    description: '単位: 日'
+    title:
+      ja: 乗用車(うち軽自動車)_延貸渡日車数
+      en: Passenger cars (of which light vehicles)_total rental vehicle-days
+    description:
+      ja: '単位: 日'
+      en: 'Unit: days'
   - name: passenger_car_light_total_distance
-    title: 乗用車(うち軽自動車)_延走行キロ
-    description: '単位: km'
+    title:
+      ja: 乗用車(うち軽自動車)_延走行キロ
+      en: Passenger cars (of which light vehicles)_total distance traveled (km)
+    description:
+      ja: '単位: km'
+      en: 'Unit: km'
   - name: passenger_car_light_total_rental_fees
-    title: 乗用車(うち軽自動車)_延貸渡料金
-    description: '単位: 円'
+    title:
+      ja: 乗用車(うち軽自動車)_延貸渡料金
+      en: Passenger cars (of which light vehicles)_total rental charges
+    description:
+      ja: '単位: 円'
+      en: 'Unit: yen'
   - name: microbus_vehicle_count
-    title: マイクロバス_車両数
-    description: '単位: 両'
+    title:
+      ja: マイクロバス_車両数
+      en: Microbuses_number of vehicles
+    description:
+      ja: '単位: 両'
+      en: 'Unit: cars'
   - name: microbus_total_rental_times
-    title: マイクロバス_延貸渡回数
-    description: '単位: 回'
+    title:
+      ja: マイクロバス_延貸渡回数
+      en: Microbuses_total rentals
+    description:
+      ja: '単位: 回'
+      en: 'Unit: times'
   - name: microbus_total_rental_days
-    title: マイクロバス_延貸渡日車数
-    description: '単位: 日'
+    title:
+      ja: マイクロバス_延貸渡日車数
+      en: Microbuses_total rental vehicle-days
+    description:
+      ja: '単位: 日'
+      en: 'Unit: days'
   - name: microbus_total_distance
-    title: マイクロバス_延走行キロ
-    description: '単位: km'
+    title:
+      ja: マイクロバス_延走行キロ
+      en: Microbuses_total distance traveled (km)
+    description:
+      ja: '単位: km'
+      en: 'Unit: km'
   - name: microbus_total_rental_fees
-    title: マイクロバス_総貸渡料金
-    description: '単位: 円'
+    title:
+      ja: マイクロバス_総貸渡料金
+      en: Microbuses_total rental charges
+    description:
+      ja: '単位: 円'
+      en: 'Unit: yen'
   - name: truck_vehicle_count
-    title: トラック_車両数
-    description: '単位: 両'
+    title:
+      ja: トラック_車両数
+      en: Trucks_number of vehicles
+    description:
+      ja: '単位: 両'
+      en: 'Unit: cars'
   - name: truck_total_rental_times
-    title: トラック_延貸渡回数
-    description: '単位: 回'
+    title:
+      ja: トラック_延貸渡回数
+      en: Trucks_total rentals
+    description:
+      ja: '単位: 回'
+      en: 'Unit: times'
   - name: truck_total_rental_days
-    title: トラック_延貸渡日車数
-    description: '単位: 日'
+    title:
+      ja: トラック_延貸渡日車数
+      en: Trucks_total rental vehicle-days
+    description:
+      ja: '単位: 日'
+      en: 'Unit: days'
   - name: truck_total_distance
-    title: トラック_延走行キロ
-    description: '単位: km'
+    title:
+      ja: トラック_延走行キロ
+      en: Trucks_total distance traveled (km)
+    description:
+      ja: '単位: km'
+      en: 'Unit: km'
   - name: truck_total_rental_fees
-    title: トラック_延貸渡料金
-    description: '単位: 円'
+    title:
+      ja: トラック_延貸渡料金
+      en: Trucks_total rental charges
+    description:
+      ja: '単位: 円'
+      en: 'Unit: yen'
   - name: truck_light_vehicle_count
-    title: トラック(うち軽自動車)_車両数
-    description: '単位: 両'
+    title:
+      ja: トラック(うち軽自動車)_車両数
+      en: Trucks (of which light vehicles)_number of vehicles
+    description:
+      ja: '単位: 両'
+      en: 'Unit: cars'
   - name: truck_light_total_rental_times
-    title: トラック(うち軽自動車)_延貸渡回数
-    description: '単位: 回'
+    title:
+      ja: トラック(うち軽自動車)_延貸渡回数
+      en: Trucks (of which light vehicles)_total rentals
+    description:
+      ja: '単位: 回'
+      en: 'Unit: times'
   - name: truck_light_total_rental_days
-    title: トラック(うち軽自動車)_延貸渡日車数
-    description: '単位: 日'
+    title:
+      ja: トラック(うち軽自動車)_延貸渡日車数
+      en: Trucks (of which light vehicles)_total rental vehicle-days
+    description:
+      ja: '単位: 日'
+      en: 'Unit: days'
   - name: truck_light_total_distance
-    title: トラック(うち軽自動車)_延走行キロ
-    description: '単位: km'
+    title:
+      ja: トラック(うち軽自動車)_延走行キロ
+      en: Trucks (of which light vehicles)_total distance traveled (km)
+    description:
+      ja: '単位: km'
+      en: 'Unit: km'
   - name: truck_light_total_rental_fees
-    title: トラック(うち軽自動車)_延貸渡料金
-    description: '単位: 円'
+    title:
+      ja: トラック(うち軽自動車)_延貸渡料金
+      en: Trucks (of which light vehicles)_total rental charges
+    description:
+      ja: '単位: 円'
+      en: 'Unit: yen'
   - name: special_purpose_vehicle_count
-    title: 特種用途車_車両数
-    description: '単位: 両'
+    title:
+      ja: 特種用途車_車両数
+      en: Special-purpose vehicles, number of vehicles
+    description:
+      ja: '単位: 両'
+      en: 'Unit: cars'
   - name: special_purpose_total_rental_times
-    title: 特種用途車_延貸渡回数
-    description: '単位: 回'
+    title:
+      ja: 特種用途車_延貸渡回数
+      en: Special-purpose vehicles, total number of rentals
+    description:
+      ja: '単位: 回'
+      en: 'Unit: times'
   - name: special_purpose_total_rental_days
-    title: 特種用途車_延貸渡日車数
-    description: '単位: 日'
+    title:
+      ja: 特種用途車_延貸渡日車数
+      en: Special-purpose vehicles, total rented vehicle-days
+    description:
+      ja: '単位: 日'
+      en: 'Unit: days'
   - name: special_purpose_total_distance
-    title: 特種用途車_延走行キロ
-    description: '単位: km'
+    title:
+      ja: 特種用途車_延走行キロ
+      en: Special-purpose vehicles, total distance traveled (km)
+    description:
+      ja: '単位: km'
+      en: 'Unit: km'
   - name: special_purpose_total_rental_fees
-    title: 特種用途車_総貸渡料金
-    description: '単位: 円'
+    title:
+      ja: 特種用途車_総貸渡料金
+      en: Special-purpose vehicles, total rental charges
+    description:
+      ja: '単位: 円'
+      en: 'Unit: yen'
   - name: special_purpose_light_vehicle_count
-    title: 特種用途車(うち軽自動車)_車両数
-    description: '単位: 両'
+    title:
+      ja: 特種用途車(うち軽自動車)_車両数
+      en: Special-purpose vehicles (of which light vehicles), number of vehicles
+    description:
+      ja: '単位: 両'
+      en: 'Unit: cars'
   - name: special_purpose_light_total_rental_times
-    title: 特種用途車(うち軽自動車)_延貸渡回数
-    description: '単位: 回'
+    title:
+      ja: 特種用途車(うち軽自動車)_延貸渡回数
+      en: Special-purpose vehicles (of which light vehicles), total number of rentals
+    description:
+      ja: '単位: 回'
+      en: 'Unit: times'
   - name: special_purpose_light_total_rental_days
-    title: 特種用途車(うち軽自動車)_延貸渡日車数
-    description: '単位: 日'
+    title:
+      ja: 特種用途車(うち軽自動車)_延貸渡日車数
+      en: Special-purpose vehicles (of which light vehicles), total rented vehicle-days
+    description:
+      ja: '単位: 日'
+      en: 'Unit: days'
   - name: special_purpose_light_total_distance
-    title: 特種用途車(うち軽自動車)_延走行キロ
-    description: '単位: km'
+    title:
+      ja: 特種用途車(うち軽自動車)_延走行キロ
+      en: Special-purpose vehicles (of which light vehicles), total distance traveled (km)
+    description:
+      ja: '単位: km'
+      en: 'Unit: km'
   - name: special_purpose_light_total_rental_fees
-    title: 特種用途車(うち軽自動車)_延貸渡料金
-    description: '単位: 円'
+    title:
+      ja: 特種用途車(うち軽自動車)_延貸渡料金
+      en: Special-purpose vehicles (of which light vehicles), total rental charges
+    description:
+      ja: '単位: 円'
+      en: 'Unit: yen'
   - name: motorcycle_vehicle_count
-    title: 二輪車_車両数
-    description: '単位: 両'
+    title:
+      ja: 二輪車_車両数
+      en: 'Two-wheeled vehicles: number of vehicles'
+    description:
+      ja: '単位: 両'
+      en: 'Unit: cars'
   - name: motorcycle_total_rental_times
-    title: 二輪車_延貸渡回数
-    description: '単位: 回'
+    title:
+      ja: 二輪車_延貸渡回数
+      en: 'Two-wheeled vehicles: total number of rentals'
+    description:
+      ja: '単位: 回'
+      en: 'Unit: times'
   - name: motorcycle_total_rental_days
-    title: 二輪車_延貸渡日車数
-    description: '単位: 日'
+    title:
+      ja: 二輪車_延貸渡日車数
+      en: 'Two-wheeled vehicles: total rental vehicle-days'
+    description:
+      ja: '単位: 日'
+      en: 'Unit: days'
   - name: motorcycle_total_distance
-    title: 二輪車_延走行キロ
-    description: '単位: km'
+    title:
+      ja: 二輪車_延走行キロ
+      en: 'Two-wheeled vehicles: total distance traveled (km)'
+    description:
+      ja: '単位: km'
+      en: 'Unit: km'
   - name: motorcycle_total_rental_fees
-    title: 二輪車_総貸渡料金
-    description: '単位: 円'
+    title:
+      ja: 二輪車_総貸渡料金
+      en: 'Two-wheeled vehicles: total rental charges'
+    description:
+      ja: '単位: 円'
+      en: 'Unit: yen'
   - name: motorcycle_light_vehicle_count
-    title: 二輪車(うち軽自動車)_車両数
-    description: '単位: 両'
+    title:
+      ja: 二輪車(うち軽自動車)_車両数
+      en: 'Two-wheeled vehicles (of which light vehicles): number of vehicles'
+    description:
+      ja: '単位: 両'
+      en: 'Unit: cars'
   - name: motorcycle_light_total_rental_times
-    title: 二輪車(うち軽自動車)_延貸渡回数
-    description: '単位: 回'
+    title:
+      ja: 二輪車(うち軽自動車)_延貸渡回数
+      en: 'Two-wheeled vehicles (of which light vehicles): total number of rentals'
+    description:
+      ja: '単位: 回'
+      en: 'Unit: times'
   - name: motorcycle_light_total_rental_days
-    title: 二輪車(うち軽自動車)_延貸渡日車数
-    description: '単位: 日'
+    title:
+      ja: 二輪車(うち軽自動車)_延貸渡日車数
+      en: 'Two-wheeled vehicles (of which light vehicles): total rental vehicle-days'
+    description:
+      ja: '単位: 日'
+      en: 'Unit: days'
   - name: motorcycle_light_total_distance
-    title: 二輪車(うち軽自動車)_延走行キロ
-    description: '単位: km'
+    title:
+      ja: 二輪車(うち軽自動車)_延走行キロ
+      en: 'Two-wheeled vehicles (of which light vehicles): total distance traveled (km)'
+    description:
+      ja: '単位: km'
+      en: 'Unit: km'
   - name: motorcycle_light_total_rental_fees
-    title: 二輪車(うち軽自動車)_延貸渡料金
-    description: '単位: 円'
+    title:
+      ja: 二輪車(うち軽自動車)_延貸渡料金
+      en: 'Two-wheeled vehicles (of which light vehicles): total rental charges'
+    description:
+      ja: '単位: 円'
+      en: 'Unit: yen'
   - name: total_vehicle_count
-    title: 合計_車両数
-    description: '単位: 両'
+    title:
+      ja: 合計_車両数
+      en: 'Total: number of vehicles'
+    description:
+      ja: '単位: 両'
+      en: 'Unit: cars'
   - name: total_rental_times
-    title: 合計_延貸渡回数
-    description: '単位: 回'
+    title:
+      ja: 合計_延貸渡回数
+      en: 'Total: total number of rentals'
+    description:
+      ja: '単位: 回'
+      en: 'Unit: times'
   - name: total_rental_days
-    title: 合計_延貸渡日車数
-    description: '単位: 日'
+    title:
+      ja: 合計_延貸渡日車数
+      en: 'Total: total rental vehicle-days'
+    description:
+      ja: '単位: 日'
+      en: 'Unit: days'
   - name: total_distance
-    title: 合計_延走行キロ
-    description: '単位: km'
+    title:
+      ja: 合計_延走行キロ
+      en: 'Total: total distance traveled (km)'
+    description:
+      ja: '単位: km'
+      en: 'Unit: km'
   - name: total_rental_fees
-    title: 合計_総貸渡料金
-    description: '単位: 円'
+    title:
+      ja: 合計_総貸渡料金
+      en: 'Total: total rental charges'
+    description:
+      ja: '単位: 円'
+      en: 'Unit: yen'
   - name: rental_results_total_rent_a_car_and_car_sharing_transport_branch
-    title: 貸渡実績(レンタカー型カーシェアリングも含めたレンタカー事業全体の数字)_運輸支局名
+    title:
+      ja: 貸渡実績(レンタカー型カーシェアリングも含めたレンタカー事業全体の数字)_運輸支局名
+      en: Rental results (figures for the whole rental car business including rental-car-type car sharing), transport branch office name
   - name: number_of_deposits
-    title: デポジット数
-    description: '単位: 箇所'
+    title:
+      ja: デポジット数
+      en: Number of deposits
+    description:
+      ja: '単位: 箇所'
+      en: 'Unit: locations'
   - name: number_of_rental_vehicles_one_way
-    title: 貸渡車両数_ワンウェイ方式
-    description: '単位: 両'
+    title:
+      ja: 貸渡車両数_ワンウェイ方式
+      en: Number of rental vehicles, one-way system
+    description:
+      ja: '単位: 両'
+      en: 'Unit: cars'
   - name: number_of_rental_vehicles_other_than_one_way
-    title: 貸渡車両数_ワンウェイ方式以外
-    description: '単位: 両'
+    title:
+      ja: 貸渡車両数_ワンウェイ方式以外
+      en: Number of rental vehicles, other than one-way system
+    description:
+      ja: '単位: 両'
+      en: 'Unit: cars'
   - name: number_of_rental_vehicles_total
-    title: 貸渡車両数_計
-    description: '単位: 両'
+    title:
+      ja: 貸渡車両数_計
+      en: Number of rental vehicles_total
+    description:
+      ja: '単位: 両'
+      en: 'Unit: cars'
   - name: prefecture
-    title: 都道府県名
+    title:
+      ja: 都道府県名
+      en: Prefecture name
   - name: sub_prefectural_name
-    title: 支庁・振興局名
+    title:
+      ja: 支庁・振興局名
+      en: Branch or subprefectural bureau name
   - name: county_or_designated_city_and_county
-    title: 郡・政令都市名
+    title:
+      ja: 郡・政令都市名
+      en: County or designated city name
   - name: city_ward_town_name
-    title: 市区町村名
+    title:
+      ja: 市区町村名
+      en: Municipality name
   - name: administrative_area_code
-    title: 行政区域コード
+    title:
+      ja: 行政区域コード
+      en: Administrative area code
   - name: prefecture_code
-    title: 都道府県コード
-    description: prefecture の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+    title:
+      ja: 都道府県コード
+      en: Prefecture code
+    description:
+      ja: prefecture の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+      en: Code assigned from the prefecture name at the start of prefecture. NULL for rows that do not start with a prefecture name
     entity: prefecture
   - name: geometry
-    title: 地点
-    description: 緯度・経度の列から作った点。日本の範囲（北緯 20〜46 度・東経 122〜154 度）から外れる値は NULL
+    title:
+      ja: 地点
+      en: Point
+    description:
+      ja: 緯度・経度の列から作った点。日本の範囲（北緯 20〜46 度・東経 122〜154 度）から外れる値は NULL
+      en: Point created from the latitude and longitude columns. Values outside the range of Japan (latitude 20-46 degrees north, longitude 122-154 degrees east) are NULL
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files

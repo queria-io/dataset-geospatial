@@ -19,33 +19,65 @@ licenses:
   - JP-PDL-1.0
 columns:
   - name: source_url
-    title: GeoPackage の URL
+    title:
+      ja: GeoPackage の URL
+      en: GeoPackage URL
   - name: page_url
-    title: 掲載ページの URL
-    description: G空間情報センターのデータセットのページ。出典に書く URL
+    title:
+      ja: 掲載ページの URL
+      en: URL of the posting page
+    description:
+      ja: G空間情報センターのデータセットのページ。出典に書く URL
+      en: Dataset page at the G-Spatial Information Center. URL to write as the source
   - name: sha256
-    title: GeoPackage の sha256
+    title:
+      ja: GeoPackage の sha256
+      en: GeoPackage sha256
   - name: bytes
-    title: バイト数
+    title:
+      ja: バイト数
+      en: Number of bytes
   - name: media_type
-    title: メディアタイプ
+    title:
+      ja: メディアタイプ
+      en: Media type
   - name: retrieved_at
-    title: 取得した日時
+    title:
+      ja: 取得した日時
+      en: Retrieval date and time
     description: UTC
   - name: etag
     title: ETag
-    description: 取得したときの応答の ETag ヘッダー。無ければ NULL
+    description:
+      ja: 取得したときの応答の ETag ヘッダー。無ければ NULL
+      en: ETag header of the response at retrieval. NULL if none
   - name: last_modified
     title: Last-Modified
-    description: 取得したときの応答の Last-Modified ヘッダー。無ければ NULL
+    description:
+      ja: 取得したときの応答の Last-Modified ヘッダー。無ければ NULL
+      en: Last-Modified header of the response at retrieval. NULL if none
   - name: file
-    title: ファイル名
+    title:
+      ja: ファイル名
+      en: File name
   - name: title
-    title: 配布物の名前
-    description: G空間情報センターでの名前（「現存植生図2024九州沖縄ブロックb」など）
+    title:
+      ja: 配布物の名前
+      en: Distribution name
+    description:
+      ja: G空間情報センターでの名前（「現存植生図2024九州沖縄ブロックb」など）
+      en: Name at the G-Spatial Information Center (such as "現存植生図2024九州沖縄ブロックb" (actual vegetation map 2024, Kyushu-Okinawa block b))
   - name: description
-    title: 配布物の説明
-    description: G空間情報センターでの説明。収録した fid の範囲が書いてある
+    title:
+      ja: 配布物の説明
+      en: Distribution description
+    description:
+      ja: G空間情報センターでの説明。収録した fid の範囲が書いてある
+      en: Description at the G-Spatial Information Center. States the range of fid included
   - name: resource_modified
-    title: 配布物の更新日時
-    description: G空間情報センターの配布物の last_modified。変わったら取り直す
+    title:
+      ja: 配布物の更新日時
+      en: Distribution update time
+    description:
+      ja: G空間情報センターの配布物の last_modified。変わったら取り直す
+      en: last_modified of the distribution at the G-Spatial Information Center. Re-fetched when it changes

@@ -17,271 +17,621 @@ sources:
 columns:
   - name: business_operator_id_1
   - name: industry_category
-    title: 業種区分
+    title:
+      ja: 業種区分
+      en: Industry category
     dimension: categorical
   - name: business_content_1
-    title: 事業内容1
+    title:
+      ja: 事業内容1
+      en: Business content 1
     dimension: categorical
   - name: business_content_2
-    title: 事業内容2
+    title:
+      ja: 事業内容2
+      en: Business content 2
     dimension: categorical
   - name: business_content_3
-    title: 事業内容3
+    title:
+      ja: 事業内容3
+      en: Business content 3
     dimension: categorical
   - name: commercial_vehicle_count_rank
-    title: 事業用自動車数_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 事業用自動車数_ランク
+      en: 'Number of commercial vehicles: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: employee_count_rank
-    title: 従業員数_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 従業員数_ランク
+      en: 'Number of employees: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: driver_count_rank
-    title: 運転者数_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 運転者数_ランク
+      en: 'Number of drivers: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: hokkaido_cumulative_existing_vehicle_count_rank
-    title: 北海道_延実在車両数_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 北海道_延実在車両数_ランク
+      en: 'Hokkaido: total existing vehicle count: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: hokkaido_cumulative_operating_vehicle_count_rank
-    title: 北海道_延実働車両数_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 北海道_延実働車両数_ランク
+      en: 'Hokkaido: total working vehicle count: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: hokkaido_traveled_kilometers_rank
-    title: 北海道_走行キロ_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 北海道_走行キロ_ランク
+      en: 'Hokkaido: distance traveled: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: hokkaido_loaded_kilometers_rank
-    title: 北海道_実車キロ_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 北海道_実車キロ_ランク
+      en: 'Hokkaido: loaded vehicle-kilometers: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: hokkaido_actual_transport_tons_rank
-    title: 北海道_実運送_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 北海道_実運送_ランク
+      en: 'Hokkaido: actual transport: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: hokkaido_utilized_transport_tons_rank
-    title: 北海道_利用運送_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 北海道_利用運送_ランク
+      en: 'Hokkaido: consigned transport: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: hokkaido_operating_revenue_rank
-    title: 北海道_営業収入_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 北海道_営業収入_ランク
+      en: 'Hokkaido: operating revenue: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: tohoku_cumulative_existing_vehicle_count_rank
-    title: 東北_延実在車両数_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 東北_延実在車両数_ランク
+      en: 'Tohoku: total existing vehicle-days: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: tohoku_cumulative_operating_vehicle_count_rank
-    title: 東北_延実働車両数_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 東北_延実働車両数_ランク
+      en: 'Tohoku: total working vehicle-days: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: tohoku_traveled_kilometers_rank
-    title: 東北_走行キロ_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 東北_走行キロ_ランク
+      en: 'Tohoku: distance traveled: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: tohoku_loaded_kilometers_rank
-    title: 東北_実車キロ_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 東北_実車キロ_ランク
+      en: 'Tohoku: loaded distance: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: tohoku_actual_transport_tons_rank
-    title: 東北_実運送_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 東北_実運送_ランク
+      en: 'Tohoku: actual transport: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: tohoku_utilized_transport_tons_rank
-    title: 東北_利用運送_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 東北_利用運送_ランク
+      en: 'Tohoku: consigned transport: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: tohoku_operating_revenue_rank
-    title: 東北_営業収入_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 東北_営業収入_ランク
+      en: 'Tohoku: operating revenue: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: hokuriku_shinetsu_cumulative_existing_vehicle_count_rank
-    title: 北陸信越_延実在車両数_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 北陸信越_延実在車両数_ランク
+      en: 'Hokuriku-Shinetsu: total existing vehicle count: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: hokuriku_shinetsu_cumulative_operating_vehicle_count_rank
-    title: 北陸信越_延実働車両数_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 北陸信越_延実働車両数_ランク
+      en: 'Hokuriku-Shinetsu: total working vehicle count: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: hokuriku_shinetsu_traveled_kilometers_rank
-    title: 北陸信越_走行キロ_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 北陸信越_走行キロ_ランク
+      en: 'Hokuriku-Shinetsu: distance traveled: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: hokuriku_shinetsu_loaded_kilometers_rank
-    title: 北陸信越_実車キロ_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 北陸信越_実車キロ_ランク
+      en: 'Hokuriku-Shinetsu: loaded vehicle-kilometers: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: hokuriku_shinetsu_actual_transport_tons_rank
-    title: 北陸信越_実運送_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 北陸信越_実運送_ランク
+      en: 'Hokuriku-Shinetsu: actual transport: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: hokuriku_shinetsu_utilized_transport_tons_rank
-    title: 北陸信越_利用運送_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 北陸信越_利用運送_ランク
+      en: 'Hokuriku-Shinetsu: consigned transport: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: hokuriku_shinetsu_operating_revenue_rank
-    title: 北陸信越_営業収入_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 北陸信越_営業収入_ランク
+      en: 'Hokuriku-Shinetsu: operating revenue: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: kanto_cumulative_existing_vehicle_count_rank
-    title: 関東_延実在車両数_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 関東_延実在車両数_ランク
+      en: 'Kanto: total existing vehicle-days, rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: kanto_cumulative_operating_vehicle_count_rank
-    title: 関東_延実働車両数_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 関東_延実働車両数_ランク
+      en: 'Kanto: total working vehicle-days, rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: kanto_traveled_kilometers_rank
-    title: 関東_走行キロ_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 関東_走行キロ_ランク
+      en: 'Kanto: distance traveled (km), rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: kanto_loaded_kilometers_rank
-    title: 関東_実車キロ_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 関東_実車キロ_ランク
+      en: 'Kanto: loaded distance (km), rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: kanto_actual_transport_tons_rank
-    title: 関東_実運送_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 関東_実運送_ランク
+      en: 'Kanto: actual carriage, rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: kanto_utilized_transport_tons_rank
-    title: 関東_利用運送_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 関東_利用運送_ランク
+      en: 'Kanto: freight forwarding, rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: kanto_operating_revenue_rank
-    title: 関東_営業収入_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 関東_営業収入_ランク
+      en: 'Kanto: operating revenue, rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: chubu_cumulative_existing_vehicle_count_rank
-    title: 中部_延実在車両数_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 中部_延実在車両数_ランク
+      en: Chubu_total existing vehicles_rank
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: chubu_cumulative_operating_vehicle_count_rank
-    title: 中部_延実働車両数_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 中部_延実働車両数_ランク
+      en: Chubu_total working vehicles_rank
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: chubu_traveled_kilometers_rank
-    title: 中部_走行キロ_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 中部_走行キロ_ランク
+      en: Chubu_distance traveled_rank
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: chubu_loaded_kilometers_rank
-    title: 中部_実車キロ_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 中部_実車キロ_ランク
+      en: Chubu_loaded vehicle-km_rank
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: chubu_actual_transport_tons_rank
-    title: 中部_実運送_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 中部_実運送_ランク
+      en: Chubu_actual transport_rank
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: chubu_utilized_transport_tons_rank
-    title: 中部_利用運送_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 中部_利用運送_ランク
+      en: Chubu_freight forwarding_rank
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: chubu_operating_revenue_rank
-    title: 中部_営業収入_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 中部_営業収入_ランク
+      en: Chubu_operating revenue_rank
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: kinki_cumulative_existing_vehicle_count_rank
-    title: 近畿_延実在車両数_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 近畿_延実在車両数_ランク
+      en: 'Kinki: total existing vehicle-days, rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: kinki_cumulative_operating_vehicle_count_rank
-    title: 近畿_延実働車両数_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 近畿_延実働車両数_ランク
+      en: 'Kinki: total working vehicle-days, rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: kinki_traveled_kilometers_rank
-    title: 近畿_走行キロ_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 近畿_走行キロ_ランク
+      en: 'Kinki: distance traveled (km), rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: kinki_loaded_kilometers_rank
-    title: 近畿_実車キロ_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 近畿_実車キロ_ランク
+      en: 'Kinki: loaded distance (km), rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: kinki_actual_transport_tons_rank
-    title: 近畿_実運送_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 近畿_実運送_ランク
+      en: 'Kinki: actual carriage, rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: kinki_utilized_transport_tons_rank
-    title: 近畿_利用運送_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 近畿_利用運送_ランク
+      en: 'Kinki: freight forwarding, rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: kinki_operating_revenue_rank
-    title: 近畿_営業収入_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 近畿_営業収入_ランク
+      en: 'Kinki: operating revenue, rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: chugoku_cumulative_existing_vehicle_count_rank
-    title: 中国_延実在車両数_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 中国_延実在車両数_ランク
+      en: Chugoku_total existing vehicles_rank
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: chugoku_cumulative_operating_vehicle_count_rank
-    title: 中国_延実働車両数_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 中国_延実働車両数_ランク
+      en: Chugoku_total working vehicles_rank
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: chugoku_traveled_kilometers_rank
-    title: 中国_走行キロ_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 中国_走行キロ_ランク
+      en: Chugoku_distance traveled_rank
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: chugoku_loaded_kilometers_rank
-    title: 中国_実車キロ_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 中国_実車キロ_ランク
+      en: Chugoku_loaded vehicle-km_rank
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: chugoku_actual_transport_tons_rank
-    title: 中国_実運送_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 中国_実運送_ランク
+      en: Chugoku_actual transport_rank
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: chugoku_utilized_transport_tons_rank
-    title: 中国_利用運送_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 中国_利用運送_ランク
+      en: Chugoku_freight forwarding_rank
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: chugoku_operating_revenue_rank
-    title: 中国_営業収入_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 中国_営業収入_ランク
+      en: Chugoku_operating revenue_rank
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: shikoku_cumulative_existing_vehicle_count_rank
-    title: 四国_延実在車両数_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 四国_延実在車両数_ランク
+      en: 'Shikoku: total existing vehicle count: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: shikoku_cumulative_operating_vehicle_count_rank
-    title: 四国_延実働車両数_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 四国_延実働車両数_ランク
+      en: 'Shikoku: total working vehicle count: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: shikoku_traveled_kilometers_rank
-    title: 四国_走行キロ_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 四国_走行キロ_ランク
+      en: 'Shikoku: distance traveled: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: shikoku_loaded_kilometers_rank
-    title: 四国_実車キロ_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 四国_実車キロ_ランク
+      en: 'Shikoku: loaded vehicle-kilometers: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: shikoku_actual_transport_tons_rank
-    title: 四国_実運送_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 四国_実運送_ランク
+      en: 'Shikoku: actual transport: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: shikoku_utilized_transport_tons_rank
-    title: 四国_利用運送_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 四国_利用運送_ランク
+      en: 'Shikoku: consigned transport: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: shikoku_operating_revenue_rank
-    title: 四国_営業収入_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 四国_営業収入_ランク
+      en: 'Shikoku: operating revenue: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: kyushu_cumulative_existing_vehicle_count_rank
-    title: 九州_延実在車両数_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 九州_延実在車両数_ランク
+      en: Kyushu_total existing vehicles_rank
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: kyushu_cumulative_operating_vehicle_count_rank
-    title: 九州_延実働車両数_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 九州_延実働車両数_ランク
+      en: Kyushu_total working vehicles_rank
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: kyushu_traveled_kilometers_rank
-    title: 九州_走行キロ_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 九州_走行キロ_ランク
+      en: Kyushu_distance traveled_rank
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: kyushu_loaded_kilometers_rank
-    title: 九州_実車キロ_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 九州_実車キロ_ランク
+      en: Kyushu_loaded vehicle-km_rank
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: kyushu_actual_transport_tons_rank
-    title: 九州_実運送_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 九州_実運送_ランク
+      en: Kyushu_actual transport_rank
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: kyushu_utilized_transport_tons_rank
-    title: 九州_利用運送_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 九州_利用運送_ランク
+      en: Kyushu_freight forwarding_rank
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: kyushu_operating_revenue_rank
-    title: 九州_営業収入_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 九州_営業収入_ランク
+      en: Kyushu_operating revenue_rank
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: okinawa_cumulative_existing_vehicle_count_rank
-    title: 沖縄_延実在車両数_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 沖縄_延実在車両数_ランク
+      en: 'Okinawa: total existing vehicle-days: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: okinawa_cumulative_operating_vehicle_count_rank
-    title: 沖縄_延実働車両数_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 沖縄_延実働車両数_ランク
+      en: 'Okinawa: total working vehicle-days: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: okinawa_traveled_kilometers_rank
-    title: 沖縄_走行キロ_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 沖縄_走行キロ_ランク
+      en: 'Okinawa: distance traveled: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: okinawa_loaded_kilometers_rank
-    title: 沖縄_実車キロ_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 沖縄_実車キロ_ランク
+      en: 'Okinawa: loaded distance: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: okinawa_actual_transport_tons_rank
-    title: 沖縄_実運送_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 沖縄_実運送_ランク
+      en: 'Okinawa: actual transport: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: okinawa_utilized_transport_tons_rank
-    title: 沖縄_利用運送_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 沖縄_利用運送_ランク
+      en: 'Okinawa: consigned transport: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: okinawa_operating_revenue_rank
-    title: 沖縄_営業収入_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 沖縄_営業収入_ランク
+      en: 'Okinawa: operating revenue: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: national_cumulative_existing_vehicle_count_rank
-    title: 全国_延実在車両数_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 全国_延実在車両数_ランク
+      en: 'National: total existing vehicle count: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: national_cumulative_operating_vehicle_count_rank
-    title: 全国_延実働車両数_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 全国_延実働車両数_ランク
+      en: 'National: total working vehicle count: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: national_traveled_kilometers_rank
-    title: 全国_走行キロ_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 全国_走行キロ_ランク
+      en: 'National: distance traveled: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: national_loaded_kilometers_rank
-    title: 全国_実車キロ_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 全国_実車キロ_ランク
+      en: 'National: loaded vehicle-kilometers: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: national_actual_transport_tons_rank
-    title: 全国_実運送_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 全国_実運送_ランク
+      en: 'National: actual transport: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: national_utilized_transport_tons_rank
-    title: 全国_利用運送_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 全国_利用運送_ランク
+      en: 'National: consigned transport: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: national_operating_revenue_rank
-    title: 全国_営業収入_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 全国_営業収入_ランク
+      en: 'National: operating revenue: rank'
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: accident_count_traffic_accidents_rank
-    title: 事故件数_交通事故件数_ランク
-    description: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+    title:
+      ja: 事故件数_交通事故件数_ランク
+      en: Number of accidents_number of traffic accidents_rank
+    description:
+      ja: '秘匿化: ※各階層のデータ数が全データ数に対して約10%となるように階層化(0未満は空欄)'
+      en: 'Anonymization: ※stratified so that the number of data in each tier is about 10% of all data (below 0 is blank)'
   - name: accident_count_major_accidents_rank
-    title: 事故件数_重大事故件数_ランク
-    description: '秘匿化: 値が有る(1以上)か無いかで、0,1に秘匿化'
+    title:
+      ja: 事故件数_重大事故件数_ランク
+      en: Number of accidents_number of serious accidents_rank
+    description:
+      ja: '秘匿化: 値が有る(1以上)か無いかで、0,1に秘匿化'
+      en: 'Anonymization: anonymized to 0 or 1 by whether there is a value (1 or more) or not'
   - name: accident_count_fatalities_rank
-    title: 事故件数_死者数_ランク
-    description: '秘匿化: 値が有る(1以上)か無いかで、0,1に秘匿化'
+    title:
+      ja: 事故件数_死者数_ランク
+      en: Number of accidents_number of deaths_rank
+    description:
+      ja: '秘匿化: 値が有る(1以上)か無いかで、0,1に秘匿化'
+      en: 'Anonymization: anonymized to 0 or 1 by whether there is a value (1 or more) or not'
   - name: accident_count_injuries_rank
-    title: 事故件数_負傷者数_ランク
-    description: '秘匿化: 値が有る(1以上)か無いかで、0,1に秘匿化'
+    title:
+      ja: 事故件数_負傷者数_ランク
+      en: Number of accidents_number of injured_rank
+    description:
+      ja: '秘匿化: 値が有る(1以上)か無いかで、0,1に秘匿化'
+      en: 'Anonymization: anonymized to 0 or 1 by whether there is a value (1 or more) or not'
   - name: year
-    title: 年度
+    title:
+      ja: 年度
+      en: Fiscal year
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files

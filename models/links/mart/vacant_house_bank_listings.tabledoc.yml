@@ -18,119 +18,247 @@ description:
 sources: [links-akiyabank-2025]
 columns:
   - name: property_number_id
-    title: 物件番号ID
-    description: '秘匿化: 秘匿化有り'
+    title:
+      ja: 物件番号ID
+      en: Property number ID
+    description:
+      ja: '秘匿化: 秘匿化有り'
+      en: 'Anonymization: anonymized'
   - name: property_category
-    title: 物件種別名
+    title:
+      ja: 物件種別名
+      en: Property type name
     dimension: categorical
   - name: prefecture
-    title: 都道府県
+    title:
+      ja: 都道府県
+      en: Prefecture
   - name: city
-    title: 市区町村
+    title:
+      ja: 市区町村
+      en: Municipality
   - name: nearest_train_line
-    title: 交通1 路線
+    title:
+      ja: 交通1 路線
+      en: 'Transport 1: line'
   - name: nearest_station
-    title: 交通1 駅
+    title:
+      ja: 交通1 駅
+      en: 'Transport 1: station'
   - name: distance_to_nearest_station_on_foot
-    title: 交通1 徒歩
-    description: '単位: m'
+    title:
+      ja: 交通1 徒歩
+      en: 'Transport 1: walking'
+    description:
+      ja: '単位: m'
+      en: 'Unit: m'
   - name: amount_rent
-    title: 価格/賃料
-    description: '単位: 円'
+    title:
+      ja: 価格/賃料
+      en: Price/rent
+    description:
+      ja: '単位: 円'
+      en: 'Unit: yen'
   - name: date_of_construction
-    title: 建築年月日
+    title:
+      ja: 建築年月日
+      en: Construction date
   - name: construction
-    title: 建物構造
+    title:
+      ja: 建物構造
+      en: Building structure
     dimension: categorical
   - name: occupation_area
-    title: 専有面積
-    description: '単位: m2'
+    title:
+      ja: 専有面積
+      en: Exclusive floor area
+    description:
+      ja: '単位: m2'
+      en: 'Unit: m2'
   - name: total_number_of_units
-    title: 総戸数
+    title:
+      ja: 総戸数
+      en: Total number of dwelling units
   - name: layout
-    title: 間取り
+    title:
+      ja: 間取り
+      en: Floor plan
   - name: size_of_lot
-    title: 土地面積
-    description: '単位: m2'
+    title:
+      ja: 土地面積
+      en: Land area
+    description:
+      ja: '単位: m2'
+      en: 'Unit: m2'
   - name: size_of_lot_measurement_method
-    title: 土地面積計測方式
+    title:
+      ja: 土地面積計測方式
+      en: Land area measurement method
   - name: land_category
-    title: 地目
+    title:
+      ja: 地目
+      en: Land category
     dimension: categorical
   - name: city_planning_area
-    title: 都市計画
+    title:
+      ja: 都市計画
+      en: City planning
     dimension: categorical
   - name: use_district
-    title: 用途地域
+    title:
+      ja: 用途地域
+      en: Use district
     dimension: categorical
   - name: land_ownership
-    title: 土地権利
+    title:
+      ja: 土地権利
+      en: Land rights
   - name: private_road
-    title: 私道負担
+    title:
+      ja: 私道負担
+      en: Private road burden
   - name: setback
-    title: セットバック
+    title:
+      ja: セットバック
+      en: Setback
   - name: number_of_connected_roads
-    title: 接道状況
+    title:
+      ja: 接道状況
+      en: Road access status
   - name: strong_points
-    title: 物件アピール
+    title:
+      ja: 物件アピール
+      en: Property highlights
   - name: water_supply
-    title: 水道
+    title:
+      ja: 水道
+      en: Water supply
   - name: gus_supply
-    title: ガス
+    title:
+      ja: ガス
+      en: Gas
   - name: drainage
-    title: 排水
+    title:
+      ja: 排水
+      en: Drainage
   - name: place_of_washer
-    title: 洗濯置き場
+    title:
+      ja: 洗濯置き場
+      en: Washing machine space
   - name: bath
-    title: バス
+    title:
+      ja: バス
+      en: Bus
   - name: toilet
-    title: トイレ
+    title:
+      ja: トイレ
+      en: Toilet
   - name: toilet_note
-    title: トイレ 備考
+    title:
+      ja: トイレ 備考
+      en: Toilet notes
   - name: stove_heating_system
-    title: キッチン
+    title:
+      ja: キッチン
+      en: Kitchen
   - name: garden
-    title: 専用庭
+    title:
+      ja: 専用庭
+      en: Private garden
   - name: parking
-    title: 駐車場
+    title:
+      ja: 駐車場
+      en: Parking lot
   - name: for_office_use
-    title: 小学校距離
-    description: '単位: m'
+    title:
+      ja: 小学校距離
+      en: Distance to elementary school
+    description:
+      ja: '単位: m'
+      en: 'Unit: m'
   - name: interior_customizability
-    title: 中学校距離
-    description: '単位: m'
+    title:
+      ja: 中学校距離
+      en: Distance to junior high school
+    description:
+      ja: '単位: m'
+      en: 'Unit: m'
   - name: distance_to_elementary_school
-    title: コンビニ
-    description: '単位: m'
+    title:
+      ja: コンビニ
+      en: Convenience store
+    description:
+      ja: '単位: m'
+      en: 'Unit: m'
   - name: distance_to_junior_high_school
-    title: スーパー
-    description: '単位: m'
+    title:
+      ja: スーパー
+      en: Supermarket
+    description:
+      ja: '単位: m'
+      en: 'Unit: m'
   - name: distance_to_supermarket
-    title: ドラッグストア
-    description: '単位: m'
+    title:
+      ja: ドラッグストア
+      en: Drugstore
+    description:
+      ja: '単位: m'
+      en: 'Unit: m'
   - name: distance_to_shopping_district
-    title: 総合病院距離
-    description: '単位: m'
+    title:
+      ja: 総合病院距離
+      en: Distance to general hospital
+    description:
+      ja: '単位: m'
+      en: 'Unit: m'
   - name: distance_to_drug_store
-    title: 公園
-    description: '単位: m'
+    title:
+      ja: 公園
+      en: Park
+    description:
+      ja: '単位: m'
+      en: 'Unit: m'
   - name: distance_to_hospital
-    title: 銀行
-    description: '単位: m'
+    title:
+      ja: 銀行
+      en: Bank
+    description:
+      ja: '単位: m'
+      en: 'Unit: m'
   - name: floor_area_ratio
-    title: 容積率
-    description: '単位: %'
+    title:
+      ja: 容積率
+      en: Floor area ratio
+    description:
+      ja: '単位: %'
+      en: 'Unit: %'
   - name: building_coverage_ratio
-    title: 建ぺい率
-    description: '単位: %'
+    title:
+      ja: 建ぺい率
+      en: Building coverage ratio
+    description:
+      ja: '単位: %'
+      en: 'Unit: %'
   - name: farmland
-    title: 農地
+    title:
+      ja: 農地
+      en: Farmland
   - name: retail_premises
-    title: 店舗
+    title:
+      ja: 店舗
+      en: Store
   - name: prefecture_code
-    title: 都道府県コード
-    description: prefecture の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+    title:
+      ja: 都道府県コード
+      en: Prefecture code
+    description:
+      ja: prefecture の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+      en: Code assigned from the prefecture name at the start of prefecture. NULL for rows that do not start with a prefecture name
     entity: prefecture
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files

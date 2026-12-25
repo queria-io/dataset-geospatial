@@ -10,21 +10,45 @@ description:
 sources: [sosei-joho]
 columns:
   - name: package
-    title: データセット
-    description: G空間情報センターのデータセットの名前（links-soukogyou-2025 など）
+    title:
+      ja: データセット
+      en: Dataset
+    description:
+      ja: G空間情報センターのデータセットの名前（links-soukogyou-2025 など）
+      en: Name of the dataset at the G-Spatial Information Center (links-soukogyou-2025, etc.)
   - name: field_name
-    title: フィールド名
-    description: データ仕様書の表記のまま
+    title:
+      ja: フィールド名
+      en: Field name
+    description:
+      ja: データ仕様書の表記のまま
+      en: As written in the data specification
   - name: column_name
-    title: 列名
-    description: このデータセットのテーブルでの列名（field_name を小文字のスネークケースにしたもの）
+    title:
+      ja: 列名
+      en: Column name
+    description:
+      ja: このデータセットのテーブルでの列名（field_name を小文字のスネークケースにしたもの）
+      en: Column name in the tables of this dataset (field_name converted to lowercase snake case)
   - name: item_name
-    title: 項目名
+    title:
+      ja: 項目名
+      en: Item name
   - name: code
-    title: コード
-    description: コードの無い選択肢の一覧では NULL
+    title:
+      ja: コード
+      en: Code
+    description:
+      ja: コードの無い選択肢の一覧では NULL
+      en: NULL in choice lists without codes
   - name: label
-    title: 内容
+    title:
+      ja: 内容
+      en: Contents
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだデータ仕様書の SHA-256 です。source_files の sha256 に当たります
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだデータ仕様書の SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the data specification from which this row was read. Corresponds to sha256 in source_files

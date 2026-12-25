@@ -18,54 +18,120 @@ description:
 sources: [links-tetsudoujigyou-2025]
 columns:
   - name: year
-    title: 年度
-    description: '単位: 年度'
+    title:
+      ja: 年度
+      en: Fiscal year
+    description:
+      ja: '単位: 年度'
+      en: 'Unit: fiscal year'
   - name: corporation_name
-    title: 事業者名
+    title:
+      ja: 事業者名
+      en: Operator name
   - name: jurisdiction
-    title: 管轄
+    title:
+      ja: 管轄
+      en: Jurisdiction
   - name: category
-    title: 区分
+    title:
+      ja: 区分
+      en: Category
     dimension: categorical
   - name: total_day_kilometer_passenger
-    title: 延日キロ_旅客
-    description: '単位: 日キロ'
+    title:
+      ja: 延日キロ_旅客
+      en: 'Total day-kilometers: passengers'
+    description:
+      ja: '単位: 日キロ'
+      en: 'Unit: day-kilometers'
   - name: total_day_kilometer_cargo
-    title: 延日キロ_貨物
-    description: '単位: 日キロ'
+    title:
+      ja: 延日キロ_貨物
+      en: 'Total day-kilometers: freight'
+    description:
+      ja: '単位: 日キロ'
+      en: 'Unit: day-kilometers'
   - name: passenger_kilometer_commuter_pass_working
-    title: 旅客人キロ_定期_通勤
-    description: '単位: 千人キロ'
+    title:
+      ja: 旅客人キロ_定期_通勤
+      en: 'Passenger-kilometers: commuter pass: work commuting'
+    description:
+      ja: '単位: 千人キロ'
+      en: 'Unit: thousand person-kilometers'
   - name: passenger_kilometer_commuter_pass_student
-    title: 旅客人キロ_定期_通学
-    description: '単位: 千人キロ'
+    title:
+      ja: 旅客人キロ_定期_通学
+      en: 'Passenger-kilometers: commuter pass: school commuting'
+    description:
+      ja: '単位: 千人キロ'
+      en: 'Unit: thousand person-kilometers'
   - name: passenger_kilometer_non_commuter_pass
-    title: 旅客人キロ_定期外
-    description: '単位: 千人キロ'
+    title:
+      ja: 旅客人キロ_定期外
+      en: 'Passenger-kilometers: non-pass'
+    description:
+      ja: '単位: 千人キロ'
+      en: 'Unit: thousand person-kilometers'
   - name: passenger_kilometer_total
-    title: 旅客人キロ_合計
-    description: '単位: 千人キロ'
+    title:
+      ja: 旅客人キロ_合計
+      en: 'Passenger-kilometers: total'
+    description:
+      ja: '単位: 千人キロ'
+      en: 'Unit: thousand person-kilometers'
   - name: transported_tonnage_kilometer_container
-    title: 輸送トンキロ_コンテナ
-    description: '単位: トンキロ'
+    title:
+      ja: 輸送トンキロ_コンテナ
+      en: 'Transport ton-kilometers: containers'
+    description:
+      ja: '単位: トンキロ'
+      en: 'Unit: ton-kilometers'
   - name: transported_tonnage_kilometer_carload_service
-    title: 輸送トンキロ_車扱
-    description: '単位: トンキロ'
+    title:
+      ja: 輸送トンキロ_車扱
+      en: 'Transport ton-kilometers: carload'
+    description:
+      ja: '単位: トンキロ'
+      en: 'Unit: ton-kilometers'
   - name: transported_tonnage_kilometer_total
-    title: 輸送トンキロ_合計
-    description: '単位: トンキロ'
+    title:
+      ja: 輸送トンキロ_合計
+      en: 'Transport ton-kilometers: total'
+    description:
+      ja: '単位: トンキロ'
+      en: 'Unit: ton-kilometers'
   - name: average_passage_amount_passenger
-    title: 平均通過数量_旅客
-    description: '単位: 人 日'
+    title:
+      ja: 平均通過数量_旅客
+      en: 'Average passing volume: passengers'
+    description:
+      ja: '単位: 人 日'
+      en: 'Unit: person-days'
   - name: average_passage_amount_cargo
-    title: 平均通過数量_貨物
-    description: '単位: トン 日'
+    title:
+      ja: 平均通過数量_貨物
+      en: 'Average passing volume: freight'
+    description:
+      ja: '単位: トン 日'
+      en: 'Unit: ton-days'
   - name: average_transported_kilometer_passenger
-    title: 平均輸送キロ_旅客
-    description: '単位: キロ'
+    title:
+      ja: 平均輸送キロ_旅客
+      en: 'Average transport distance in km: passengers'
+    description:
+      ja: '単位: キロ'
+      en: 'Unit: kg'
   - name: average_transported_kilometer_cargo
-    title: 平均輸送キロ_貨物
-    description: '単位: キロ'
+    title:
+      ja: 平均輸送キロ_貨物
+      en: 'Average transport distance in km: freight'
+    description:
+      ja: '単位: キロ'
+      en: 'Unit: kg'
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files

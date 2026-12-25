@@ -18,72 +18,160 @@ description:
 sources: [links-modalshift-2024]
 columns:
   - name: prefecture_code_origin
-    title: 都道府県コード_発地
+    title:
+      ja: 都道府県コード_発地
+      en: 'Prefecture code: origin'
   - name: origin_prefecture
-    title: 都道府県名_発地
+    title:
+      ja: 都道府県名_発地
+      en: 'Prefecture name: origin'
   - name: prefecture_code_destination
-    title: 都道府県コード_着地
+    title:
+      ja: 都道府県コード_着地
+      en: 'Prefecture code: destination'
   - name: destination_prefecture
-    title: 都道府県名_着地
+    title:
+      ja: 都道府県名_着地
+      en: 'Prefecture name: destination'
   - name: survey_year
-    title: 調査年
-    description: '単位: 年'
+    title:
+      ja: 調査年
+      en: Survey year
+    description:
+      ja: '単位: 年'
+      en: 'Unit: years'
   - name: sample_size
-    title: サンプル数
-    description: '単位: 台'
+    title:
+      ja: サンプル数
+      en: Number of samples
+    description:
+      ja: '単位: 台'
+      en: 'Unit: vehicles'
   - name: average_maximum_load_capacity_kg
-    title: 平均_最大積載量(kg)
-    description: '単位: kg'
+    title:
+      ja: 平均_最大積載量(kg)
+      en: 'Average: maximum load capacity (kg)'
+    description:
+      ja: '単位: kg'
+      en: 'Unit: kg'
   - name: purpose_vehicle_count_dedicated_to_specific_shipper
-    title: 用途別_台数_特定荷主専属
-    description: '単位: 台'
+    title:
+      ja: 用途別_台数_特定荷主専属
+      en: By use, number of vehicles, dedicated to specific shippers
+    description:
+      ja: '単位: 台'
+      en: 'Unit: vehicles'
   - name: purpose_vehicle_count_mixed_cargo
-    title: 用途別_台数_積合せ貨物
-    description: '単位: 台'
+    title:
+      ja: 用途別_台数_積合せ貨物
+      en: By use, number of vehicles, consolidated cargo
+    description:
+      ja: '単位: 台'
+      en: 'Unit: vehicles'
   - name: purpose_vehicle_count_general_cargo
-    title: 用途別_台数_一般貨物
-    description: '単位: 台'
+    title:
+      ja: 用途別_台数_一般貨物
+      en: By use, number of vehicles, general cargo
+    description:
+      ja: '単位: 台'
+      en: 'Unit: vehicles'
   - name: purpose_vehicle_count_collection_and_delivery
-    title: 用途別_台数_集配
-    description: '単位: 台'
+    title:
+      ja: 用途別_台数_集配
+      en: By use, number of vehicles, pickup and delivery
+    description:
+      ja: '単位: 台'
+      en: 'Unit: vehicles'
   - name: purpose_vehicle_count_other
-    title: 用途別_台数_その他
-    description: '単位: 台'
+    title:
+      ja: 用途別_台数_その他
+      en: By use, number of vehicles, other
+    description:
+      ja: '単位: 台'
+      en: 'Unit: vehicles'
   - name: average_non_operating_days
-    title: 平均_休車日数
-    description: '単位: 日'
+    title:
+      ja: 平均_休車日数
+      en: 'Average: idle vehicle days'
+    description:
+      ja: '単位: 日'
+      en: 'Unit: days'
   - name: average_distance_traveled_during_survey_period
-    title: 平均_調査期間中の走行距離
-    description: '単位: km'
+    title:
+      ja: 平均_調査期間中の走行距離
+      en: 'Average: distance traveled during the survey period'
+    description:
+      ja: '単位: km'
+      en: 'Unit: km'
   - name: average_transport_frequency
-    title: 平均_輸送回数
-    description: '単位: 回'
+    title:
+      ja: 平均_輸送回数
+      en: 'Average: number of transport trips'
+    description:
+      ja: '単位: 回'
+      en: 'Unit: times'
   - name: average_weight_per_transport
-    title: 平均_輸送当たり重量
-    description: '単位: kg'
+    title:
+      ja: 平均_輸送当たり重量
+      en: 'Average: weight per trip'
+    description:
+      ja: '単位: kg'
+      en: 'Unit: kg'
   - name: average_load_rate_per_transport
-    title: 平均_輸送当たり積載率
-    description: '単位: %'
+    title:
+      ja: 平均_輸送当たり積載率
+      en: 'Average: load factor per trip'
+    description:
+      ja: '単位: %'
+      en: 'Unit: %'
   - name: origin_prefecture_latitude
-    title: 発地_都道府県_緯度
-    description: '単位: 度'
+    title:
+      ja: 発地_都道府県_緯度
+      en: Origin, prefecture, latitude
+    description:
+      ja: '単位: 度'
+      en: 'Unit: degrees'
   - name: origin_prefecture_longitude
-    title: 発地_都道府県_経度
-    description: '単位: 度'
+    title:
+      ja: 発地_都道府県_経度
+      en: Origin, prefecture, longitude
+    description:
+      ja: '単位: 度'
+      en: 'Unit: degrees'
   - name: destination_prefecture_latitude
-    title: 着地_都道府県_緯度
-    description: '単位: 度'
+    title:
+      ja: 着地_都道府県_緯度
+      en: Destination, prefecture, latitude
+    description:
+      ja: '単位: 度'
+      en: 'Unit: degrees'
   - name: destination_prefecture_longitude
-    title: 着地_都道府県_経度
-    description: '単位: 度'
+    title:
+      ja: 着地_都道府県_経度
+      en: Destination, prefecture, longitude
+    description:
+      ja: '単位: 度'
+      en: 'Unit: degrees'
   - name: origin_prefecture_code
-    title: 都道府県コード
-    description: origin_prefecture の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+    title:
+      ja: 都道府県コード
+      en: Prefecture code
+    description:
+      ja: origin_prefecture の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+      en: Code assigned from the prefecture name at the start of origin_prefecture. NULL for rows that do not start with a prefecture name
     entity: prefecture
   - name: destination_prefecture_code
-    title: 都道府県コード
-    description: destination_prefecture の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+    title:
+      ja: 都道府県コード
+      en: Prefecture code
+    description:
+      ja: destination_prefecture の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+      en: Code assigned from the prefecture name at the start of destination_prefecture. NULL for rows that do not start with a prefecture name
     entity: prefecture
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files

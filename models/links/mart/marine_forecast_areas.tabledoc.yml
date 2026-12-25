@@ -26,9 +26,17 @@ columns:
   - name: namekana
     title: namekana
   - name: accident_count
-    title: 事故件数
-    description: '単位: 件。船舶事故等調査報告書の事故発生場所をもとに集計'
+    title:
+      ja: 事故件数
+      en: Number of accidents
+    description:
+      ja: '単位: 件。船舶事故等調査報告書の事故発生場所をもとに集計'
+      en: 'Unit: cases. Aggregated based on the accident locations in marine accident investigation reports'
   - name: geometry
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files

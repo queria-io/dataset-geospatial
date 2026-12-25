@@ -18,41 +18,93 @@ description:
 sources: [links-naikoukaiungyou-2025]
 columns:
   - name: year
-    title: 調査年度
-    description: '単位: 年度'
+    title:
+      ja: 調査年度
+      en: Survey fiscal year
+    description:
+      ja: '単位: 年度'
+      en: 'Unit: fiscal year'
   - name: average_non_owned_ships
-    title: 平均保有外隻数
-    description: '単位: 隻。秘匿化: 秘匿化あり。年度平均'
+    title:
+      ja: 平均保有外隻数
+      en: Average number of oceangoing vessels owned
+    description:
+      ja: '単位: 隻。秘匿化: 秘匿化あり。年度平均'
+      en: 'Unit: vessels. Suppression: suppressed. Fiscal year average'
   - name: average_gross_tonnage
-    title: 平均総トン数
-    description: '単位: トン。秘匿化: 秘匿化あり。年度平均'
+    title:
+      ja: 平均総トン数
+      en: Average gross tonnage
+    description:
+      ja: '単位: トン。秘匿化: 秘匿化あり。年度平均'
+      en: 'Unit: tons. Suppression: suppressed. Fiscal year average'
   - name: average_voyage_days
-    title: 平均航海日数
-    description: '単位: 日。秘匿化: 秘匿化あり。年度平均'
+    title:
+      ja: 平均航海日数
+      en: Average number of voyage days
+    description:
+      ja: '単位: 日。秘匿化: 秘匿化あり。年度平均'
+      en: 'Unit: days. Suppression: suppressed. Fiscal year average'
   - name: average_total_crews
-    title: 乗組船員数
-    description: '単位: 人。秘匿化: 秘匿化あり。年度平均'
+    title:
+      ja: 乗組船員数
+      en: Number of seafarers on board
+    description:
+      ja: '単位: 人。秘匿化: 秘匿化あり。年度平均'
+      en: 'Unit: persons. Suppression: suppressed. Fiscal year average'
   - name: average_operational_crews
-    title: 部員の船員数
-    description: '単位: 人。秘匿化: 秘匿化あり。年度平均'
+    title:
+      ja: 部員の船員数
+      en: Number of seafarers among ratings
+    description:
+      ja: '単位: 人。秘匿化: 秘匿化あり。年度平均'
+      en: 'Unit: persons. Suppression: suppressed. Fiscal year average'
   - name: average_male_ratio_staffs
-    title: 乗組職員の性別:男性割合
-    description: '単位: %。秘匿化: 秘匿化あり。年度平均'
+    title:
+      ja: 乗組職員の性別:男性割合
+      en: 'Sex of officers on board: male ratio'
+    description:
+      ja: '単位: %。秘匿化: 秘匿化あり。年度平均'
+      en: 'Unit: %. Suppression: suppressed. Fiscal year average'
   - name: average_male_ratio_operational_crews
-    title: 部員の性別:男性割合
-    description: '単位: %。秘匿化: 秘匿化あり。年度平均'
+    title:
+      ja: 部員の性別:男性割合
+      en: Sex of ratings:share of males
+    description:
+      ja: '単位: %。秘匿化: 秘匿化あり。年度平均'
+      en: 'Unit: %. Suppression: suppressed. Fiscal year average'
   - name: average_foreigner_ratio_staffs
-    title: 職員の外国人割合
-    description: '単位: %。秘匿化: 秘匿化あり。年度平均'
+    title:
+      ja: 職員の外国人割合
+      en: Share of foreign nationals among staff
+    description:
+      ja: '単位: %。秘匿化: 秘匿化あり。年度平均'
+      en: 'Unit: %. Suppression: suppressed. Fiscal year average'
   - name: average_foreigner_operational_crews
-    title: 部員の外国人割合
-    description: '単位: %。秘匿化: 秘匿化あり。年度平均'
+    title:
+      ja: 部員の外国人割合
+      en: Share of foreign nationals among ratings
+    description:
+      ja: '単位: %。秘匿化: 秘匿化あり。年度平均'
+      en: 'Unit: %. Suppression: suppressed. Fiscal year average'
   - name: average_annual_salary_total_crews
-    title: 乗組船員の平均年収
-    description: '単位: 円。秘匿化: 秘匿化あり。年度平均'
+    title:
+      ja: 乗組船員の平均年収
+      en: Average annual income of seafarers on board
+    description:
+      ja: '単位: 円。秘匿化: 秘匿化あり。年度平均'
+      en: 'Unit: yen. Suppression: suppressed. Fiscal year average'
   - name: average_annual_salary_operational_crews
-    title: 部員の平均年収
-    description: '単位: 円。秘匿化: 秘匿化あり。年度平均'
+    title:
+      ja: 部員の平均年収
+      en: Average annual income of ratings
+    description:
+      ja: '単位: 円。秘匿化: 秘匿化あり。年度平均'
+      en: 'Unit: yen. Suppression: suppressed. Fiscal year average'
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files

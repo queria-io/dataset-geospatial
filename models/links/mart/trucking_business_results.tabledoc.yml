@@ -17,523 +17,1209 @@ sources:
 columns:
   - name: business_operator_id_1
   - name: industry_category
-    title: 業種区分
+    title:
+      ja: 業種区分
+      en: Industry category
     dimension: categorical
   - name: business_content_1
-    title: 事業内容1
+    title:
+      ja: 事業内容1
+      en: Business content 1
     dimension: categorical
   - name: business_content_2
-    title: 事業内容2
+    title:
+      ja: 事業内容2
+      en: Business content 2
     dimension: categorical
   - name: business_content_3
-    title: 事業内容3
+    title:
+      ja: 事業内容3
+      en: Business content 3
     dimension: categorical
   - name: commercial_vehicle_count_rank
-    title: 事業用自動車数_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 事業用自動車数_ランク
+      en: 'Number of commercial vehicles: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: commercial_vehicle_count_deviation_score
-    title: 事業用自動車数_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 事業用自動車数_偏差値
+      en: 'Number of commercial vehicles: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: employee_count_rank
-    title: 従業員数_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 従業員数_ランク
+      en: 'Number of employees: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: employee_count_deviation_score
-    title: 従業員数_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 従業員数_偏差値
+      en: 'Number of employees: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: driver_count_rank
-    title: 運転者数_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 運転者数_ランク
+      en: 'Number of drivers: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: driver_count_deviation_score
-    title: 運転者数_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 運転者数_偏差値
+      en: 'Number of drivers: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: hokkaido_cumulative_existing_vehicle_count_rank
-    title: 北海道_延実在車両数_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 北海道_延実在車両数_ランク
+      en: 'Hokkaido: total existing vehicle count: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: hokkaido_cumulative_existing_vehicle_count_deviation_score
-    title: 北海道_延実在車両数_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 北海道_延実在車両数_偏差値
+      en: 'Hokkaido: total existing vehicle count: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: hokkaido_cumulative_operating_vehicle_count_rank
-    title: 北海道_延実働車両数_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 北海道_延実働車両数_ランク
+      en: 'Hokkaido: total working vehicle count: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: hokkaido_cumulative_operating_vehicle_count_deviation_score
-    title: 北海道_延実働車両数_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 北海道_延実働車両数_偏差値
+      en: 'Hokkaido: total working vehicle count: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: hokkaido_traveled_kilometers_rank
-    title: 北海道_走行キロ_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 北海道_走行キロ_ランク
+      en: 'Hokkaido: distance traveled: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: hokkaido_traveled_kilometers_deviation_score
-    title: 北海道_走行キロ_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 北海道_走行キロ_偏差値
+      en: 'Hokkaido: distance traveled: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: hokkaido_loaded_kilometers_rank
-    title: 北海道_実車キロ_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 北海道_実車キロ_ランク
+      en: 'Hokkaido: loaded vehicle-kilometers: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: hokkaido_loaded_kilometers_deviation_score
-    title: 北海道_実車キロ_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 北海道_実車キロ_偏差値
+      en: 'Hokkaido: loaded vehicle-kilometers: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: hokkaido_actual_transport_tons_rank
-    title: 北海道_実運送_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 北海道_実運送_ランク
+      en: 'Hokkaido: actual transport: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: hokkaido_actual_transport_tons_deviation_score
-    title: 北海道_実運送_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 北海道_実運送_偏差値
+      en: 'Hokkaido: actual transport: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: hokkaido_utilized_transport_tons_rank
-    title: 北海道_利用運送_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 北海道_利用運送_ランク
+      en: 'Hokkaido: consigned transport: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: hokkaido_utilized_transport_tons_deviation_score
-    title: 北海道_利用運送_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 北海道_利用運送_偏差値
+      en: 'Hokkaido: consigned transport: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: hokkaido_operating_revenue_rank
-    title: 北海道_営業収入_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 北海道_営業収入_ランク
+      en: 'Hokkaido: operating revenue: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: hokkaido_operating_revenue_deviation_score
-    title: 北海道_営業収入_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 北海道_営業収入_偏差値
+      en: 'Hokkaido: operating revenue: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: tohoku_cumulative_existing_vehicle_count_rank
-    title: 東北_延実在車両数_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 東北_延実在車両数_ランク
+      en: 'Tohoku: total existing vehicle-days: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: tohoku_cumulative_existing_vehicle_count_deviation_score
-    title: 東北_延実在車両数_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 東北_延実在車両数_偏差値
+      en: 'Tohoku: total existing vehicle-days: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: tohoku_cumulative_operating_vehicle_count_rank
-    title: 東北_延実働車両数_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 東北_延実働車両数_ランク
+      en: 'Tohoku: total working vehicle-days: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: tohoku_cumulative_operating_vehicle_count_deviation_score
-    title: 東北_延実働車両数_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 東北_延実働車両数_偏差値
+      en: 'Tohoku: total working vehicle-days: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: tohoku_traveled_kilometers_rank
-    title: 東北_走行キロ_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 東北_走行キロ_ランク
+      en: 'Tohoku: distance traveled: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: tohoku_traveled_kilometers_deviation_score
-    title: 東北_走行キロ_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 東北_走行キロ_偏差値
+      en: 'Tohoku: distance traveled: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: tohoku_loaded_kilometers_rank
-    title: 東北_実車キロ_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 東北_実車キロ_ランク
+      en: 'Tohoku: loaded distance: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: tohoku_loaded_kilometers_deviation_score
-    title: 東北_実車キロ_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 東北_実車キロ_偏差値
+      en: 'Tohoku: loaded distance: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: tohoku_actual_transport_tons_rank
-    title: 東北_実運送_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 東北_実運送_ランク
+      en: 'Tohoku: actual transport: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: tohoku_actual_transport_tons_deviation_score
-    title: 東北_実運送_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 東北_実運送_偏差値
+      en: 'Tohoku: actual transport: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: tohoku_utilized_transport_tons_rank
-    title: 東北_利用運送_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 東北_利用運送_ランク
+      en: 'Tohoku: consigned transport: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: tohoku_utilized_transport_tons_deviation_score
-    title: 東北_利用運送_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 東北_利用運送_偏差値
+      en: 'Tohoku: consigned transport: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: tohoku_operating_revenue_rank
-    title: 東北_営業収入_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 東北_営業収入_ランク
+      en: 'Tohoku: operating revenue: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: tohoku_operating_revenue_deviation_score
-    title: 東北_営業収入_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 東北_営業収入_偏差値
+      en: 'Tohoku: operating revenue: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: hokuriku_shinetsu_cumulative_existing_vehicle_count_rank
-    title: 北陸信越_延実在車両数_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 北陸信越_延実在車両数_ランク
+      en: 'Hokuriku-Shinetsu: total existing vehicle count: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: hokuriku_shinetsu_cumulative_existing_vehicle_count_deviation_score
-    title: 北陸信越_延実在車両数_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 北陸信越_延実在車両数_偏差値
+      en: 'Hokuriku-Shinetsu: total existing vehicle count: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: hokuriku_shinetsu_cumulative_operating_vehicle_count_rank
-    title: 北陸信越_延実働車両数_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 北陸信越_延実働車両数_ランク
+      en: 'Hokuriku-Shinetsu: total working vehicle count: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: hokuriku_shinetsu_cumulative_operating_vehicle_count_deviation_score
-    title: 北陸信越_延実働車両数_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 北陸信越_延実働車両数_偏差値
+      en: 'Hokuriku-Shinetsu: total working vehicle count: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: hokuriku_shinetsu_traveled_kilometers_rank
-    title: 北陸信越_走行キロ_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 北陸信越_走行キロ_ランク
+      en: 'Hokuriku-Shinetsu: distance traveled: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: hokuriku_shinetsu_traveled_kilometers_deviation_score
-    title: 北陸信越_走行キロ_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 北陸信越_走行キロ_偏差値
+      en: 'Hokuriku-Shinetsu: distance traveled: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: hokuriku_shinetsu_loaded_kilometers_rank
-    title: 北陸信越_実車キロ_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 北陸信越_実車キロ_ランク
+      en: 'Hokuriku-Shinetsu: loaded vehicle-kilometers: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: hokuriku_shinetsu_loaded_kilometers_deviation_score
-    title: 北陸信越_実車キロ_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 北陸信越_実車キロ_偏差値
+      en: 'Hokuriku-Shinetsu: loaded vehicle-kilometers: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: hokuriku_shinetsu_actual_transport_tons_rank
-    title: 北陸信越_実運送_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 北陸信越_実運送_ランク
+      en: 'Hokuriku-Shinetsu: actual transport: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: hokuriku_shinetsu_actual_transport_tons_deviation_score
-    title: 北陸信越_実運送_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 北陸信越_実運送_偏差値
+      en: 'Hokuriku-Shinetsu: actual transport: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: hokuriku_shinetsu_utilized_transport_tons_rank
-    title: 北陸信越_利用運送_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 北陸信越_利用運送_ランク
+      en: 'Hokuriku-Shinetsu: consigned transport: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: hokuriku_shinetsu_utilized_transport_tons_deviation_score
-    title: 北陸信越_利用運送_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 北陸信越_利用運送_偏差値
+      en: 'Hokuriku-Shinetsu: consigned transport: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: hokuriku_shinetsu_operating_revenue_rank
-    title: 北陸信越_営業収入_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 北陸信越_営業収入_ランク
+      en: 'Hokuriku-Shinetsu: operating revenue: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: hokuriku_shinetsu_operating_revenue_deviation_score
-    title: 北陸信越_営業収入_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 北陸信越_営業収入_偏差値
+      en: 'Hokuriku-Shinetsu: operating revenue: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: kanto_cumulative_existing_vehicle_count_rank
-    title: 関東_延実在車両数_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 関東_延実在車両数_ランク
+      en: 'Kanto: total existing vehicle-days, rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: kanto_cumulative_existing_vehicle_count_deviation_score
-    title: 関東_延実在車両数_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 関東_延実在車両数_偏差値
+      en: 'Kanto: total existing vehicle-days, deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: kanto_cumulative_operating_vehicle_count_rank
-    title: 関東_延実働車両数_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 関東_延実働車両数_ランク
+      en: 'Kanto: total working vehicle-days, rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: kanto_cumulative_operating_vehicle_count_deviation_score
-    title: 関東_延実働車両数_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 関東_延実働車両数_偏差値
+      en: 'Kanto: total working vehicle-days, deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: kanto_traveled_kilometers_rank
-    title: 関東_走行キロ_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 関東_走行キロ_ランク
+      en: 'Kanto: distance traveled (km), rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: kanto_traveled_kilometers_deviation_score
-    title: 関東_走行キロ_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 関東_走行キロ_偏差値
+      en: 'Kanto: distance traveled (km), deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: kanto_loaded_kilometers_rank
-    title: 関東_実車キロ_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 関東_実車キロ_ランク
+      en: 'Kanto: loaded distance (km), rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: kanto_loaded_kilometers_deviation_score
-    title: 関東_実車キロ_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 関東_実車キロ_偏差値
+      en: 'Kanto: loaded distance (km), deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: kanto_actual_transport_tons_rank
-    title: 関東_実運送_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 関東_実運送_ランク
+      en: 'Kanto: actual carriage, rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: kanto_actual_transport_tons_deviation_score
-    title: 関東_実運送_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 関東_実運送_偏差値
+      en: 'Kanto: actual carriage, deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: kanto_utilized_transport_tons_rank
-    title: 関東_利用運送_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 関東_利用運送_ランク
+      en: 'Kanto: freight forwarding, rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: kanto_utilized_transport_tons_deviation_score
-    title: 関東_利用運送_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 関東_利用運送_偏差値
+      en: 'Kanto: freight forwarding, deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: kanto_operating_revenue_rank
-    title: 関東_営業収入_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 関東_営業収入_ランク
+      en: 'Kanto: operating revenue, rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: kanto_operating_revenue_deviation_score
-    title: 関東_営業収入_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 関東_営業収入_偏差値
+      en: 'Kanto: operating revenue, deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: chubu_cumulative_existing_vehicle_count_rank
-    title: 中部_延実在車両数_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 中部_延実在車両数_ランク
+      en: Chubu_total existing vehicles_rank
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: chubu_cumulative_existing_vehicle_count_deviation_score
-    title: 中部_延実在車両数_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 中部_延実在車両数_偏差値
+      en: Chubu_total existing vehicles_deviation score
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: chubu_cumulative_operating_vehicle_count_rank
-    title: 中部_延実働車両数_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 中部_延実働車両数_ランク
+      en: Chubu_total working vehicles_rank
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: chubu_cumulative_operating_vehicle_count_deviation_score
-    title: 中部_延実働車両数_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 中部_延実働車両数_偏差値
+      en: Chubu_total working vehicles_deviation score
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: chubu_traveled_kilometers_rank
-    title: 中部_走行キロ_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 中部_走行キロ_ランク
+      en: Chubu_distance traveled_rank
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: chubu_traveled_kilometers_deviation_score
-    title: 中部_走行キロ_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 中部_走行キロ_偏差値
+      en: Chubu_distance traveled_deviation score
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: chubu_loaded_kilometers_rank
-    title: 中部_実車キロ_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 中部_実車キロ_ランク
+      en: Chubu_loaded vehicle-km_rank
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: chubu_loaded_kilometers_deviation_score
-    title: 中部_実車キロ_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 中部_実車キロ_偏差値
+      en: Chubu_loaded vehicle-km_deviation score
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: chubu_actual_transport_tons_rank
-    title: 中部_実運送_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 中部_実運送_ランク
+      en: Chubu_actual transport_rank
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: chubu_actual_transport_tons_deviation_score
-    title: 中部_実運送_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 中部_実運送_偏差値
+      en: Chubu_actual transport_deviation score
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: chubu_utilized_transport_tons_rank
-    title: 中部_利用運送_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 中部_利用運送_ランク
+      en: Chubu_freight forwarding_rank
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: chubu_utilized_transport_tons_deviation_score
-    title: 中部_利用運送_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 中部_利用運送_偏差値
+      en: Chubu_freight forwarding_deviation score
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: chubu_operating_revenue_rank
-    title: 中部_営業収入_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 中部_営業収入_ランク
+      en: Chubu_operating revenue_rank
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: chubu_operating_revenue_deviation_score
-    title: 中部_営業収入_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 中部_営業収入_偏差値
+      en: Chubu_operating revenue_deviation score
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: kinki_cumulative_existing_vehicle_count_rank
-    title: 近畿_延実在車両数_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 近畿_延実在車両数_ランク
+      en: 'Kinki: total existing vehicle-days, rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: kinki_cumulative_existing_vehicle_count_deviation_score
-    title: 近畿_延実在車両数_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 近畿_延実在車両数_偏差値
+      en: 'Kinki: total existing vehicle-days, deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: kinki_cumulative_operating_vehicle_count_rank
-    title: 近畿_延実働車両数_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 近畿_延実働車両数_ランク
+      en: 'Kinki: total working vehicle-days, rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: kinki_cumulative_operating_vehicle_count_deviation_score
-    title: 近畿_延実働車両数_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 近畿_延実働車両数_偏差値
+      en: 'Kinki: total working vehicle-days, deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: kinki_traveled_kilometers_rank
-    title: 近畿_走行キロ_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 近畿_走行キロ_ランク
+      en: 'Kinki: distance traveled (km), rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: kinki_traveled_kilometers_deviation_score
-    title: 近畿_走行キロ_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 近畿_走行キロ_偏差値
+      en: 'Kinki: distance traveled (km), deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: kinki_loaded_kilometers_rank
-    title: 近畿_実車キロ_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 近畿_実車キロ_ランク
+      en: 'Kinki: loaded distance (km), rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: kinki_loaded_kilometers_deviation_score
-    title: 近畿_実車キロ_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 近畿_実車キロ_偏差値
+      en: 'Kinki: loaded distance (km), deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: kinki_actual_transport_tons_rank
-    title: 近畿_実運送_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 近畿_実運送_ランク
+      en: 'Kinki: actual carriage, rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: kinki_actual_transport_tons_deviation_score
-    title: 近畿_実運送_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 近畿_実運送_偏差値
+      en: 'Kinki: actual carriage, deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: kinki_utilized_transport_tons_rank
-    title: 近畿_利用運送_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 近畿_利用運送_ランク
+      en: 'Kinki: freight forwarding, rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: kinki_utilized_transport_tons_deviation_score
-    title: 近畿_利用運送_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 近畿_利用運送_偏差値
+      en: 'Kinki: freight forwarding, deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: kinki_operating_revenue_rank
-    title: 近畿_営業収入_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 近畿_営業収入_ランク
+      en: 'Kinki: operating revenue, rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: kinki_operating_revenue_deviation_score
-    title: 近畿_営業収入_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 近畿_営業収入_偏差値
+      en: 'Kinki: operating revenue, deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: chugoku_cumulative_existing_vehicle_count_rank
-    title: 中国_延実在車両数_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 中国_延実在車両数_ランク
+      en: Chugoku_total existing vehicles_rank
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: chugoku_cumulative_existing_vehicle_count_deviation_score
-    title: 中国_延実在車両数_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 中国_延実在車両数_偏差値
+      en: Chugoku_total existing vehicles_deviation score
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: chugoku_cumulative_operating_vehicle_count_rank
-    title: 中国_延実働車両数_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 中国_延実働車両数_ランク
+      en: Chugoku_total working vehicles_rank
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: chugoku_cumulative_operating_vehicle_count_deviation_score
-    title: 中国_延実働車両数_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 中国_延実働車両数_偏差値
+      en: Chugoku_total working vehicles_deviation score
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: chugoku_traveled_kilometers_rank
-    title: 中国_走行キロ_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 中国_走行キロ_ランク
+      en: Chugoku_distance traveled_rank
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: chugoku_traveled_kilometers_deviation_score
-    title: 中国_走行キロ_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 中国_走行キロ_偏差値
+      en: Chugoku_distance traveled_deviation score
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: chugoku_loaded_kilometers_rank
-    title: 中国_実車キロ_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 中国_実車キロ_ランク
+      en: Chugoku_loaded vehicle-km_rank
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: chugoku_loaded_kilometers_deviation_score
-    title: 中国_実車キロ_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 中国_実車キロ_偏差値
+      en: Chugoku_loaded vehicle-km_deviation score
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: chugoku_actual_transport_tons_rank
-    title: 中国_実運送_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 中国_実運送_ランク
+      en: Chugoku_actual transport_rank
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: chugoku_actual_transport_tons_deviation_score
-    title: 中国_実運送_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 中国_実運送_偏差値
+      en: Chugoku_actual transport_deviation score
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: chugoku_utilized_transport_tons_rank
-    title: 中国_利用運送_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 中国_利用運送_ランク
+      en: Chugoku_freight forwarding_rank
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: chugoku_utilized_transport_tons_deviation_score
-    title: 中国_利用運送_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 中国_利用運送_偏差値
+      en: Chugoku_freight forwarding_deviation score
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: chugoku_operating_revenue_rank
-    title: 中国_営業収入_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 中国_営業収入_ランク
+      en: Chugoku_operating revenue_rank
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: chugoku_operating_revenue_deviation_score
-    title: 中国_営業収入_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 中国_営業収入_偏差値
+      en: Chugoku_operating revenue_deviation score
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: shikoku_cumulative_existing_vehicle_count_rank
-    title: 四国_延実在車両数_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 四国_延実在車両数_ランク
+      en: 'Shikoku: total existing vehicle count: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: shikoku_cumulative_existing_vehicle_count_deviation_score
-    title: 四国_延実在車両数_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 四国_延実在車両数_偏差値
+      en: 'Shikoku: total existing vehicle count: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: shikoku_cumulative_operating_vehicle_count_rank
-    title: 四国_延実働車両数_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 四国_延実働車両数_ランク
+      en: 'Shikoku: total working vehicle count: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: shikoku_cumulative_operating_vehicle_count_deviation_score
-    title: 四国_延実働車両数_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 四国_延実働車両数_偏差値
+      en: 'Shikoku: total working vehicle count: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: shikoku_traveled_kilometers_rank
-    title: 四国_走行キロ_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 四国_走行キロ_ランク
+      en: 'Shikoku: distance traveled: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: shikoku_traveled_kilometers_deviation_score
-    title: 四国_走行キロ_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 四国_走行キロ_偏差値
+      en: 'Shikoku: distance traveled: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: shikoku_loaded_kilometers_rank
-    title: 四国_実車キロ_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 四国_実車キロ_ランク
+      en: 'Shikoku: loaded vehicle-kilometers: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: shikoku_loaded_kilometers_deviation_score
-    title: 四国_実車キロ_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 四国_実車キロ_偏差値
+      en: 'Shikoku: loaded vehicle-kilometers: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: shikoku_actual_transport_tons_rank
-    title: 四国_実運送_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 四国_実運送_ランク
+      en: 'Shikoku: actual transport: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: shikoku_actual_transport_tons_deviation_score
-    title: 四国_実運送_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 四国_実運送_偏差値
+      en: 'Shikoku: actual transport: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: shikoku_utilized_transport_tons_rank
-    title: 四国_利用運送_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 四国_利用運送_ランク
+      en: 'Shikoku: consigned transport: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: shikoku_utilized_transport_tons_deviation_score
-    title: 四国_利用運送_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 四国_利用運送_偏差値
+      en: 'Shikoku: consigned transport: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: shikoku_operating_revenue_rank
-    title: 四国_営業収入_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 四国_営業収入_ランク
+      en: 'Shikoku: operating revenue: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: shikoku_operating_revenue_deviation_score
-    title: 四国_営業収入_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 四国_営業収入_偏差値
+      en: 'Shikoku: operating revenue: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: kyushu_cumulative_existing_vehicle_count_rank
-    title: 九州_延実在車両数_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 九州_延実在車両数_ランク
+      en: Kyushu_total existing vehicles_rank
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: kyushu_cumulative_existing_vehicle_count_deviation_score
-    title: 九州_延実在車両数_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 九州_延実在車両数_偏差値
+      en: Kyushu_total existing vehicles_deviation score
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: kyushu_cumulative_operating_vehicle_count_rank
-    title: 九州_延実働車両数_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 九州_延実働車両数_ランク
+      en: Kyushu_total working vehicles_rank
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: kyushu_cumulative_operating_vehicle_count_deviation_score
-    title: 九州_延実働車両数_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 九州_延実働車両数_偏差値
+      en: Kyushu_total working vehicles_deviation score
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: kyushu_traveled_kilometers_rank
-    title: 九州_走行キロ_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 九州_走行キロ_ランク
+      en: Kyushu_distance traveled_rank
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: kyushu_traveled_kilometers_deviation_score
-    title: 九州_走行キロ_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 九州_走行キロ_偏差値
+      en: Kyushu_distance traveled_deviation score
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: kyushu_loaded_kilometers_rank
-    title: 九州_実車キロ_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 九州_実車キロ_ランク
+      en: Kyushu_loaded vehicle-km_rank
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: kyushu_loaded_kilometers_deviation_score
-    title: 九州_実車キロ_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 九州_実車キロ_偏差値
+      en: Kyushu_loaded vehicle-km_deviation score
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: kyushu_actual_transport_tons_rank
-    title: 九州_実運送_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 九州_実運送_ランク
+      en: Kyushu_actual transport_rank
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: kyushu_actual_transport_tons_deviation_score
-    title: 九州_実運送_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 九州_実運送_偏差値
+      en: Kyushu_actual transport_deviation score
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: kyushu_utilized_transport_tons_rank
-    title: 九州_利用運送_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 九州_利用運送_ランク
+      en: Kyushu_freight forwarding_rank
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: kyushu_utilized_transport_tons_deviation_score
-    title: 九州_利用運送_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 九州_利用運送_偏差値
+      en: Kyushu_freight forwarding_deviation score
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: kyushu_operating_revenue_rank
-    title: 九州_営業収入_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 九州_営業収入_ランク
+      en: Kyushu_operating revenue_rank
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: kyushu_operating_revenue_deviation_score
-    title: 九州_営業収入_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 九州_営業収入_偏差値
+      en: Kyushu_operating revenue_deviation score
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: okinawa_cumulative_existing_vehicle_count_rank
-    title: 沖縄_延実在車両数_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 沖縄_延実在車両数_ランク
+      en: 'Okinawa: total existing vehicle-days: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: okinawa_cumulative_existing_vehicle_count_deviation_score
-    title: 沖縄_延実在車両数_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 沖縄_延実在車両数_偏差値
+      en: 'Okinawa: total existing vehicle-days: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: okinawa_cumulative_operating_vehicle_count_rank
-    title: 沖縄_延実働車両数_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 沖縄_延実働車両数_ランク
+      en: 'Okinawa: total working vehicle-days: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: okinawa_cumulative_operating_vehicle_count_deviation_score
-    title: 沖縄_延実働車両数_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 沖縄_延実働車両数_偏差値
+      en: 'Okinawa: total working vehicle-days: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: okinawa_traveled_kilometers_rank
-    title: 沖縄_走行キロ_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 沖縄_走行キロ_ランク
+      en: 'Okinawa: distance traveled: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: okinawa_traveled_kilometers_deviation_score
-    title: 沖縄_走行キロ_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 沖縄_走行キロ_偏差値
+      en: 'Okinawa: distance traveled: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: okinawa_loaded_kilometers_rank
-    title: 沖縄_実車キロ_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 沖縄_実車キロ_ランク
+      en: 'Okinawa: loaded distance: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: okinawa_loaded_kilometers_deviation_score
-    title: 沖縄_実車キロ_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 沖縄_実車キロ_偏差値
+      en: 'Okinawa: loaded distance: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: okinawa_actual_transport_tons_rank
-    title: 沖縄_実運送_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 沖縄_実運送_ランク
+      en: 'Okinawa: actual transport: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: okinawa_actual_transport_tons_deviation_score
-    title: 沖縄_実運送_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 沖縄_実運送_偏差値
+      en: 'Okinawa: actual transport: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: okinawa_utilized_transport_tons_rank
-    title: 沖縄_利用運送_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 沖縄_利用運送_ランク
+      en: 'Okinawa: consigned transport: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: okinawa_utilized_transport_tons_deviation_score
-    title: 沖縄_利用運送_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 沖縄_利用運送_偏差値
+      en: 'Okinawa: consigned transport: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: okinawa_operating_revenue_rank
-    title: 沖縄_営業収入_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 沖縄_営業収入_ランク
+      en: 'Okinawa: operating revenue: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: okinawa_operating_revenue_deviation_score
-    title: 沖縄_営業収入_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 沖縄_営業収入_偏差値
+      en: 'Okinawa: operating revenue: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: national_cumulative_existing_vehicle_count_rank
-    title: 全国_延実在車両数_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 全国_延実在車両数_ランク
+      en: 'National: total existing vehicle count: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: national_cumulative_existing_vehicle_count_deviation_score
-    title: 全国_延実在車両数_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 全国_延実在車両数_偏差値
+      en: 'National: total existing vehicle count: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: national_cumulative_operating_vehicle_count_rank
-    title: 全国_延実働車両数_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 全国_延実働車両数_ランク
+      en: 'National: total working vehicle count: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: national_cumulative_operating_vehicle_count_deviation_score
-    title: 全国_延実働車両数_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 全国_延実働車両数_偏差値
+      en: 'National: total working vehicle count: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: national_traveled_kilometers_rank
-    title: 全国_走行キロ_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 全国_走行キロ_ランク
+      en: 'National: distance traveled: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: national_traveled_kilometers_deviation_score
-    title: 全国_走行キロ_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 全国_走行キロ_偏差値
+      en: 'National: distance traveled: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: national_loaded_kilometers_rank
-    title: 全国_実車キロ_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 全国_実車キロ_ランク
+      en: 'National: loaded vehicle-kilometers: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: national_loaded_kilometers_deviation_score
-    title: 全国_実車キロ_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 全国_実車キロ_偏差値
+      en: 'National: loaded vehicle-kilometers: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: national_actual_transport_tons_rank
-    title: 全国_実運送_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 全国_実運送_ランク
+      en: 'National: actual transport: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: national_actual_transport_tons_deviation_score
-    title: 全国_実運送_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 全国_実運送_偏差値
+      en: 'National: actual transport: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: national_utilized_transport_tons_rank
-    title: 全国_利用運送_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 全国_利用運送_ランク
+      en: 'National: consigned transport: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: national_utilized_transport_tons_deviation_score
-    title: 全国_利用運送_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 全国_利用運送_偏差値
+      en: 'National: consigned transport: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: national_operating_revenue_rank
-    title: 全国_営業収入_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 全国_営業収入_ランク
+      en: 'National: operating revenue: rank'
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: national_operating_revenue_deviation_score
-    title: 全国_営業収入_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 全国_営業収入_偏差値
+      en: 'National: operating revenue: deviation score'
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: accident_count_traffic_accidents_rank
-    title: 事故件数_交通事故件数_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 事故件数_交通事故件数_ランク
+      en: Number of accidents_number of traffic accidents_rank
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: accident_count_traffic_accidents_deviation_score
-    title: 事故件数_交通事故件数_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 事故件数_交通事故件数_偏差値
+      en: Number of accidents_number of traffic accidents_deviation score
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: accident_count_major_accidents_rank
-    title: 事故件数_重大事故件数_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 事故件数_重大事故件数_ランク
+      en: Number of accidents_number of serious accidents_rank
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: accident_count_major_accidents_deviation_score
-    title: 事故件数_重大事故件数_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 事故件数_重大事故件数_偏差値
+      en: Number of accidents_number of serious accidents_deviation score
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: accident_count_fatalities_rank
-    title: 事故件数_死者数_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 事故件数_死者数_ランク
+      en: Number of accidents_number of deaths_rank
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: accident_count_fatalities_deviation_score
-    title: 事故件数_死者数_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 事故件数_死者数_偏差値
+      en: Number of accidents_number of deaths_deviation score
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: accident_count_injuries_rank
-    title: 事故件数_負傷者数_ランク
-    description: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+    title:
+      ja: 事故件数_負傷者数_ランク
+      en: Number of accidents_number of injured_rank
+    description:
+      ja: '秘匿化: ※1~10のランクで秘匿化 ※各階層のデータ数が全データ数に対して約10%となるように階層化'
+      en: 'Anonymization: ※anonymized with ranks 1 to 10 ※stratified so that the number of data in each tier is about 10% of all data'
   - name: accident_count_injuries_deviation_score
-    title: 事故件数_負傷者数_偏差値
-    description: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+    title:
+      ja: 事故件数_負傷者数_偏差値
+      en: Number of accidents_number of injured_deviation score
+    description:
+      ja: '秘匿化: ※偏差値100までは実数、100超は「999」で秘匿化'
+      en: 'Anonymization: ※actual value up to a deviation score of 100; over 100 is anonymized as "999"'
   - name: year
-    title: 年度
+    title:
+      ja: 年度
+      en: Fiscal year
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files

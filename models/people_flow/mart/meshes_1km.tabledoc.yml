@@ -24,25 +24,49 @@ licenses:
     attribution_required: true
 columns:
   - name: mesh_code
-    title: 3 次メッシュコード
-    description: 8 桁（JIS X 0410）
+    title:
+      ja: 3 次メッシュコード
+      en: 3rd-level mesh code
+    description:
+      ja: 8 桁（JIS X 0410）
+      en: 8 digits (JIS X 0410)
     entity: mesh
   - name: prefecture_code
-    title: 都道府県コード
-    description: 2 桁
+    title:
+      ja: 都道府県コード
+      en: Prefecture code
+    description:
+      ja: 2 桁
+      en: 2 digits
     entity: prefecture
   - name: city_code
-    title: 市区町村コード（5 桁）
-    description: 政令指定都市は区
+    title:
+      ja: 市区町村コード（5 桁）
+      en: Municipality code (5 digits)
+    description:
+      ja: 政令指定都市は区
+      en: Wards for designated cities
     entity: city
   - name: local_government_code
-    title: 全国地方公共団体コード
-    description: city_code に検査数字を付けた 6 桁
+    title:
+      ja: 全国地方公共団体コード
+      en: Local government code
+    description:
+      ja: city_code に検査数字を付けた 6 桁
+      en: '6 digits: city_code with a check digit appended'
     entity: city
   - name: longitude
-    title: 中心の経度
+    title:
+      ja: 中心の経度
+      en: Center longitude
   - name: latitude
-    title: 中心の緯度
+    title:
+      ja: 中心の緯度
+      en: Center latitude
   - name: geometry
-    title: メッシュの形
-    description: ポリゴン（経緯度）
+    title:
+      ja: メッシュの形
+      en: Mesh shape
+    description:
+      ja: ポリゴン（経緯度）
+      en: Polygon (longitude and latitude)

@@ -20,55 +20,123 @@ sources:
     url: https://www.geospatial.jp/ckan/dataset/links-rentacars-2025
 columns:
   - name: office_vehicle_allocation_list_office_id
-    title: 事務所別車種別配置車両数一覧_事業所ID
-    description: '秘匿化: 秘匿化あり。事業者名をもとにID付与'
+    title:
+      ja: 事務所別車種別配置車両数一覧_事業所ID
+      en: List of vehicles stationed by office and vehicle type_establishment ID
+    description:
+      ja: '秘匿化: 秘匿化あり。事業者名をもとにID付与'
+      en: 'Anonymization: anonymized. ID assigned based on the business operator name'
   - name: office_vehicle_allocation_list_transport_branch
-    title: 事務所別車種別配置車両数一覧_管轄運輸支局
+    title:
+      ja: 事務所別車種別配置車両数一覧_管轄運輸支局
+      en: List of vehicles stationed by office and vehicle type_competent District Transport Branch Office
   - name: office_vehicle_allocation_list_location
-    title: 事務所別車種別配置車両数一覧_所在地
-    description: '秘匿化: 秘匿化あり。市区町村単位で秘匿化'
+    title:
+      ja: 事務所別車種別配置車両数一覧_所在地
+      en: List of vehicles stationed by office and vehicle type_address
+    description:
+      ja: '秘匿化: 秘匿化あり。市区町村単位で秘匿化'
+      en: 'Anonymization: anonymized at the municipality level'
   - name: owned_vehicles_passenger
-    title: 保有車両数_乗用
-    description: '単位: 両'
+    title:
+      ja: 保有車両数_乗用
+      en: 'Number of vehicles owned: passenger vehicles'
+    description:
+      ja: '単位: 両'
+      en: 'Unit: cars'
   - name: owned_vehicles_bus
-    title: 保有車両数_バス
-    description: '単位: 両'
+    title:
+      ja: 保有車両数_バス
+      en: 'Number of vehicles owned: buses'
+    description:
+      ja: '単位: 両'
+      en: 'Unit: cars'
   - name: owned_vehicles_truck
-    title: 保有車両数_貨物
-    description: '単位: 両'
+    title:
+      ja: 保有車両数_貨物
+      en: 'Number of vehicles owned: freight vehicles'
+    description:
+      ja: '単位: 両'
+      en: 'Unit: cars'
   - name: owned_vehicles_special_purpose
-    title: 保有車両数_特種
-    description: '単位: 両'
+    title:
+      ja: 保有車両数_特種
+      en: 'Number of vehicles owned: special-purpose vehicles'
+    description:
+      ja: '単位: 両'
+      en: 'Unit: cars'
   - name: owned_vehicles_motorcycle
-    title: 保有車両数_二輪
-    description: '単位: 両'
+    title:
+      ja: 保有車両数_二輪
+      en: 'Number of vehicles owned: two-wheeled vehicles'
+    description:
+      ja: '単位: 両'
+      en: 'Unit: cars'
   - name: owned_vehicles_total
-    title: 保有車両数_合計
-    description: '単位: 両'
+    title:
+      ja: 保有車両数_合計
+      en: 'Number of vehicles owned: total'
+    description:
+      ja: '単位: 両'
+      en: 'Unit: cars'
   - name: number_of_offices_total
-    title: 事業所数
+    title:
+      ja: 事業所数
+      en: Number of establishments
   - name: total_passenger
-    title: 合計数_乗用
-    description: '単位: 両'
+    title:
+      ja: 合計数_乗用
+      en: 'Total number: passenger vehicles'
+    description:
+      ja: '単位: 両'
+      en: 'Unit: cars'
   - name: total_bus
-    title: 合計数_バス
-    description: '単位: 両'
+    title:
+      ja: 合計数_バス
+      en: 'Total number: buses'
+    description:
+      ja: '単位: 両'
+      en: 'Unit: cars'
   - name: total_truck
-    title: 合計数_貨物
-    description: '単位: 両'
+    title:
+      ja: 合計数_貨物
+      en: 'Total number: freight vehicles'
+    description:
+      ja: '単位: 両'
+      en: 'Unit: cars'
   - name: total_special_purpose
-    title: 合計数_特種
-    description: '単位: 両'
+    title:
+      ja: 合計数_特種
+      en: 'Total number: special-purpose vehicles'
+    description:
+      ja: '単位: 両'
+      en: 'Unit: cars'
   - name: total_motorcycle
-    title: 合計数_二輪
-    description: '単位: 両'
+    title:
+      ja: 合計数_二輪
+      en: 'Total number: two-wheeled vehicles'
+    description:
+      ja: '単位: 両'
+      en: 'Unit: cars'
   - name: total_sum
-    title: 合計数_合計
-    description: '単位: 両'
+    title:
+      ja: 合計数_合計
+      en: 'Total number: total'
+    description:
+      ja: '単位: 両'
+      en: 'Unit: cars'
   - name: prefecture_code
-    title: 都道府県コード
-    description: office_vehicle_allocation_list_location の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+    title:
+      ja: 都道府県コード
+      en: Prefecture code
+    description:
+      ja: office_vehicle_allocation_list_location の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+      en: Code assigned from the prefecture name at the start of office_vehicle_allocation_list_location. NULL for rows that do not start with a prefecture name
     entity: prefecture
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files

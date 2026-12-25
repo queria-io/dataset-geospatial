@@ -18,42 +18,92 @@ description:
 sources: [links-soukogyou-2025]
 columns:
   - name: business_operator_id
-    title: 事業者ID
-    description: '秘匿化: 秘匿化有(新規ID付与)'
+    title:
+      ja: 事業者ID
+      en: Operator ID
+    description:
+      ja: '秘匿化: 秘匿化有(新規ID付与)'
+      en: 'Anonymization: anonymized (new ID assigned)'
   - name: office_id
-    title: 営業所ID
-    description: '秘匿化: 秘匿化有(新規ID付与)'
+    title:
+      ja: 営業所ID
+      en: Business office ID
+    description:
+      ja: '秘匿化: 秘匿化有(新規ID付与)'
+      en: 'Anonymization: anonymized (new ID assigned)'
   - name: office_address
-    title: 営業所の住所
-    description: '秘匿化: 都道府県単位で秘匿化'
+    title:
+      ja: 営業所の住所
+      en: Business office address
+    description:
+      ja: '秘匿化: 都道府県単位で秘匿化'
+      en: 'Anonymization: anonymized at the prefecture level'
   - name: yearly_term_year
-    title: 年期_年度
-    description: '単位: 年度。※第1~4四半期の年間4時点の期末情報を整理'
+    title:
+      ja: 年期_年度
+      en: 'Period: fiscal year'
+    description:
+      ja: '単位: 年度。※第1~4四半期の年間4時点の期末情報を整理'
+      en: 'Unit: fiscal year. Note: period-end information at the 4 points in the year of quarters 1-4 is organized'
   - name: yearly_term_quarter
-    title: 年期_四半期
-    description: '単位: 半期。※第1~4四半期の年間4時点の期末情報を整理'
+    title:
+      ja: 年期_四半期
+      en: 'Period: quarter'
+    description:
+      ja: '単位: 半期。※第1~4四半期の年間4時点の期末情報を整理'
+      en: 'Unit: half year. Note: period-end information at the 4 points in the year of quarters 1-4 is organized'
   - name: item_name
-    title: 品目名
+    title:
+      ja: 品目名
+      en: Item name
     dimension: categorical
   - name: ending_balance_previous_term_quantity
-    title: 前期末保管残高_数量
-    description: '単位: トン'
+    title:
+      ja: 前期末保管残高_数量
+      en: 'Storage balance at end of previous period: quantity'
+    description:
+      ja: '単位: トン'
+      en: 'Unit: tons'
   - name: receipts_during_term_quantity
-    title: 当期中入庫高_数量
-    description: '単位: トン'
+    title:
+      ja: 当期中入庫高_数量
+      en: 'Warehousing receipts during the period: quantity'
+    description:
+      ja: '単位: トン'
+      en: 'Unit: tons'
   - name: shipments_during_term_quantity
-    title: 当期中出庫高_数量
-    description: '単位: トン'
+    title:
+      ja: 当期中出庫高_数量
+      en: 'Warehousing withdrawals during the period: quantity'
+    description:
+      ja: '単位: トン'
+      en: 'Unit: tons'
   - name: ending_balance_current_term_quantity
-    title: 当期末保管残高_数量
-    description: '単位: トン'
+    title:
+      ja: 当期末保管残高_数量
+      en: 'Stored balance at end of period: quantity'
+    description:
+      ja: '単位: トン'
+      en: 'Unit: tons'
   - name: ending_balance_current_term_amount
-    title: 当期末保管残高_金額
-    description: '単位: 千円'
+    title:
+      ja: 当期末保管残高_金額
+      en: 'Stored balance at end of period: amount'
+    description:
+      ja: '単位: 千円'
+      en: 'Unit: thousand yen'
   - name: prefecture_code
-    title: 都道府県コード
-    description: office_address の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+    title:
+      ja: 都道府県コード
+      en: Prefecture code
+    description:
+      ja: office_address の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+      en: Code assigned from the prefecture name at the start of office_address. NULL for rows that do not start with a prefecture name
     entity: prefecture
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files
