@@ -1,5 +1,7 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 飛行計画の取得ファイル
+title:
+  ja: 飛行計画の取得ファイル
+  en: Source files of the flight plans
 description: 月別飛行計画を作成するときに使ったGeoJSONの取得記録です。1行は配布ファイル1件です。月によって複数ファイルに分かれています。
 sources:
 - id: links-mujinkoukuukihikoukeikaku-2024

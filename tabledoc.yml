@@ -138,23 +138,31 @@ schemas:
 
         In the links schema, businesses are identified by newly assigned IDs, and many numbers are concealed as 10-level ranks (such as "9.0 or more and less than 12.0") or aggregated to the prefecture or municipality level. The area and period differ by file, and some files are samples extracted from part of the country. Read the description of each table before you use it.
   - name: links_flight_plans
-    title: Project LINKS 無人航空機飛行計画
+    title:
+      ja: Project LINKS 無人航空機飛行計画
+      en: Project LINKS drone flight plans
   - name: people_flow
-    title: 全国の人流オープンデータ
+    title:
+      ja: 全国の人流オープンデータ
+      en: Nationwide people flow open data
     description:
       ja: |-
         people_flow スキーマには、国土交通省の「全国の人流オープンデータ」を収録しています。2019〜2021 年の月ごとの滞在人口で、全国の 1km メッシュ別と、市区町村別に滞在者の居住地で分けたものがあり、平日・休日と昼・深夜で分かれています。スマートフォンの位置情報から Agoop が推計した値です。
       en: |-
         The people_flow schema has the Ministry of Land, Infrastructure, Transport and Tourism's "Nationwide People Flow Open Data". It holds the monthly stay population for 2019 to 2021, by 1 km mesh nationwide and by municipality split by the visitors' residence, divided into weekdays and holidays and into daytime and late night. Agoop estimated the values from smartphone location data.
   - name: cadastral_maps
-    title: 登記所備付地図
+    title:
+      ja: 登記所備付地図
+      en: Registry office maps
     description:
       ja: |-
         cadastral_maps スキーマには、法務省の登記所備付地図データを収録しています。全国の筆（土地の 1 区画）ごとに地番・座標系・精度区分を持ち、公共座標の図面の筆は形と代表点の緯度経度を持ちます。
       en: |-
         The cadastral_maps schema has the Ministry of Justice's registry office map data. For each parcel (one section of land) nationwide, it has the lot number, coordinate system, and accuracy class. For parcels in drawings with a public coordinate system, it also has the shape and the latitude and longitude of a representative point.
   - name: vegetation
-    title: 現存植生図2024
+    title:
+      ja: 現存植生図2024
+      en: Actual vegetation map 2024
     description:
       ja: |-
         vegetation スキーマには、環境省 生物多様性センターの「現存植生図2024」（1/25,000 植生図）を収録しています。全国の植物群落のポリゴンごとに、凡例（群集・群落の名前）、植生区分、植生自然度、作成年度と形を持ちます。
