@@ -26,53 +26,102 @@ description:
     - vegetation: Compiled from "Current Vegetation Map 2024" (Biodiversity Center of Japan, Ministry of the Environment) (https://www.geospatial.jp/ckan/dataset/biodic_veg2024)
 image: cover.png
 topics:
-  - G空間情報センター
-  - Project LINKS
-  - 国土交通省
-  - 観光統計
-  - 宿泊旅行統計調査
-  - 無人航空機
-  - ドローン
-  - 路線バス
-  - 貸切バス
-  - タクシー
-  - 公共ライドシェア
-  - レンタカー
-  - 貨物自動車運送事業
-  - 物流
-  - 自動車事故
-  - 鉄道統計年報
-  - 内航海運
-  - 船員
-  - 港湾調査
-  - 船舶事故
-  - モーダルシフト
-  - 倉庫業
-  - 空き家バンク
-  - 人流
-  - 滞在人口
-  - 人出
-  - 位置情報
-  - 1km メッシュ
-  - 新型コロナウイルス
-  - Agoop
-  - 登記所備付地図
-  - 地図XML
-  - 公図
-  - 14条地図
-  - 筆
-  - 地番
-  - 土地
-  - 不動産登記
-  - 法務省
-  - 法務局
-  - 植生図
-  - 現存植生図
-  - 植生自然度
-  - 植物群落
-  - 自然環境保全基礎調査
-  - 生物多様性センター
-  - 環境省
+  ja:
+    - G空間情報センター
+    - Project LINKS
+    - 国土交通省
+    - 観光統計
+    - 宿泊旅行統計調査
+    - 無人航空機
+    - ドローン
+    - 路線バス
+    - 貸切バス
+    - タクシー
+    - 公共ライドシェア
+    - レンタカー
+    - 貨物自動車運送事業
+    - 物流
+    - 自動車事故
+    - 鉄道統計年報
+    - 内航海運
+    - 船員
+    - 港湾調査
+    - 船舶事故
+    - モーダルシフト
+    - 倉庫業
+    - 空き家バンク
+    - 人流
+    - 滞在人口
+    - 人出
+    - 位置情報
+    - 1km メッシュ
+    - 新型コロナウイルス
+    - Agoop
+    - 登記所備付地図
+    - 地図XML
+    - 公図
+    - 14条地図
+    - 筆
+    - 地番
+    - 土地
+    - 不動産登記
+    - 法務省
+    - 法務局
+    - 植生図
+    - 現存植生図
+    - 植生自然度
+    - 植物群落
+    - 自然環境保全基礎調査
+    - 生物多様性センター
+    - 環境省
+  en:
+    - G-spatial Information Center
+    - Project LINKS
+    - Ministry of Land, Infrastructure, Transport and Tourism
+    - tourism statistics
+    - Accommodation Survey
+    - unmanned aircraft
+    - drones
+    - route buses
+    - charter buses
+    - taxis
+    - public ridesharing
+    - rental cars
+    - trucking
+    - logistics
+    - motor vehicle accidents
+    - annual railway statistics
+    - coastal shipping
+    - seafarers
+    - port survey
+    - marine accidents
+    - modal shift
+    - warehousing
+    - vacant home listings
+    - people flow
+    - visitor population
+    - foot traffic
+    - location data
+    - 1 km grid squares
+    - COVID-19
+    - Agoop
+    - registry office maps
+    - map XML
+    - cadastral maps
+    - Article 14 maps
+    - land parcels
+    - lot numbers
+    - land
+    - real estate registration
+    - Ministry of Justice
+    - Legal Affairs Bureau
+    - vegetation maps
+    - actual vegetation maps
+    - vegetation naturalness
+    - plant communities
+    - National Survey on the Natural Environment
+    - Biodiversity Center of Japan
+    - Ministry of the Environment
 language: ja
 # テーブルごとのライセンスはテーブルの tabledoc.yml に書く（people_flow と cadastral_maps は別の利用規約）
 licenses:
