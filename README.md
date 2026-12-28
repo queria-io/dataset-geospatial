@@ -175,7 +175,7 @@ ORDER BY date, origin;
 | テーブル | 内容 |
 | --- | --- |
 | `cadastral_maps.parcels` | 1 行が 1 筆。市区町村・大字・丁目・小字・地番、座標系、精度区分。公共座標の筆だけ形と代表点 |
-| `cadastral_maps.source_files` | 取り込んだ zip。出典に書くデータセット名とページ URL、zip の sha256 と取得日時 |
+| `cadastral_maps.source_files` | 取り込んだ zip。出典に書くデータセット名とページ URL、zip の sha256 と取得日時。zip 本体は `https://data.queria.io/datasets/queria/geospatial/assets/<sha256>` にある |
 
 使い方:
 
@@ -209,7 +209,7 @@ GROUP BY coordinate_system;
 
 地図 XML は [mojxml](https://github.com/MIERUNE/mojxml-py) で読み、公共座標を経緯度（JGD2011）に変換します。筆界未定地のもとの筆（筆界未定構成筆）は mojxml が読まないため、lxml で読み直してリストで持ちます。
 
-各データセットには前年と当年の zip があり、新しい年のものだけを取得します。全国で zip が約 100GB あるため、取得した直後に Parquet にして zip は削除します。Parquet が既にある zip は取得し直しません。都道府県を絞るときは環境変数 `CHIZU_PREFECTURES`（都道府県コードのカンマ区切り）を使います。
+各データセットには前年と当年の zip があり、新しい年のものだけを取得します。取得した zip はアセットとして保存し、次からは配布元で変わった zip だけをダウンロードします。全国で zip が約 100GB あるため、初回は同じだけの空き容量が必要です。公開したあとは `data/assets` を削除できます。都道府県を絞るときは環境変数 `CHIZU_PREFECTURES`（都道府県コードのカンマ区切り）を使います。
 
 ## テーブル（vegetation スキーマ）
 

@@ -8,13 +8,13 @@ description:
 
     - このデータを使うときの出典には、title と page_url を書いてください
     - cadastral_maps.parcels の source_sha256 は、このテーブルの sha256 に当たります
-    - zip 本体は保存していません。source_url から取得できます
+    - zip 本体も保存しています。`https://data.queria.io/datasets/queria/geospatial/assets/` に sha256 を付けた URL から取得できます
   en: |-
     A list of the registry office map data files that were imported. Each row is the zip of one G-space Information Center dataset (one registry office of a municipality), with the URL it was retrieved from, the retrieval time, and the SHA-256 of the zip.
 
     - When you cite the source of this data, write the title and page_url
     - source_sha256 in cadastral_maps.parcels corresponds to sha256 in this table
-    - The zip files themselves are not stored. Download them from source_url
+    - The zip files themselves are also stored. Download them from `https://data.queria.io/datasets/queria/geospatial/assets/` followed by the sha256
 primary_key: [file]
 licenses:
   - JP-MOJ-CHIZU
@@ -31,6 +31,7 @@ columns:
       ja: G空間情報センターのデータセットのページ。出典に書く URL
       en: Dataset page at the G-Spatial Information Center. URL to write as the source
   - name: sha256
+    asset: true
     title:
       ja: zip の sha256
       en: zip sha256
