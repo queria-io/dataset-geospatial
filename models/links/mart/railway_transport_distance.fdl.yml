@@ -1,0 +1,138 @@
+$schema: https://fdl.queria.io/schemas/table/v1.json
+table: links.railway_transport_distance
+title:
+  ja: 鉄道統計年報 運輸成績表（延日キロ等）
+  en: "Annual Railway Statistics: transport results (distance)"
+description:
+  ja: |-
+    運輸成績表(延日キロ等)は、延日キロ(旅客・貨物)、旅客人キロ(旅客・貨物、定期:通勤・通学、定期外)、輸送トンキロ(コンテナ・車扱)、平均通過数量(旅客・貨物)、平均輸送キロ(旅客・貨物)に関する情報を有するデータです。(3,655レコード)
+
+    元の資料: 鉄道統計年報
+
+    G空間情報センターのデータセット links-tetsudoujigyou-2025 の 02_tetsudou_unyuseiseki2.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    Transport results (distance): total days-kilometers (passenger and freight), passenger-kilometers (passenger and freight; commuter passes for work and school, and non-pass), ton-kilometers (container and carload), average passing volume (passenger and freight), and average transport distance (passenger and freight). 3,655 records.
+
+    Source documents: Annual Railway Statistics
+
+    This table is the file 02_tetsudou_unyuseiseki2.csv of the G-space Information Center dataset links-tetsudoujigyou-2025, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
+sources: [links-tetsudoujigyou-2025]
+columns:
+  - name: year
+    title:
+      ja: 年度
+      en: Fiscal year
+    description:
+      ja: '単位: 年度'
+      en: 'Unit: fiscal year'
+  - name: corporation_name
+    title:
+      ja: 事業者名
+      en: Operator name
+  - name: jurisdiction
+    title:
+      ja: 管轄
+      en: Jurisdiction
+  - name: category
+    title:
+      ja: 区分
+      en: Category
+    dimension: categorical
+  - name: total_day_kilometer_passenger
+    title:
+      ja: 延日キロ_旅客
+      en: 'Total day-kilometers: passengers'
+    description:
+      ja: '単位: 日キロ'
+      en: 'Unit: day-kilometers'
+  - name: total_day_kilometer_cargo
+    title:
+      ja: 延日キロ_貨物
+      en: 'Total day-kilometers: freight'
+    description:
+      ja: '単位: 日キロ'
+      en: 'Unit: day-kilometers'
+  - name: passenger_kilometer_commuter_pass_working
+    title:
+      ja: 旅客人キロ_定期_通勤
+      en: 'Passenger-kilometers: commuter pass: work commuting'
+    description:
+      ja: '単位: 千人キロ'
+      en: 'Unit: thousand person-kilometers'
+  - name: passenger_kilometer_commuter_pass_student
+    title:
+      ja: 旅客人キロ_定期_通学
+      en: 'Passenger-kilometers: commuter pass: school commuting'
+    description:
+      ja: '単位: 千人キロ'
+      en: 'Unit: thousand person-kilometers'
+  - name: passenger_kilometer_non_commuter_pass
+    title:
+      ja: 旅客人キロ_定期外
+      en: 'Passenger-kilometers: non-pass'
+    description:
+      ja: '単位: 千人キロ'
+      en: 'Unit: thousand person-kilometers'
+  - name: passenger_kilometer_total
+    title:
+      ja: 旅客人キロ_合計
+      en: 'Passenger-kilometers: total'
+    description:
+      ja: '単位: 千人キロ'
+      en: 'Unit: thousand person-kilometers'
+  - name: transported_tonnage_kilometer_container
+    title:
+      ja: 輸送トンキロ_コンテナ
+      en: 'Transport ton-kilometers: containers'
+    description:
+      ja: '単位: トンキロ'
+      en: 'Unit: ton-kilometers'
+  - name: transported_tonnage_kilometer_carload_service
+    title:
+      ja: 輸送トンキロ_車扱
+      en: 'Transport ton-kilometers: carload'
+    description:
+      ja: '単位: トンキロ'
+      en: 'Unit: ton-kilometers'
+  - name: transported_tonnage_kilometer_total
+    title:
+      ja: 輸送トンキロ_合計
+      en: 'Transport ton-kilometers: total'
+    description:
+      ja: '単位: トンキロ'
+      en: 'Unit: ton-kilometers'
+  - name: average_passage_amount_passenger
+    title:
+      ja: 平均通過数量_旅客
+      en: 'Average passing volume: passengers'
+    description:
+      ja: '単位: 人 日'
+      en: 'Unit: person-days'
+  - name: average_passage_amount_cargo
+    title:
+      ja: 平均通過数量_貨物
+      en: 'Average passing volume: freight'
+    description:
+      ja: '単位: トン 日'
+      en: 'Unit: ton-days'
+  - name: average_transported_kilometer_passenger
+    title:
+      ja: 平均輸送キロ_旅客
+      en: 'Average transport distance in km: passengers'
+    description:
+      ja: '単位: キロ'
+      en: 'Unit: kg'
+  - name: average_transported_kilometer_cargo
+    title:
+      ja: 平均輸送キロ_貨物
+      en: 'Average transport distance in km: freight'
+    description:
+      ja: '単位: キロ'
+      en: 'Unit: kg'
+  - name: source_sha256
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files

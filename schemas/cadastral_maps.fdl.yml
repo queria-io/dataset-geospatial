@@ -1,0 +1,12 @@
+$schema: https://fdl.queria.io/schemas/schema/v1.json
+schema: cadastral_maps
+title:
+  ja: 登記所備付地図
+  en: Registry office maps
+description:
+  ja: cadastral_maps スキーマには、法務省の登記所備付地図データを収録しています。全国の筆（土地の 1 区画）ごとに地番・座標系・精度区分を持ち、公共座標の図面の筆は形と代表点の緯度経度を持ちます。
+  en: The cadastral_maps schema has the Ministry of Justice's registry office map
+    data. For each parcel (one section of land) nationwide, it has the lot number,
+    coordinate system, and accuracy class. For parcels in drawings with a public coordinate
+    system, it also has the shape and the latitude and longitude of a representative
+    point.

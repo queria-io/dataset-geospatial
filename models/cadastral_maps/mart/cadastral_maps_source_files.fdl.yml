@@ -1,0 +1,104 @@
+$schema: https://fdl.queria.io/schemas/table/v1.json
+table: cadastral_maps.source_files
+title:
+  ja: 取り込んだ地図データ
+  en: Imported map data
+description:
+  ja: '取り込んだ登記所備付地図データの一覧です。1 行が G空間情報センターの 1 データセット（市区町村の 1 登記所）の zip で、取得した URL・取得日時と、zip
+    の sha256 を持ちます。
+
+
+    - このデータを使うときの出典には、title と page_url を書いてください
+
+    - cadastral_maps.parcels の source_sha256 は、このテーブルの sha256 に当たります
+
+    - zip 本体は保存していません。source_url から取得できます'
+  en: 'A list of the registry office map data files that were imported. Each row is
+    the zip of one G-space Information Center dataset (one registry office of a municipality),
+    with the URL it was retrieved from, the retrieval time, and the SHA-256 of the
+    zip.
+
+
+    - When you cite the source of this data, write the title and page_url
+
+    - source_sha256 in cadastral_maps.parcels corresponds to sha256 in this table
+
+    - The zip files themselves are not stored. Download them from source_url'
+primary_key:
+- file
+licenses:
+- JP-MOJ-CHIZU
+columns:
+- name: source_url
+  title:
+    ja: zip の URL
+    en: zip URL
+- name: page_url
+  title:
+    ja: ページ URL
+    en: Page URL
+  description:
+    ja: G空間情報センターのデータセットのページ。出典に書く URL
+    en: Dataset page at the G-Spatial Information Center. URL to write as the source
+- name: sha256
+  title:
+    ja: zip の sha256
+    en: zip sha256
+- name: bytes
+  title:
+    ja: バイト数
+    en: Number of bytes
+- name: media_type
+  title:
+    ja: メディアタイプ
+    en: Media type
+- name: retrieved_at
+  title:
+    ja: 取得した日時
+    en: Retrieval date and time
+  description: UTC
+- name: etag
+  title: ETag
+  description:
+    ja: 取得したときの応答の ETag ヘッダー。無ければ NULL
+    en: ETag header of the response at retrieval. NULL if none
+- name: last_modified
+  title: Last-Modified
+  description:
+    ja: 取得したときの応答の Last-Modified ヘッダー。無ければ NULL
+    en: Last-Modified header of the response at retrieval. NULL if none
+- name: file
+  title:
+    ja: ファイル名
+    en: File name
+  description:
+    ja: 市区町村コード-登記所コード-年.zip
+    en: Municipality code-registry office code-year.zip
+- name: city_code
+  title:
+    ja: 市区町村コード（5 桁）
+    en: Municipality code (5 digits)
+  entity: jp.city
+- name: local_government_code
+  title:
+    ja: 全国地方公共団体コード
+    en: Local government code
+  entity: jp.city
+- name: registry_code
+  title:
+    ja: 登記所コード
+    en: Registry office code
+- name: year
+  title:
+    ja: 年
+    en: Year
+  description:
+    ja: データの年（ファイル名の末尾）
+    en: Year of the data (end of the file name)
+- name: title
+  title:
+    ja: データセット名
+    en: Dataset name
+  description:
+    ja: G空間情報センターのデータセットの名前
+    en: Name of the dataset at the G-Spatial Information Center

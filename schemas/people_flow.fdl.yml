@@ -1,0 +1,13 @@
+$schema: https://fdl.queria.io/schemas/schema/v1.json
+schema: people_flow
+title:
+  ja: 全国の人流オープンデータ
+  en: Nationwide people flow open data
+description:
+  ja: people_flow スキーマには、国土交通省の「全国の人流オープンデータ」を収録しています。2019〜2021 年の月ごとの滞在人口で、全国の 1km
+    メッシュ別と、市区町村別に滞在者の居住地で分けたものがあり、平日・休日と昼・深夜で分かれています。スマートフォンの位置情報から Agoop が推計した値です。
+  en: The people_flow schema has the Ministry of Land, Infrastructure, Transport and
+    Tourism's "Nationwide People Flow Open Data". It holds the monthly stay population
+    for 2019 to 2021, by 1 km mesh nationwide and by municipality split by the visitors'
+    residence, divided into weekdays and holidays and into daytime and late night.
+    Agoop estimated the values from smartphone location data.

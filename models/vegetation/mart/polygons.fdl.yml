@@ -1,0 +1,142 @@
+$schema: https://fdl.queria.io/schemas/table/v1.json
+table: vegetation.polygons
+title:
+  ja: 植生のポリゴン
+  en: Vegetation polygons
+description:
+  ja: |-
+    環境省 生物多様性センターの「現存植生図2024」（1/25,000 植生図）のポリゴンです。1 行が 1 ポリゴンで、植物群落の凡例、植生区分、植生自然度、作成年度と形を持ちます。
+
+    - 2000〜2023 年度に地域ごとに順に調査して作成した植生図を、全国で結合したものです。地域ごとに作成年度（survey_year）が違います
+    - 凡例は植物社会学的な群落分類による群集・群落の名前で、全国で 876 あります。凡例コード（legend_code）は、大区分・中区分・細区分の各 2 桁を並べた 6 桁です
+    - 植生自然度（naturalness）は、植生への人の影響の度合いを 1（市街地等）〜10（自然草原）で表します。自然裸地は 98、開放水域は 99 です
+    - 代表点の緯度経度（longitude・latitude）で並べてあるので、範囲で絞り込むと読み込む量が減ります
+  en: |-
+    The polygons of the "Current Vegetation Map 2024" (1/25,000 vegetation map) of the Biodiversity Center of Japan, Ministry of the Environment. Each row is one polygon, with the plant community legend, vegetation division, vegetation naturalness, the year created, and the shape.
+
+    - The vegetation maps were surveyed region by region from fiscal 2000 to 2023 and are combined here nationwide. The year created (survey_year) differs by region
+    - The legend is the name of an association or community in the phytosociological classification, with 876 entries nationwide. The legend code (legend_code) is a 6-digit code made of the 2-digit codes of the major, middle, and minor divisions
+    - Vegetation naturalness (naturalness) expresses the degree of human influence on the vegetation from 1 (urban areas, etc.) to 10 (natural grassland). Natural bare land is 98 and open water is 99
+    - Rows are ordered by the latitude and longitude of the representative point (longitude, latitude), so filtering by a range reads less data
+primary_key: [fid]
+sources: [biodic_veg2024]
+licenses:
+  - JP-PDL-1.0
+columns:
+  - name: fid
+    title:
+      ja: ポリゴン ID
+      en: Polygon ID
+    description:
+      ja: 原典で全国のポリゴンに付けた通し番号
+      en: Serial number assigned in the source to polygons nationwide
+  - name: vegetation_class_code
+    title:
+      ja: 植生区分コード
+      en: Vegetation category code
+    description:
+      ja: I〜X のローマ数字
+      en: Roman numerals I to X
+    dimension: categorical
+  - name: vegetation_class
+    title:
+      ja: 植生区分
+      en: Vegetation category
+    description:
+      ja: 植物群落を大きく 10 に分けた区分の名前（「ヤブツバキクラス域代償植生」「植林地・耕作地植生」など）
+      en: Name of the category dividing plant communities broadly into 10 ("ヤブツバキクラス域代償植生" (substitute vegetation in the Camellia japonica class zone), "植林地・耕作地植生" (plantation and cultivated land vegetation), etc.)
+    dimension: categorical
+  - name: major_code
+    title:
+      ja: 大区分コード
+      en: Major division code
+    description:
+      ja: 2 桁
+      en: 2 digits
+  - name: middle_code
+    title:
+      ja: 中区分コード
+      en: Middle division code
+    description:
+      ja: 2 桁
+      en: 2 digits
+  - name: minor_code
+    title:
+      ja: 細区分コード
+      en: Subcategory code
+    description:
+      ja: 2 桁
+      en: 2 digits
+  - name: legend_code
+    title:
+      ja: 凡例コード
+      en: Legend code
+    description:
+      ja: 大区分・中区分・細区分の各 2 桁をつなげた 6 桁
+      en: 6 digits joining the 2 digits each of the major, middle, and minor categories
+  - name: legend_name
+    title:
+      ja: 凡例名
+      en: Legend name
+    description:
+      ja: 群集または群落の名前（「スギ・ヒノキ・サワラ植林」「シイ・カシ二次林」など）
+      en: Name of the plant association or community (e.g. "スギ・ヒノキ・サワラ植林" (cedar, cypress and Sawara cypress plantation), "シイ・カシ二次林" (chinquapin and oak secondary forest))
+  - name: naturalness
+    title:
+      ja: 植生自然度
+      en: Degree of vegetation naturalness
+    description:
+      ja: 1〜10。数字が大きいほど人の影響が小さい。自然裸地は 98、開放水域は 99
+      en: 1-10. The larger the number, the smaller the human impact. Natural bare land is 98, open water is 99
+    dimension: categorical
+  - name: naturalness_class
+    title:
+      ja: 植生自然度区分
+      en: Vegetation naturalness category
+    description:
+      ja: 植生自然度の名前（「市街地等」「植林地」「自然林」など）
+      en: Name of the vegetation naturalness level ("市街地等" (urban areas, etc.), "植林地" (plantation), "自然林" (natural forest), etc.)
+    dimension: categorical
+  - name: survey_year
+    title:
+      ja: 作成年度
+      en: Fiscal year of preparation
+    description:
+      ja: その場所の植生図を作成した年度（西暦）
+      en: Fiscal year (Western calendar) in which the vegetation map of the location was created
+  - name: region_block
+    title:
+      ja: 地域ブロック
+      en: Regional block
+    description:
+      ja: 1 北海道・2 東北・3 関東・4 北陸・5 中部・6 近畿・7 中四国・8 九州沖縄
+      en: 1 Hokkaido, 2 Tohoku, 3 Kanto, 4 Hokuriku, 5 Chubu, 6 Kinki, 7 Chugoku-Shikoku, 8 Kyushu-Okinawa
+    dimension: categorical
+  - name: geometry
+    title:
+      ja: ジオメトリ
+      en: Geometry
+    description:
+      ja: ポリゴンの形（経緯度 JGD2011）
+      en: Polygon shape (longitude and latitude, JGD2011)
+  - name: longitude
+    title:
+      ja: 経度
+      en: Longitude
+    description:
+      ja: 代表点（ポリゴンの内側に取った点）
+      en: Representative point (a point taken inside the polygon)
+  - name: latitude
+    title:
+      ja: 緯度
+      en: Latitude
+    description:
+      ja: 代表点（ポリゴンの内側に取った点）
+      en: Representative point (a point taken inside the polygon)
+  - name: source_sha256
+    title:
+      ja: 元のファイル
+      en: Source file
+    description:
+      ja: ポリゴンが載っていた GeoPackage の sha256。vegetation.source_files の sha256 を指す
+      en: sha256 of the GeoPackage that contained the polygon. Refers to sha256 in vegetation.source_files

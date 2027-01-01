@@ -1,4 +1,4 @@
-"""data/links/ に取得したファイルとデータ仕様書から、models/links/ のモデルとテーブルの説明（<テーブル>.tabledoc.yml）を作る。
+"""data/links/ に取得したファイルとデータ仕様書から、models/links/ のモデルとテーブルの説明（<テーブル>.fdl.yml）を作る。
 
     uv run python -c "import main; main.download()"
     uv run python tools/generate_models.py
@@ -23,7 +23,7 @@ from pipelines.links_tables import TABLES  # noqa: E402
 
 DATA = Path("data/links")
 MODELS = Path("models/links")
-TABLE_SCHEMA = "https://tabledoc.queria.io/schemas/table/v1.json"
+TABLE_SCHEMA = "https://fdl.queria.io/schemas/table/v1.json"
 
 # 都道府県コードを付ける列。(元の列, 付ける列)
 PREFECTURE = {
@@ -288,7 +288,7 @@ def main():
             "sources": [{"id": source.package, "path": f"https://www.geospatial.jp/ckan/dataset/{source.package}"}],
             "columns": fields,
         }
-        write_table(MODELS / f"{source.table}.tabledoc.yml", table)
+        write_table(MODELS / f"{source.table}.fdl.yml", table)
         print(source.table, len(fields))
     write_code_lists()
 
@@ -327,10 +327,11 @@ def write_code_lists():
             {"name": "label", "title": "内容"},
         ],
     }
-    write_table(MODELS / "code_lists.tabledoc.yml", table)
+    write_table(MODELS / "code_lists.fdl.yml", table)
 
 
 def write_table(path, table):
+    table = {"$schema": TABLE_SCHEMA, "table": "links." + path.name.removesuffix(".fdl.yml"), **table}
     path.write_text(yaml.safe_dump(table, allow_unicode=True, sort_keys=False, width=1000))
 
 

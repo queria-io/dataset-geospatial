@@ -1,0 +1,214 @@
+{
+  "name": "geospatial",
+  "title": {
+    "ja": "G空間情報センター",
+    "en": "G-space Information Center"
+  },
+  "description": {
+    "ja": "G空間情報センター（https://www.geospatial.jp/）で公開されているデータを、SQL で集計・地図表示できるテーブルにしたデータセットです。\n\n国土交通省の Project LINKS と全国の人流オープンデータ、法務省の登記所備付地図データ、環境省の現存植生図2024 を、スキーマに分けて収録しています。対象の地域と期間は、各スキーマの説明にあります。\n\n出典：\n- links: Project LINKS（国土交通省）（https://www.mlit.go.jp/links/）のオープンデータ（G空間情報センター https://www.geospatial.jp/ckan/organization/sosei-joho）を加工して作成\n- people_flow: 「全国の人流オープンデータ」（国土交通省）（https://www.geospatial.jp/ckan/dataset/mlit-1km-fromto）を加工して作成\n- cadastral_maps: 「登記所備付地図データ」（法務省）を加工して作成。市区町村ごとのデータ名と URL は cadastral_maps.source_files にあります\n- vegetation: 「現存植生図2024」（環境省 生物多様性センター）（https://www.geospatial.jp/ckan/dataset/biodic_veg2024）を加工して作成",
+    "en": "A dataset that turns data published on the G-space Information Center (https://www.geospatial.jp/) into tables you can aggregate with SQL and show on a map.\n\nIt holds, in separate schemas, Project LINKS of the Ministry of Land, Infrastructure, Transport and Tourism, the \"Nationwide People Flow Open Data\", the Ministry of Justice's registry office map data, and the Ministry of the Environment's \"Current Vegetation Map 2024\". The areas and periods covered are in the description of each schema.\n\nSource:\n- links: Compiled from Project LINKS open data (Ministry of Land, Infrastructure, Transport and Tourism) (https://www.mlit.go.jp/links/) (G-space Information Center https://www.geospatial.jp/ckan/organization/sosei-joho)\n- people_flow: Compiled from \"Nationwide People Flow Open Data\" (Ministry of Land, Infrastructure, Transport and Tourism) (https://www.geospatial.jp/ckan/dataset/mlit-1km-fromto)\n- cadastral_maps: Compiled from \"Registry Office Map Data\" (Ministry of Justice). The data name and URL for each municipality are in cadastral_maps.source_files\n- vegetation: Compiled from \"Current Vegetation Map 2024\" (Biodiversity Center of Japan, Ministry of the Environment) (https://www.geospatial.jp/ckan/dataset/biodic_veg2024)"
+  },
+  "image": "cover.png",
+  "topics": {
+    "ja": [
+      "G空間情報センター",
+      "Project LINKS",
+      "国土交通省",
+      "観光統計",
+      "宿泊旅行統計調査",
+      "無人航空機",
+      "ドローン",
+      "路線バス",
+      "貸切バス",
+      "タクシー",
+      "公共ライドシェア",
+      "レンタカー",
+      "貨物自動車運送事業",
+      "物流",
+      "自動車事故",
+      "鉄道統計年報",
+      "内航海運",
+      "船員",
+      "港湾調査",
+      "船舶事故",
+      "モーダルシフト",
+      "倉庫業",
+      "空き家バンク",
+      "人流",
+      "滞在人口",
+      "人出",
+      "位置情報",
+      "1km メッシュ",
+      "新型コロナウイルス",
+      "Agoop",
+      "登記所備付地図",
+      "地図XML",
+      "公図",
+      "14条地図",
+      "筆",
+      "地番",
+      "土地",
+      "不動産登記",
+      "法務省",
+      "法務局",
+      "植生図",
+      "現存植生図",
+      "植生自然度",
+      "植物群落",
+      "自然環境保全基礎調査",
+      "生物多様性センター",
+      "環境省"
+    ],
+    "en": [
+      "G-spatial Information Center",
+      "Project LINKS",
+      "Ministry of Land, Infrastructure, Transport and Tourism",
+      "tourism statistics",
+      "Accommodation Survey",
+      "unmanned aircraft",
+      "drones",
+      "route buses",
+      "charter buses",
+      "taxis",
+      "public ridesharing",
+      "rental cars",
+      "trucking",
+      "logistics",
+      "motor vehicle accidents",
+      "annual railway statistics",
+      "coastal shipping",
+      "seafarers",
+      "port survey",
+      "marine accidents",
+      "modal shift",
+      "warehousing",
+      "vacant home listings",
+      "people flow",
+      "visitor population",
+      "foot traffic",
+      "location data",
+      "1 km grid squares",
+      "COVID-19",
+      "Agoop",
+      "registry office maps",
+      "map XML",
+      "cadastral maps",
+      "Article 14 maps",
+      "land parcels",
+      "lot numbers",
+      "land",
+      "real estate registration",
+      "Ministry of Justice",
+      "Legal Affairs Bureau",
+      "vegetation maps",
+      "actual vegetation maps",
+      "vegetation naturalness",
+      "plant communities",
+      "National Survey on the Natural Environment",
+      "Biodiversity Center of Japan",
+      "Ministry of the Environment"
+    ]
+  },
+  "language": "ja",
+  "licenses": [
+    "JP-PDL-1.0",
+    {
+      "id": "JP-MLIT-PEOPLE-FLOW",
+      "url": "https://www.geospatial.jp/ckan/dataset/mlit-1km-fromto/resource/5a3705d7-b321-4f33-b0d9-0c4c379e96c3",
+      "title": "全国の人流オープンデータ利用規約（国土交通省、政府標準利用規約 2.0 準拠・CC BY 4.0 互換）",
+      "commercial_use": true,
+      "share_alike": false,
+      "attribution_required": true
+    },
+    "JP-MOJ-CHIZU"
+  ],
+  "sources": [
+    {
+      "id": "sosei-joho",
+      "title": "Project LINKS オープンデータ（G空間情報センター）",
+      "url": "https://www.geospatial.jp/ckan/organization/sosei-joho"
+    },
+    {
+      "id": "terms-of-use",
+      "title": "Project LINKS 利用規約",
+      "url": "https://www.mlit.go.jp/links/terms-of-use.html"
+    },
+    {
+      "id": "mlit-1km-fromto",
+      "title": "全国の人流オープンデータ（1km メッシュ、市区町村単位発地別）（G空間情報センター）",
+      "url": "https://www.geospatial.jp/ckan/dataset/mlit-1km-fromto"
+    },
+    {
+      "id": "mlit-1km-fromto-resource",
+      "title": "オープンデータ（人流データ）定義書（国土交通省）",
+      "url": "https://www.geospatial.jp/ckan/dataset/mlit-1km-fromto/resource/e2083495-8095-4119-a865-e5c22e6a7eee"
+    },
+    {
+      "id": "minji05_00494",
+      "title": "法務省 地図データのＧ空間情報センターを介した一般公開について",
+      "url": "https://www.moj.go.jp/MINJI/minji05_00494.html"
+    },
+    {
+      "id": "biodic_veg2024",
+      "title": "現存植生図2024（G空間情報センター）",
+      "url": "https://www.geospatial.jp/ckan/dataset/biodic_veg2024"
+    }
+  ],
+  "contributors": [
+    {
+      "id": "links",
+      "title": "国土交通省 総合政策局 情報政策課",
+      "url": "https://www.mlit.go.jp/links/",
+      "roles": [
+        "rightsHolder"
+      ]
+    },
+    {
+      "id": "mlit",
+      "title": "国土交通省 不動産・建設経済局 情報活用推進課",
+      "url": "https://www.mlit.go.jp/",
+      "roles": [
+        "rightsHolder"
+      ]
+    },
+    {
+      "id": "moj",
+      "title": "法務省",
+      "url": "https://www.moj.go.jp/",
+      "roles": [
+        "rightsHolder"
+      ]
+    },
+    {
+      "id": "biodic",
+      "title": "環境省 自然環境局 生物多様性センター",
+      "url": "https://www.biodic.go.jp/",
+      "roles": [
+        "rightsHolder"
+      ]
+    }
+  ],
+  "spatial_coverage": [
+    "JP"
+  ],
+  "update_frequency": "irregular",
+  "synonyms": [
+    "人流データ",
+    "滞在人口",
+    "人出",
+    "混雑",
+    "来訪者",
+    "流入人口",
+    "公図",
+    "登記所備付地図",
+    "植生図",
+    "植生自然度"
+  ],
+  "$schema": "https://fdl.queria.io/schemas/dataset/v1.json",
+  "fdl:id": "01a2cfaa-f3dd-714b-890b-d9035ef5029f",
+  "repository": "https://github.com/queria-io/dataset-geospatial",
+  "fdl:dbt": {
+    "manifest": "target/manifest.json",
+    "sql": true
+  }
+}

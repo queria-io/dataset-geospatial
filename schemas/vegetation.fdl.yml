@@ -1,0 +1,12 @@
+$schema: https://fdl.queria.io/schemas/schema/v1.json
+schema: vegetation
+title:
+  ja: 現存植生図2024
+  en: Actual vegetation map 2024
+description:
+  ja: vegetation スキーマには、環境省 生物多様性センターの「現存植生図2024」（1/25,000 植生図）を収録しています。全国の植物群落のポリゴンごとに、凡例（群集・群落の名前）、植生区分、植生自然度、作成年度と形を持ちます。
+  en: The vegetation schema has the "Current Vegetation Map 2024" (1/25,000 vegetation
+    map) of the Biodiversity Center of Japan, Ministry of the Environment. For each
+    plant community polygon nationwide, it has the legend (name of the association
+    or community), vegetation division, vegetation naturalness, the year created,
+    and the shape.
