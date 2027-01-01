@@ -1,0 +1,124 @@
+$schema: https://fdl.queria.io/schemas/table/v1.json
+table: links.warehouse_quarterly_usage
+title:
+  ja: 期末倉庫使用状況報告書（全国、2019〜2024年度）
+  en: Period-end warehouse usage reports (nationwide, fiscal 2019 to 2024)
+description:
+  ja: '倉庫期末情報として、2019~2024年度までの第1~4四半期の年間4時点における品目名、前期末保管残高、当期中入出庫高、当期末保管残高を整理した、倉庫の使用状況に関する情報を有するデータ(80,747レコード)
+
+
+    元の資料: 期末倉庫使用状況報告書(第8号様式)
+
+
+    G空間情報センターのデータセット links-soukogyou-2025 の 01_kimatsusoukoshiyoujyoukyouhoukokusyo.csv
+    を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。'
+  en: 'Warehouse usage at the end of the period: item names, balance in storage at
+    the end of the previous period, goods received and shipped during the period,
+    and balance in storage at the end of the period, at four points a year (quarters
+    1 to 4) for fiscal 2019 to 2024. 80,747 records.
+
+
+    Source documents: Period-end warehouse usage report (Form 8)
+
+
+    This table is the file 01_kimatsusoukoshiyoujyoukyouhoukokusyo.csv of the G-space
+    Information Center dataset links-soukogyou-2025, with column names converted to
+    lowercase and types added. The column descriptions come from the data specification
+    of the same dataset.'
+sources:
+- links-soukogyou-2025
+columns:
+- name: business_operator_id
+  title:
+    ja: 事業者ID
+    en: Operator ID
+  description:
+    ja: '秘匿化: 秘匿化有(新規ID付与)'
+    en: 'Anonymization: anonymized (new ID assigned)'
+- name: office_id
+  title:
+    ja: 営業所ID
+    en: Business office ID
+  description:
+    ja: '秘匿化: 秘匿化有(新規ID付与)'
+    en: 'Anonymization: anonymized (new ID assigned)'
+- name: office_address
+  title:
+    ja: 営業所の住所
+    en: Business office address
+  description:
+    ja: '秘匿化: 都道府県単位で秘匿化'
+    en: 'Anonymization: anonymized at the prefecture level'
+- name: yearly_term_year
+  title:
+    ja: 年期_年度
+    en: 'Period: fiscal year'
+  description:
+    ja: '単位: 年度。※第1~4四半期の年間4時点の期末情報を整理'
+    en: 'Unit: fiscal year. Note: period-end information at the 4 points in the year
+      of quarters 1-4 is organized'
+- name: yearly_term_quarter
+  title:
+    ja: 年期_四半期
+    en: 'Period: quarter'
+  description:
+    ja: '単位: 半期。※第1~4四半期の年間4時点の期末情報を整理'
+    en: 'Unit: half year. Note: period-end information at the 4 points in the year
+      of quarters 1-4 is organized'
+- name: item_name
+  title:
+    ja: 品目名
+    en: Item name
+  dimension: categorical
+- name: ending_balance_previous_term_quantity
+  title:
+    ja: 前期末保管残高_数量
+    en: 'Storage balance at end of previous period: quantity'
+  description:
+    ja: '単位: トン'
+    en: 'Unit: tons'
+- name: receipts_during_term_quantity
+  title:
+    ja: 当期中入庫高_数量
+    en: 'Warehousing receipts during the period: quantity'
+  description:
+    ja: '単位: トン'
+    en: 'Unit: tons'
+- name: shipments_during_term_quantity
+  title:
+    ja: 当期中出庫高_数量
+    en: 'Warehousing withdrawals during the period: quantity'
+  description:
+    ja: '単位: トン'
+    en: 'Unit: tons'
+- name: ending_balance_current_term_quantity
+  title:
+    ja: 当期末保管残高_数量
+    en: 'Stored balance at end of period: quantity'
+  description:
+    ja: '単位: トン'
+    en: 'Unit: tons'
+- name: ending_balance_current_term_amount
+  title:
+    ja: 当期末保管残高_金額
+    en: 'Stored balance at end of period: amount'
+  description:
+    ja: '単位: 千円'
+    en: 'Unit: thousand yen'
+- name: prefecture_code
+  title:
+    ja: 都道府県コード
+    en: Prefecture code
+  description:
+    ja: office_address の先頭の都道府県名から付けたコード。都道府県名で始まらない行は NULL
+    en: Code assigned from the prefecture name at the start of office_address. NULL
+      for rows that do not start with a prefecture name
+  entity: jp.prefecture
+- name: source_sha256
+  title:
+    ja: 元のファイルの SHA-256
+    en: SHA-256 of the source file
+  description:
+    ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    en: SHA-256 of the file from which this row was read. Corresponds to sha256 in
+      source_files

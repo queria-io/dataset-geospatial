@@ -1,0 +1,43 @@
+$schema: https://fdl.queria.io/schemas/table/v1.json
+table: links.marine_forecast_areas
+title:
+  ja: 地方海上予報区（海域ポリゴン）
+  en: Regional marine forecast areas (sea area polygons)
+description:
+  ja: |-
+    地方海上予報区における各海域で発生した2023年度の事故件数を集計した情報を有するデータ
+
+    元の資料: 地方海上予報区、船舶事故等調査報告書
+
+    G空間情報センターのデータセット links-ippanryokyakuteikikourojigyou-2024 の 03_chihoukaijyouyohouku_kaiikipolygon.geojson を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    The number of accidents in fiscal 2023, aggregated for each sea area of the regional marine forecast areas.
+
+    Source documents: Regional marine forecast areas and marine accident investigation reports
+
+    This table is the file 03_chihoukaijyouyohouku_kaiikipolygon.geojson of the G-space Information Center dataset links-ippanryokyakuteikikourojigyou-2024, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
+sources:
+  - id: links-ippanryokyakuteikikourojigyou-2024
+    url: https://www.geospatial.jp/ckan/dataset/links-ippanryokyakuteikikourojigyou-2024
+columns:
+  - name: code
+    title: code
+  - name: name
+    title: name
+  - name: namekana
+    title: namekana
+  - name: accident_count
+    title:
+      ja: 事故件数
+      en: Number of accidents
+    description:
+      ja: '単位: 件。船舶事故等調査報告書の事故発生場所をもとに集計'
+      en: 'Unit: cases. Aggregated based on the accident locations in marine accident investigation reports'
+  - name: geometry
+  - name: source_sha256
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files

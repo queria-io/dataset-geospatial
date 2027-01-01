@@ -1,0 +1,179 @@
+$schema: https://fdl.queria.io/schemas/table/v1.json
+table: links.tourism_spending_overnight
+title:
+  ja: 旅行・観光消費動向調査（宿泊旅行）
+  en: Travel and Tourism Consumption Trend Survey (overnight trips)
+description:
+  ja: '旅行・観光消費動向調査データをもとに、都道府県単位での国内宿泊旅行の費目別旅行消費額および旅行消費単価(団体・パックツアー料金、宿泊費、飲食費、交通費、娯楽サービス費、買い物代、その他)および宿泊数を、2021~2024年の時系列に集計を行いデータ化したものです(188レコード)。
+
+
+    元の資料: 旅行・観光消費動向調査
+
+
+    G空間情報センターのデータセット links_kankoutoukei_2025 の 02_ryokoukankousyouhidoukou_syukuhaku.csv
+    を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。'
+  en: 'Travel spending and spending per trip on domestic overnight trips by prefecture
+    and by expense item (group and package tour fees, accommodation, food and drink,
+    transportation, entertainment services, shopping, other), and the number of nights,
+    from the Travel and Tourism Consumption Trend Survey, as a time series for 2021
+    to 2024. 188 records.
+
+
+    Source documents: Travel and Tourism Consumption Trend Survey
+
+
+    This table is the file 02_ryokoukankousyouhidoukou_syukuhaku.csv of the G-space
+    Information Center dataset links_kankoutoukei_2025, with column names converted
+    to lowercase and types added. The column descriptions come from the data specification
+    of the same dataset.'
+sources:
+- links_kankoutoukei_2025
+columns:
+- name: year
+  title:
+    ja: 年
+    en: Year
+- name: prefecture_code
+  title:
+    ja: 訪問地コード
+    en: Visited place code
+  description:
+    ja: 都道府県コード
+    en: Prefecture code
+  entity: jp.prefecture
+- name: population_sum_stay_trip_total_spending_cost
+  title:
+    ja: 宿泊_合計旅行消費計
+    en: Overnight_total travel spending, total
+  description:
+    ja: '単位: 万円。1人の旅行者が1回の旅行で複数の地域に訪問した場合、「宿泊数」で重みづけして按分'
+    en: 'Unit: 10,000 yen. When one traveler visits multiple areas in one trip, apportioned
+      with weighting by "宿泊数" (number of nights)'
+- name: population_sum_stay_trip_package_tour_cost
+  title:
+    ja: 宿泊_団体・パックツアー料金計
+    en: Overnight_group/package tour fees, total
+  description:
+    ja: '単位: 万円。1回の旅行で複数の地域に訪問した場合、「宿泊数」で重みづけして按分'
+    en: 'Unit: 10,000 yen. When multiple areas are visited in one trip, apportioned
+      with weighting by "宿泊数" (number of nights)'
+- name: population_sum_stay_trip_accommodation_cost
+  title:
+    ja: 宿泊_宿泊費計
+    en: Overnight_lodging costs, total
+  description:
+    ja: '単位: 万円。1人の旅行者が1回の旅行で複数の地域に訪問した場合、「宿泊数」で重みづけして按分'
+    en: 'Unit: 10,000 yen. When one traveler visits multiple areas in one trip, apportioned
+      with weighting by "宿泊数" (number of nights)'
+- name: population_sum_stay_trip_food_cost
+  title:
+    ja: 宿泊_飲食費計
+    en: Overnight_food and drink costs, total
+  description:
+    ja: '単位: 万円。1人の旅行者が1回の旅行で複数の地域に訪問した場合、「宿泊数」で重みづけして按分'
+    en: 'Unit: 10,000 yen. When one traveler visits multiple areas in one trip, apportioned
+      with weighting by "宿泊数" (number of nights)'
+- name: population_sum_stay_trip_transportation_cost
+  title:
+    ja: 宿泊_交通費計
+    en: Overnight_transportation costs, total
+  description:
+    ja: '単位: 万円。1人の旅行者が1回の旅行で複数の地域に訪問した場合、「宿泊数」で重みづけして按分'
+    en: 'Unit: 10,000 yen. When one traveler visits multiple areas in one trip, apportioned
+      with weighting by "宿泊数" (number of nights)'
+- name: population_sum_stay_trip_entertainment_cost
+  title:
+    ja: 宿泊_娯楽等サービス費計
+    en: Overnight_entertainment and other services, total
+  description:
+    ja: '単位: 万円。1人の旅行者が1回の旅行で複数の地域に訪問した場合、「宿泊数」で重みづけして按分'
+    en: 'Unit: 10,000 yen. When one traveler visits multiple areas in one trip, apportioned
+      with weighting by "宿泊数" (number of nights)'
+- name: population_sum_stay_trip_shopping_cost
+  title:
+    ja: 宿泊_買い物代計
+    en: Overnight_shopping costs, total
+  description:
+    ja: '単位: 万円。1人の旅行者が1回の旅行で複数の地域に訪問した場合、「宿泊数」で重みづけして按分'
+    en: 'Unit: 10,000 yen. When one traveler visits multiple areas in one trip, apportioned
+      with weighting by "宿泊数" (number of nights)'
+- name: population_sum_stay_trip_other_cost
+  title:
+    ja: 宿泊_その他消費計
+    en: Overnight_other spending, total
+  description:
+    ja: '単位: 万円。1人の旅行者が1回の旅行で複数の地域に訪問した場合、「宿泊数」で重みづけして按分'
+    en: 'Unit: 10,000 yen. When one traveler visits multiple areas in one trip, apportioned
+      with weighting by "宿泊数" (number of nights)'
+- name: avg_stay_trip_total_spending_cost_per_person
+  title:
+    ja: 宿泊_合計旅行消費平均
+    en: Overnight_total travel spending, average
+  description:
+    ja: '単位: 万円/人。1人の旅行者が1回の旅行で複数の地域に訪問した場合、「宿泊数」で重みづけして按分'
+    en: 'Unit: 10,000 yen/person. When one traveler visits multiple areas in one trip,
+      apportioned with weighting by "宿泊数" (number of nights)'
+- name: avg_stay_trip_package_tour_cost_per_person
+  title:
+    ja: 宿泊_団体・パックツアー料金平均
+    en: Overnight_group/package tour fees, average
+  description:
+    ja: '単位: 万円/人。1人の旅行者が1回の旅行で複数の地域に訪問した場合、「宿泊数」で重みづけして按分'
+    en: 'Unit: 10,000 yen/person. When one traveler visits multiple areas in one trip,
+      apportioned with weighting by "宿泊数" (number of nights)'
+- name: avg_stay_trip_accommodation_cost_per_person
+  title:
+    ja: 宿泊_宿泊費平均
+    en: Overnight_lodging costs, average
+  description:
+    ja: '単位: 万円/人。1人の旅行者が1回の旅行で複数の地域に訪問した場合、「宿泊数」で重みづけして按分'
+    en: 'Unit: 10,000 yen/person. When one traveler visits multiple areas in one trip,
+      apportioned with weighting by "宿泊数" (number of nights)'
+- name: avg_stay_trip_food_cost_per_person
+  title:
+    ja: 宿泊_飲食費平均
+    en: Overnight_food and drink costs, average
+  description:
+    ja: '単位: 万円/人。1人の旅行者が1回の旅行で複数の地域に訪問した場合、「宿泊数」で重みづけして按分'
+    en: 'Unit: 10,000 yen/person. When one traveler visits multiple areas in one trip,
+      apportioned with weighting by "宿泊数" (number of nights)'
+- name: avg_stay_trip_transportation_cost_per_person
+  title:
+    ja: 宿泊_交通費平均
+    en: Overnight_transportation costs, average
+  description:
+    ja: '単位: 万円/人。1人の旅行者が1回の旅行で複数の地域に訪問した場合、「宿泊数」で重みづけして按分'
+    en: 'Unit: 10,000 yen/person. When one traveler visits multiple areas in one trip,
+      apportioned with weighting by "宿泊数" (number of nights)'
+- name: avg_stay_trip_entertainment_cost_per_person
+  title:
+    ja: 宿泊_娯楽等サービス費平均
+    en: Overnight_entertainment and other services, average
+  description:
+    ja: '単位: 万円/人。1人の旅行者が1回の旅行で複数の地域に訪問した場合、「宿泊数」で重みづけして按分'
+    en: 'Unit: 10,000 yen/person. When one traveler visits multiple areas in one trip,
+      apportioned with weighting by "宿泊数" (number of nights)'
+- name: avg_stay_trip_shopping_cost_per_person
+  title:
+    ja: 宿泊_買い物代平均
+    en: Overnight_shopping costs, average
+  description:
+    ja: '単位: 万円/人。1人の旅行者が1回の旅行で複数の地域に訪問した場合、「宿泊数」で重みづけして按分'
+    en: 'Unit: 10,000 yen/person. When one traveler visits multiple areas in one trip,
+      apportioned with weighting by "宿泊数" (number of nights)'
+- name: avg_stay_trip_other_cost_per_person
+  title:
+    ja: 宿泊_その他消費平均
+    en: Overnight_other spending, average
+  description:
+    ja: '単位: 万円/人。1人の旅行者が1回の旅行で複数の地域に訪問した場合、「宿泊数」で重みづけして按分'
+    en: 'Unit: 10,000 yen/person. When one traveler visits multiple areas in one trip,
+      apportioned with weighting by "宿泊数" (number of nights)'
+- name: source_sha256
+  title:
+    ja: 元のファイルの SHA-256
+    en: SHA-256 of the source file
+  description:
+    ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    en: SHA-256 of the file from which this row was read. Corresponds to sha256 in
+      source_files

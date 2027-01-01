@@ -1,0 +1,58 @@
+$schema: https://fdl.queria.io/schemas/table/v1.json
+table: links.source_files
+title:
+  ja: 取得したファイル
+  en: Source files
+description:
+  ja: |-
+    このデータセットを作るときに取得したファイルの一覧です。1 行が 1 つのファイルです。
+
+    - ほかのテーブルの source_sha256 が、この sha256 に当たります
+  en: |-
+    A list of the files retrieved to build this dataset. Each row is one file.
+
+    - source_sha256 in the other tables corresponds to sha256 in this table
+primary_key: [sha256]
+columns:
+  - name: source_url
+    title: URL
+    description:
+      ja: 取得した URL
+      en: Retrieved URL
+  - name: page_url
+    title:
+      ja: 掲載ページの URL
+      en: URL of the posting page
+    description:
+      ja: ファイルが掲載されていたページの URL
+      en: URL of the page on which the file was posted
+  - name: sha256
+    title: SHA-256
+    description:
+      ja: ファイルの SHA-256
+      en: File SHA-256
+  - name: bytes
+    title:
+      ja: バイト数
+      en: Number of bytes
+  - name: media_type
+    title:
+      ja: メディアタイプ
+      en: Media type
+  - name: retrieved_at
+    title:
+      ja: 取得日時
+      en: Retrieval date and time
+    description:
+      ja: 取得した日時（UTC）
+      en: Retrieval date and time (UTC)
+  - name: etag
+    title: ETag
+    description:
+      ja: 取得したときの応答の ETag ヘッダー
+      en: ETag header of the response at retrieval
+  - name: last_modified
+    title: Last-Modified
+    description:
+      ja: 取得したときの応答の Last-Modified ヘッダー
+      en: Last-Modified header of the response at retrieval

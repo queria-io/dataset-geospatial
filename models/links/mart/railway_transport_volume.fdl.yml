@@ -1,0 +1,124 @@
+$schema: https://fdl.queria.io/schemas/table/v1.json
+table: links.railway_transport_volume
+title:
+  ja: 鉄道統計年報 運輸成績表（数量）
+  en: "Annual Railway Statistics: transport results (volume)"
+description:
+  ja: |-
+    運輸成績表(数量)は、輸送人員(定期:通勤・通学、定期外)、手小荷物個数、輸送トン数(コンテナ、車扱)に関する情報を有するデータです。(3,688レコード)
+
+    元の資料: 鉄道統計年報
+
+    G空間情報センターのデータセット links-tetsudoujigyou-2025 の 01_tetsudou_unyuseiseki1.csv を、列名を小文字にして型を付けたテーブルです。列の説明は同じデータセットのデータ仕様書から付けています。
+  en: |-
+    Transport results (volume): passengers carried (commuter passes for work and school, and non-pass), number of small baggage pieces, and tons transported (container and carload). 3,688 records.
+
+    Source documents: Annual Railway Statistics
+
+    This table is the file 01_tetsudou_unyuseiseki1.csv of the G-space Information Center dataset links-tetsudoujigyou-2025, with column names converted to lowercase and types added. The column descriptions come from the data specification of the same dataset.
+sources: [links-tetsudoujigyou-2025]
+columns:
+  - name: year
+    title:
+      ja: 年度
+      en: Fiscal year
+    description:
+      ja: '単位: 年度'
+      en: 'Unit: fiscal year'
+  - name: corporation_name
+    title:
+      ja: 事業者名
+      en: Operator name
+  - name: jurisdiction
+    title:
+      ja: 管轄
+      en: Jurisdiction
+  - name: category
+    title:
+      ja: 区分
+      en: Category
+    dimension: categorical
+  - name: transported_number_commuter_pass_working
+    title:
+      ja: 輸送人員_定期_通勤
+      en: 'Passengers carried: commuter pass, work commuting'
+    description:
+      ja: '単位: 千人'
+      en: 'Unit: thousand persons'
+  - name: transported_number_commuter_pass_student
+    title:
+      ja: 輸送人員_定期_通学
+      en: 'Passengers carried: commuter pass, school commuting'
+    description:
+      ja: '単位: 千人'
+      en: 'Unit: thousand persons'
+  - name: transported_number_commuter_pass_total
+    title:
+      ja: 輸送人員_定期_計
+      en: 'Passengers carried: commuter pass, subtotal'
+    description:
+      ja: '単位: 千人'
+      en: 'Unit: thousand persons'
+  - name: transported_number_commuter_pass_ratio
+    title:
+      ja: 輸送人員_定期_構成比
+      en: 'Passengers carried: commuter pass, share'
+    description:
+      ja: '単位: %'
+      en: 'Unit: %'
+  - name: transported_number_non_commuter_pass
+    title:
+      ja: 輸送人員_定期外
+      en: 'Passengers carried: non-pass'
+    description:
+      ja: '単位: 千人'
+      en: 'Unit: thousand persons'
+  - name: transported_number_non_commuter_pass_ratio
+    title:
+      ja: 輸送人員_定期外_構成比
+      en: 'Passengers carried: non-pass, share'
+    description:
+      ja: '単位: %'
+      en: 'Unit: %'
+  - name: transported_number_total
+    title:
+      ja: 輸送人員_合計
+      en: 'Passengers carried: total'
+    description:
+      ja: '単位: 千人'
+      en: 'Unit: thousand persons'
+  - name: number_of_carry_on_baggage
+    title:
+      ja: 手小荷物個数
+      en: Number of parcels and hand baggage
+    description:
+      ja: '単位: 千個'
+      en: 'Unit: thousand pieces'
+  - name: transported_tonnage_container
+    title:
+      ja: 輸送トン数_コンテナ
+      en: 'Tons transported: containers'
+    description:
+      ja: '単位: トン'
+      en: 'Unit: tons'
+  - name: transported_tonnage_carload_service
+    title:
+      ja: 輸送トン数_車扱
+      en: 'Tons transported: carload'
+    description:
+      ja: '単位: トン'
+      en: 'Unit: tons'
+  - name: transported_tonnage_total
+    title:
+      ja: 輸送トン数_合計
+      en: 'Tons transported: total'
+    description:
+      ja: '単位: トン'
+      en: 'Unit: tons'
+  - name: source_sha256
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files
